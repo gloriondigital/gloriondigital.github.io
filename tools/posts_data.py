@@ -13,6 +13,133 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "anaokulu-google",
+  "date": "2026-11-29",
+  "minutes": 6,
+  "cat": ("Anaokulları", "Preschools"),
+  "related": ["anaokulu-rehber", "anaokulu", "gosterilmiyor"],
+  "tr": {
+    "slug": "anaokulu-google-ads",
+    "title": "Anaokulu için Google Ads: kurulum ve Meta'dan farkı",
+    "desc": "Anaokulu için Google Ads nasıl kurulur? Okul çevresi konum ayarı, veli aramalarına göre anahtar kelime, negatif kelime, arama öğesi ve Meta reklamından farkı.",
+    "answer": "Anaokulu için Google Ads'te Arama kampanyası kurun, konumu okulunuzun çevresiyle ve orada bulunan kişilerle sınırlayın, “ilçe adı + anaokulu” gibi veli aramalarını ifade veya tam eşlemeyle hedefleyin ve “iş ilanı”, “öğretmen maaşı” gibi alakasız aramaları negatif kelime olarak ekleyin. Google, okul arayan veliyi yakalar; Meta ise henüz aramaya başlamamış veliye okulunuzu tanıtır, bu yüzden iki kanal birbirinin yerine değil, tamamlayıcısı olarak çalışır.",
+    "body": """
+<p>Anaokulu reklamı denince çoğu okul önce İnstagram'ı düşünür. Oysa kayıt döneminde velilerin önemli bir kısmı Google'a “yakınımdaki anaokulu” ya da “Kadıköy anaokulu” yazarak başlar. Meta tarafındaki kurulumu [[post:anaokulu-rehber|anaokulu reklamı nasıl yapılır rehberimizde]] adım adım anlattık; bu yazıda aynı okul için Google Ads tarafını nasıl kurduğumuzu ve iki kanalın nasıl birlikte çalıştığını anlatıyoruz.</p>
+<h2>Anaokulu için Google Ads mı, Meta reklamı mı?</h2>
+<p>İki kanal farklı anlarda veliye ulaşır. Google Arama reklamları, sizin seçtiğiniz anahtar kelimelerle eşleşen bir arama yapıldığında gösterilir (<a href="https://support.google.com/google-ads/answer/7478529?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>). Yani veli zaten okul arıyordur. Meta reklamları ise veli henüz arama yapmadan, akışında gezinirken karşısına çıkar.</p>
+<table>
+<thead><tr><th></th><th>Google Arama reklamı</th><th>Meta reklamı</th></tr></thead>
+<tbody>
+<tr><td>Veli hangi aşamada?</td><td>Okul arıyor</td><td>Henüz aramıyor olabilir</td></tr>
+<tr><td>Hedefleme neye dayanır?</td><td>Aranan kelime ve konum</td><td>Konum, yaş ve kitle</td></tr>
+<tr><td>Veli ne yapar?</td><td>Arar, siteye girer, yol tarifi alır</td><td>Mesaj atar veya form doldurur</td></tr>
+<tr><td>Güçlü olduğu alan</td><td>Hazır talebi yakalamak</td><td>Okulu tanıtmak ve talep oluşturmak</td></tr>
+</tbody>
+</table>
+<p>Bütçeniz sınırlıysa ve bölgenizde okul araması yapılıyorsa Google Arama reklamı hızlı bir başlangıç olabilir. Bölgede arama azsa ya da okulunuz yeniyse önce Meta ile tanınırlık oluşturmak daha mantıklıdır.</p>
+<h2>Anaokulu için Google Ads adım adım nasıl kurulur?</h2>
+<ol>
+<li><strong>Ölçeceğiniz sonucu belirleyin.</strong> Telefon araması, form gönderimi ya da WhatsApp tıklaması: hangisini kayıt sürecinin başlangıcı sayıyorsanız onu dönüşüm olarak tanımlayın. Google Ads, reklam tıklamasından sonra gerçekleşen bu işlemleri dönüşüm takibiyle ölçer (<a href="https://support.google.com/google-ads/answer/1722022?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>).</li>
+<li><strong>Arama kampanyası açın.</strong> Yerel bir okul için başlangıçta en kontrollü yapı, yalnızca Google Arama ağında gösterilen bir kampanyadır.</li>
+<li><strong>Konumu okulun çevresiyle sınırlayın.</strong> İlçe seçebilir ya da okulunuzun adresi çevresinde bir yarıçap belirleyebilirsiniz (<a href="https://support.google.com/google-ads/answer/1722043?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>). Gelişmiş konum seçeneklerinde hedef bölgede bulunan ya da düzenli olarak orada bulunan kişileri seçmek, bölgeyle yalnızca ilgilenen uzak kullanıcılara gösterimi azaltır (<a href="https://support.google.com/google-ads/answer/1722038?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>).</li>
+<li><strong>Veli aramalarına göre anahtar kelime seçin.</strong> Okul türü ve bölgeyi birleştiren kelimelerle başlayın; ifade ve tam eşleme, reklamın hangi aramalarda çıkacağını daha sıkı kontrol etmenizi sağlar.</li>
+<li><strong>Negatif kelimeleri baştan ekleyin.</strong> Negatif anahtar kelimeler, reklamınızın alakasız aramalarda gösterilmesini engeller (<a href="https://support.google.com/google-ads/answer/2453972?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>).</li>
+<li><strong>Arama ve konum öğelerini ekleyin.</strong> Arama öğesi reklamda telefon numaranızı gösterir ve velinin tek dokunuşla aramasını sağlar (<a href="https://support.google.com/google-ads/answer/2453991?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>). Konum öğesi ise Google İşletme Profilinizdeki adresi reklama ekler (<a href="https://support.google.com/google-ads/answer/2404182?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>).</li>
+<li><strong>Reklamı doğru sayfaya bağlayın.</strong> Veli tıkladığında yaş grupları, okul saatleri, adres ve iletişim bilgisinin tek ekranda göründüğü bir sayfaya gelmeli.</li>
+</ol>
+<h2>Hangi anahtar kelimelerle başlamalısınız?</h2>
+<p>Velinin aradığı şey genellikle üç parçadan oluşur: okul türü, bölge ve bir özellik. Başlangıç listesi için şu grupları kullanıyoruz:</p>
+<ul>
+<li><strong>Okul türü + bölge:</strong> “Kadıköy anaokulu”, “Ataşehir kreş”, “Moda anaokulu”.</li>
+<li><strong>Yakınlık aramaları:</strong> “yakınımdaki anaokulu”, “yakın kreş”.</li>
+<li><strong>Özellik aramaları:</strong> “İngilizce anaokulu”, “Montessori anaokulu”, “tam gün kreş”; yalnızca okulunuzda gerçekten varsa.</li>
+<li><strong>Okulunuzun adı:</strong> Meta reklamınızı gören veli sonra adınızı aratabilir; kendi adınızla küçük bir marka grubu açmak bu aramaları kaçırmamanızı sağlar.</li>
+</ul>
+<p>Negatif listeye ise “iş ilanı”, “öğretmen alımı”, “maaş”, “staj”, “boyama sayfası”, “etkinlik örnekleri” ve hizmet vermediğiniz ilçe adlarını ekleyin. Arama terimleri raporunu ilk haftalarda sık kontrol edip listeyi büyütün.</p>
+<h2>Google Ads bütçesini nasıl belirlemelisiniz?</h2>
+<p>Tek bir doğru rakam yok; maliyet bölgenize, rekabete ve seçtiğiniz kelimelere göre değişir. Bizim yaklaşımımız, kampanyayı birkaç güçlü kelime grubuyla dar başlatmak, dönüşümleri iki üç hafta izlemek ve bütçeyi yalnızca arama ya da form getiren kelimelere kaydırmaktır. Bütçeyi çok sayıda kelimeye yaymak, her kelimenin yeterli veri toplamasını geciktirir. Kayıt dönemi dışında bütçeyi düşürüp marka ve yakınlık aramalarını açık tutmak da, okul arayan veliyi yıl boyunca kaçırmamanızı sağlar.</p>
+<h2>Google ve Meta reklamları birlikte nasıl çalışır?</h2>
+<p>Kayıt döneminden önce Meta reklamlarıyla okulunuzu çevredeki velilere tanıtırsınız; gerçek sınıf görselleri ve öğretmen tanıtımları burada güven oluşturur. Kayıt dönemi yaklaştıkça okul araması yapan veliyi Google'da karşılarsınız. Meta tarafında hangi kurallara dikkat ettiğimizi [[post:anaokulu|anaokulu reklamlarında doğru veliye ulaşmanın 4 kuralı]] yazımızda özetledik. İki kanalda da aynı adresi, aynı yaş gruplarını ve aynı ziyaret davetini kullanmak veliye tutarlı bir mesaj verir.</p>
+<h2>Sık yapılan hatalar nelerdir?</h2>
+<ul>
+<li>Konumu tüm şehre açık bırakmak ve uzak ilçelerden tıklama almak.</li>
+<li>Geniş eşlemeyle başlayıp negatif kelime eklememek.</li>
+<li>Dönüşüm takibi kurmadan kampanyayı tıklama sayısıyla değerlendirmek.</li>
+<li>Reklamı, kayıt bilgisi olmayan genel bir ana sayfaya bağlamak.</li>
+<li>Arama öğesindeki telefona okul saatlerinde kimsenin bakmaması; reklam saatlerini telefonun açık olduğu saatlerle uyumlu tutun.</li>
+</ul>
+<h2>Bu kurulumda nasıl destek alabilirsiniz?</h2>
+<p>Biz Meta reklamlarına odaklanan bir ajansız; anaokullarıyla çalışırken Google tarafının da yukarıdaki temel kurallarla kurulduğundan emin olmak istiyoruz. Meta tarafını birlikte planlamak için [[services|anaokulları için Meta reklam yönetimi]] hizmetimize bakabilirsiniz. Meta reklamlarını kendi hesabınızda öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kurulumu eğitmenle birlikte yapıyoruz.</p>
+""",
+    "faq": [
+      ("Anaokulu için Google Ads mı daha iyi, Meta reklamı mı?", "Biri diğerinden her zaman daha iyi değildir. Google Arama reklamı okul arayan veliyi yakalar, Meta reklamı ise henüz aramaya başlamamış veliye okulunuzu tanıtır. Bölgenizde okul araması varsa Google, okulunuz yeniyse ya da arama azsa Meta daha iyi bir başlangıç olabilir."),
+      ("Anaokulu Google reklamında konum nasıl ayarlanır?", "Kampanya ayarlarında ilçe seçebilir ya da okulunuzun adresi çevresinde bir yarıçap belirleyebilirsiniz. Gelişmiş konum seçeneklerinde hedef bölgede bulunan kişileri seçmek, uzak kullanıcılara gösterimi azaltır."),
+      ("Anaokulu için hangi anahtar kelimeler kullanılmalı?", "Okul türünü ve bölgeyi birleştiren aramalarla başlayın: “ilçe adı + anaokulu”, “yakınımdaki kreş” gibi. Okulunuzda gerçekten olan özellikleri ve okulunuzun adını da ekleyin."),
+      ("Google Ads'te negatif anahtar kelime neden önemli?", "Negatif kelimeler reklamınızın “öğretmen iş ilanı” ya da “boyama sayfası” gibi alakasız aramalarda gösterilmesini engeller; böylece bütçe yalnızca okul arayan velilere harcanır."),
+    ],
+  },
+  "en": {
+    "slug": "google-ads-for-preschools",
+    "title": "Google Ads for preschools: setup and Meta comparison",
+    "desc": "How to set up Google Ads for preschools: location targeting around your school, parent search keywords, negative keywords, call assets and when Meta ads fit.",
+    "answer": "To run Google Ads for a preschool, set up a Search campaign, limit the location to the area around your school and to people who are actually there, target parent searches like “preschool near me” or “[neighborhood] preschool” with phrase or exact match, and add negative keywords such as “teacher jobs”. Google catches parents who are already searching; Meta ads introduce your school to parents who haven't started yet, so the two work best together.",
+    "body": """
+<p>When preschools think about advertising, they usually think about Instagram first. But during enrollment season many parents start on Google with a search like “preschool near me”. We covered the Meta side step by step in [[post:anaokulu-rehber|our guide to advertising a preschool to parents]]; this post shows how we set up Google Ads for the same school and how the two channels work together.</p>
+<h2>Google Ads or Meta ads for a preschool?</h2>
+<p>The two channels reach parents at different moments. Google Search ads show when someone searches for terms that match the keywords you choose (<a href="https://support.google.com/google-ads/answer/7478529?hl=en" target="_blank" rel="noopener">Google Ads Help</a>), so the parent is already looking for a school. Meta ads appear while parents scroll their feed, often before they've searched at all.</p>
+<table>
+<thead><tr><th></th><th>Google Search ads</th><th>Meta ads</th></tr></thead>
+<tbody>
+<tr><td>Where is the parent?</td><td>Searching for a school</td><td>May not be searching yet</td></tr>
+<tr><td>Targeting is based on</td><td>Search terms and location</td><td>Location, age and audience</td></tr>
+<tr><td>What the parent does</td><td>Calls, visits the site, gets directions</td><td>Sends a message or fills in a form</td></tr>
+<tr><td>Best at</td><td>Capturing existing demand</td><td>Introducing the school and creating demand</td></tr>
+</tbody>
+</table>
+<p>If your budget is tight and parents in your area search for schools, Google Search can be a quick start. If search volume is low or your school is new, building awareness with Meta first usually makes more sense.</p>
+<h2>How do you set up Google Ads for a preschool?</h2>
+<ol>
+<li><strong>Decide what you'll measure.</strong> A phone call, a form submission or a WhatsApp click: whichever counts as the start of enrollment, set it up as a conversion. Google Ads measures these actions after an ad click with conversion tracking (<a href="https://support.google.com/google-ads/answer/1722022?hl=en" target="_blank" rel="noopener">Google Ads Help</a>).</li>
+<li><strong>Create a Search campaign.</strong> For a local school, a campaign that runs only on Google Search is the most controllable place to start.</li>
+<li><strong>Limit the location to your area.</strong> Pick your district or set a radius around the school's address (<a href="https://support.google.com/google-ads/answer/1722043?hl=en" target="_blank" rel="noopener">Google Ads Help</a>). In the advanced location options, targeting people who are in or regularly in your area cuts impressions to distant users who are only interested in it (<a href="https://support.google.com/google-ads/answer/1722038?hl=en" target="_blank" rel="noopener">Google Ads Help</a>).</li>
+<li><strong>Choose keywords from parent searches.</strong> Start with terms that combine school type and area; phrase and exact match give you tighter control over which searches trigger your ad.</li>
+<li><strong>Add negative keywords from day one.</strong> Negative keywords stop your ad from showing on irrelevant searches (<a href="https://support.google.com/google-ads/answer/2453972?hl=en" target="_blank" rel="noopener">Google Ads Help</a>).</li>
+<li><strong>Add call and location assets.</strong> A call asset shows your phone number so parents can call in one tap (<a href="https://support.google.com/google-ads/answer/2453991?hl=en" target="_blank" rel="noopener">Google Ads Help</a>), and a location asset adds the address from your Google Business Profile (<a href="https://support.google.com/google-ads/answer/2404182?hl=en" target="_blank" rel="noopener">Google Ads Help</a>).</li>
+<li><strong>Send the click to the right page.</strong> Parents should land on a page that shows age groups, hours, address and contact details on one screen.</li>
+</ol>
+<h2>Which keywords should a preschool start with?</h2>
+<p>A parent's search usually has three parts: school type, area and a feature. Our starting list uses these groups:</p>
+<ul>
+<li><strong>School type + area:</strong> “Brooklyn preschool”, “daycare in Park Slope”.</li>
+<li><strong>Near-me searches:</strong> “preschool near me”, “daycare near me”.</li>
+<li><strong>Feature searches:</strong> “Montessori preschool”, “bilingual preschool”, “full-day daycare”, only if your school really offers them.</li>
+<li><strong>Your school's name:</strong> parents who see your Meta ad may search for you later; a small brand ad group makes sure you don't miss them.</li>
+</ul>
+<p>For negatives, start with “jobs”, “teacher salary”, “hiring”, “internship”, “coloring pages”, “activity ideas” and the names of areas you don't serve. Check the search terms report often in the first weeks and keep extending the list.</p>
+<h2>How much should a preschool spend on Google Ads?</h2>
+<p>There's no single right number; costs depend on your area, competition and keywords. Our approach is to start narrow with a few strong keyword groups, watch conversions for two or three weeks, and move budget only to the keywords that bring calls or forms. Spreading a small budget across many keywords delays the data each one needs. Outside enrollment season, lowering the budget but keeping brand and near-me searches running means you still catch parents who search year-round.</p>
+<h2>How do Google and Meta ads work together?</h2>
+<p>Before enrollment season, Meta ads introduce your school to nearby parents; real classroom photos and teacher introductions build trust there. As enrollment approaches, Google catches the parents who search. We summarized the rules we follow on the Meta side in [[post:anaokulu|4 rules for reaching the right parents with preschool ads]]. Using the same address, age groups and visit invitation on both channels gives parents one consistent message.</p>
+<h2>What are the most common mistakes?</h2>
+<ul>
+<li>Leaving the location open to the whole city and paying for clicks from far away.</li>
+<li>Starting with broad match and no negative keywords.</li>
+<li>Judging the campaign by clicks without conversion tracking.</li>
+<li>Sending the ad to a generic homepage with no enrollment details.</li>
+<li>Showing a call asset when nobody answers the phone; keep ad hours in line with the hours someone can pick up.</li>
+</ul>
+<h2>How can you get help with this setup?</h2>
+<p>We're an agency focused on Meta ads; when we work with preschools, we also make sure the Google side follows the basics above. To plan the Meta side together, see our [[services|Meta ads management for preschools]]. If you'd rather learn Meta ads on your own account, our [[training|live Meta ads training]] walks you through the setup with an instructor.</p>
+""",
+    "faq": [
+      ("Are Google Ads or Meta ads better for a preschool?", "Neither is always better. Google Search ads catch parents already searching for a school, while Meta ads introduce your school to parents who haven't started searching. If parents in your area search for schools, Google is a good start; if your school is new or searches are rare, start with Meta."),
+      ("How do I set location targeting for preschool Google Ads?", "In campaign settings, pick your district or set a radius around your school's address. In the advanced location options, targeting people who are in or regularly in your area reduces impressions to distant users."),
+      ("Which keywords should a preschool use in Google Ads?", "Start with searches that combine school type and area, such as “preschool near me” or “[neighborhood] daycare”, then add features your school really offers and your school's name."),
+      ("Why do negative keywords matter for preschool ads?", "Negative keywords stop your ad from showing on irrelevant searches like “teacher jobs” or “coloring pages”, so your budget goes to parents looking for a school."),
+    ],
+  },
+},
+{
   "key": "gosterilmiyor",
   "date": "2026-11-28",
   "minutes": 6,
@@ -186,7 +313,7 @@ POSTS = [
 <h2>“Öne Çıkar” butonu yeterli olur mu?</h2>
 <p>Tek bir gönderiyi çevrenizde daha çok kişiye göstermek için yeterli olabilir; ama hedef seçimi, test ve ölçüm seçenekleri sınırlıdır. Kayıt dönemi boyunca düzenli veli mesajı istiyorsanız kurulumu Reklam Yöneticisi'nde yapmanızı öneririz. Farkı [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</p>
 <h2>Google Ads de kullanmalı mıyım?</h2>
-<p>Meta reklamları, henüz okul aramaya başlamamış velilere sizi tanıtır. Google Arama reklamları ise “yakınımdaki anaokulu” gibi aramaları yapan veliyi yakalar; orada da hedef bölgeyi konum ayarıyla sınırlayabilirsiniz (<a href="https://support.google.com/google-ads/answer/1722043?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>). Bütçeniz sınırlıysa önce bir kanalı doğru kurup ölçmek, iki kanala yarım yamalak başlamaktan daha verimlidir.</p>
+<p>Meta reklamları, henüz okul aramaya başlamamış velilere sizi tanıtır. Google Arama reklamları ise “yakınımdaki anaokulu” gibi aramaları yapan veliyi yakalar; orada da hedef bölgeyi konum ayarıyla sınırlayabilirsiniz (<a href="https://support.google.com/google-ads/answer/1722043?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>). Bütçeniz sınırlıysa önce bir kanalı doğru kurup ölçmek, iki kanala yarım yamalak başlamaktan daha verimlidir. Google tarafının kurulumunu [[post:anaokulu-google|anaokulu için Google Ads rehberimizde]] ayrıca anlattık.</p>
 <h2>Bu kurulumu kim yapmalı?</h2>
 <p>Okulunuzda reklamlara düzenli zaman ayırabilecek biri varsa bu adımları kendiniz uygulayabilirsiniz; [[training|canlı Meta reklam eğitimimizde]] kurulumu kendi hesabınızda, eğitmenle birlikte yapıyoruz. Bu işi tamamen devretmek isterseniz [[services|anaokulları için Meta reklam yönetimi]] hizmetimizle hesabınızı birlikte değerlendirebiliriz.</p>
 """,
@@ -238,7 +365,7 @@ POSTS = [
 <h2>Is the Boost button enough?</h2>
 <p>It can be enough to show one post to more people nearby, but its objective, testing and measurement options are limited. For steady messages from parents across enrollment season, we recommend setting up in Ads Manager. We explain the difference in [[post:one-cikar|Boost post vs Ads Manager]].</p>
 <h2>Should preschools use Google Ads too?</h2>
-<p>Meta ads introduce your school to parents who haven't started searching yet. Google Ads for preschools catch parents who are already searching for things like “preschool near me”, and you can restrict them to your area with location targeting as well (<a href="https://support.google.com/google-ads/answer/1722043?hl=en" target="_blank" rel="noopener">Google Ads Help</a>). On a tight budget, setting up and measuring one channel properly beats starting two halfway.</p>
+<p>Meta ads introduce your school to parents who haven't started searching yet. Google Ads for preschools catch parents who are already searching for things like “preschool near me”, and you can restrict them to your area with location targeting as well (<a href="https://support.google.com/google-ads/answer/1722043?hl=en" target="_blank" rel="noopener">Google Ads Help</a>). On a tight budget, setting up and measuring one channel properly beats starting two halfway. We walk through the Google side in [[post:anaokulu-google|our Google Ads setup guide for preschools]].</p>
 <h2>Who should run the setup?</h2>
 <p>If someone at your school can give ads regular attention, you can follow these steps yourself; in our [[training|live Meta ads training]] we build the campaign on your own account with an instructor. If you'd rather hand it off, our [[services|Meta ads management for preschools]] starts with a review of your account.</p>
 """,

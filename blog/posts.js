@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/anaokulu-google-ads/",
+   "title": "Anaokulu için Google Ads: kurulum ve Meta'dan farkı",
+   "excerpt": "Anaokulu için Google Ads nasıl kurulur? Okul çevresi konum ayarı, veli aramalarına göre anahtar kelime, negatif kelime, arama öğesi ve Meta reklamından farkı.",
+   "tag": "Anaokulları",
+   "date": "29 Kasım 2026"
+  },
+  "en": {
+   "url": "/en/blog/google-ads-for-preschools/",
+   "title": "Google Ads for preschools: setup and Meta comparison",
+   "excerpt": "How to set up Google Ads for preschools: location targeting around your school, parent search keywords, negative keywords, call assets and when Meta ads fit.",
+   "tag": "Preschools",
+   "date": "November 29, 2026"
+  },
+  "minutes": 6
+ },
+ {
+  "tr": {
    "url": "/blog/reklam-aktif-ama-gosterilmiyor/",
    "title": "Reklamınız canlı ama gösterilmiyor mu? 7 sebep ve çözüm",
    "excerpt": "Meta reklamınız aktif görünüyor ama gösterim almıyor mu? İnceleme, ret, ödeme, düşük bütçe, dar kitle, teklif sınırı ve takvim için adım adım kontrol listesi.",
