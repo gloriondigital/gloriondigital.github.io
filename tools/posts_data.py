@@ -13,6 +13,135 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "emlak",
+  "date": "2026-11-30",
+  "minutes": 6,
+  "cat": ("Gayrimenkul", "Real Estate"),
+  "related": ["mesaj-gelmiyor", "one-cikar", "gosterilmiyor"],
+  "tr": {
+    "slug": "emlak-reklami-nasil-yapilir",
+    "title": "Emlak reklamı nasıl yapılır? Meta'da adım adım rehber",
+    "desc": "Emlak reklamı nasıl yapılır? Meta'da gayrimenkul reklamı için kampanya hedefi, konum, Özel Reklam Kategorisi, yetki belgesi numarası ve form kurulumu.",
+    "answer": "Emlak reklamını Meta Reklam Yöneticisi'nde mesaj ya da potansiyel müşteri hedefiyle kurun, konumu portföyün bulunduğu bölge ve alıcının yaşadığı yerle sınırlayın, reklamda gerçek fotoğraf, fiyat aralığı ve yetki belgesi numaranızı kullanın. Avrupa'daki alıcıları hedefliyorsanız Meta, reklamı Konut Özel Reklam Kategorisi'nde beyan etmenizi ister; bu durumda yaş, cinsiyet ve benzer kitle seçenekleri kısıtlanır.",
+    "body": """
+<p>Gayrimenkul danışmanlarının ve emlak ofislerinin çoğu reklama portföy fotoğraflarını “Öne Çıkar” ile yayarak başlar. Birkaç beğeni gelir, ama ciddi alıcıdan mesaj gelmez. Emlak reklamında sonucu belirleyen şey bütçeden önce kurgudur: doğru hedef, doğru bölge, güven veren ilan metni ve hızlı dönüş. Bu yazıda Meta'da (Facebook ve İnstagram) emlak reklamını nasıl kurduğumuzu ve Türkiye'de nelere dikkat etmeniz gerektiğini anlatıyoruz.</p>
+<h2>Emlak reklamı için hangi kampanya hedefi seçilmeli?</h2>
+<p>Reklamdan ne beklediğinize göre seçin. Alıcı veya kiracıyla hemen konuşmak istiyorsanız <strong>Etkileşim</strong> hedefinde WhatsApp ya da Messenger mesajını, daha fazla bilgi toplayıp sonra aramak istiyorsanız <strong>Potansiyel Müşteri</strong> hedefinde form reklamını kullanın. Yeni bir projeyi bölgede tanıtmak için Bilinirlik hedefi de işe yarar; ama tek başına talep getirmesini beklemeyin. “Öne Çıkar” butonunun neden sınırlı kaldığını [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</p>
+<table>
+<thead><tr><th>Amacınız</th><th>Kampanya hedefi</th><th>Ne beklemeli?</th></tr></thead>
+<tbody>
+<tr><td>Hemen konuşmak</td><td>Etkileşim (mesaj)</td><td>WhatsApp/Messenger'dan soru; hızlı cevap gerekir</td></tr>
+<tr><td>Alıcı bilgisi toplamak</td><td>Potansiyel müşteri (form)</td><td>Ad, telefon, bütçe ve zamanlama bilgisi</td></tr>
+<tr><td>Yeni projeyi tanıtmak</td><td>Bilinirlik veya trafik</td><td>Erişim ve site ziyareti; talep daha sonra gelir</td></tr>
+</tbody>
+</table>
+<h2>Emlak reklamı adım adım nasıl kurulur?</h2>
+<ol>
+<li><strong>Tek bir portföy ya da proje seçin.</strong> Aynı reklamda kiralık daire, satılık arsa ve dükkân bir arada olursa kimse kendini muhatap hissetmez.</li>
+<li><strong>Hedefi belirleyin.</strong> Yukarıdaki tabloya göre mesaj ya da form hedefini seçin.</li>
+<li><strong>Özel Reklam Kategorisini kontrol edin.</strong> Kampanyayı oluştururken Avrupa'yı hedefliyorsanız “Konut” kategorisini işaretleyin (aşağıda ayrıntılı anlattık).</li>
+<li><strong>Konumu daraltın.</strong> Satılık bir daire için portföyün bulunduğu ilçe ve alıcıların yaşadığı yakın ilçeler genellikle yeterlidir. Yatırımlık projelerde alıcının bulunduğu şehirleri ayrıca ekleyin.</li>
+<li><strong>Gerçek görsel ve kısa video kullanın.</strong> Gün ışığında çekilmiş oda fotoğrafları, kat planı ve çevre görüntüsü, stok görsellerden çok daha fazla güven verir.</li>
+<li><strong>Metne fiyat veya fiyat aralığı, metrekare, oda sayısı ve yetki belgesi numaranızı yazın.</strong> Fiyatı gizlemek, “fiyat nedir?” diye yazıp bir daha dönmeyen kişilerle mesaj kutunuzu doldurur.</li>
+<li><strong>Formu kısa tutun, bir eleme sorusu ekleyin.</strong> “Ne zaman taşınmayı düşünüyorsunuz?” ya da “Bütçe aralığınız?” gibi tek bir soru, ciddi alıcıyı ayırmanıza yardım eder.</li>
+<li><strong>İlk saatte dönün.</strong> Gelen mesaj ve formlara hızlı cevap vermek, reklamın kendisi kadar önemlidir.</li>
+</ol>
+<h2>Konut Özel Reklam Kategorisi nedir, ne zaman gerekir?</h2>
+<p>Meta, konut, iş ilanı ve kredi reklamlarını “Özel Reklam Kategorisi” olarak ayırır. Meta'nın geliştirici dokümanına göre ABD, Kanada ve Avrupa'yı hedefleyen konut reklamlarında bu kategorinin beyan edilmesi zorunludur; bu bölgelerin dışındaki ve onları hedeflemeyen işletmeler kısıtlamaları kendi tercihine göre uygulayabilir (<a href="https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category" target="_blank" rel="noopener">Meta for Developers</a>). Yani yalnızca Türkiye'deki alıcıya ulaşıyorsanız zorunlu değildir; ama Antalya ya da İstanbul'daki bir projeyi Almanya veya Hollanda'daki alıcılara tanıtıyorsanız kategoriyi işaretlemeniz gerekir.</p>
+<p>Kategori seçildiğinde aynı dokümana göre şunlar değişir:</p>
+<ul>
+<li>Yaş aralığı genellikle 18–65+ olarak sabit kalır, cinsiyet seçilemez.</li>
+<li>Konum seçimleri belirli bir yarıçap içermek zorundadır; posta koduyla hedefleme yapılamaz.</li>
+<li>Korunan özelliklerle ilişkili ayrıntılı hedefleme seçenekleri ve ayrıntılı hedefleme hariç tutma kullanılamaz.</li>
+<li>Benzer Hedef Kitleler (lookalike) kullanılamaz.</li>
+</ul>
+<p>Bu yüzden yurt dışı alıcıya yönelik reklamlarda kitleyi ilgi alanıyla daraltmak yerine görsel, dil ve mesajla doğru kişiyi çekmeye odaklanıyoruz.</p>
+<h2>Türkiye'de emlak reklamında yasal olarak nelere dikkat etmelisiniz?</h2>
+<p>Taşınmaz Ticareti Hakkında Yönetmelik'e göre yetki belgesi olmadan emlak işletmeciliği yapılamaz; Ticaret Bakanlığı'nın duyurusunda tüm ilanlarda yetki belgesi numarasına ve belgedeki ticari unvana yer verilmesi gerektiği, tüketiciyi yanıltıcı bilgiye yer verilemeyeceği ve kurallara uymayan işletmelere idari para cezası uygulanacağı belirtiliyor (<a href="https://ticaret.gov.tr/haberler/emlakcilik-faaliyetlerinde-yeni-duzen" target="_blank" rel="noopener">T.C. Ticaret Bakanlığı</a>). Sosyal medya reklamınız da bir ilan olduğu için yetki belgesi numaranızı reklam metnine ya da görsele eklemenizi öneriyoruz.</p>
+<p>İlan sitelerinde ise Elektronik İlan Doğrulama Sistemi (EİDS) geçerli: Bakanlığa göre 1 Ocak 2025'ten itibaren bu platformlarda yetki doğrulaması yapılmadan ilan verilemiyor (<a href="https://ticaret.gov.tr/kurumsal-haberler/elektronik-ilan-dogrulama-sistemi-eids-yetki-dogrulama-uygulamasi-hayata-gecirildi" target="_blank" rel="noopener">T.C. Ticaret Bakanlığı</a>). Meta reklamınızı ilan sitesindeki sayfaya bağlıyorsanız o ilanın EİDS onaylı olduğundan emin olun.</p>
+<h2>Emlak reklamı neden mesaj getirmez?</h2>
+<ul>
+<li>Konumun tüm şehre açık bırakılması ve uzak bölgelerden ilgisiz mesaj gelmesi.</li>
+<li>Görüntüleme veya etkileşim için optimize edilmiş, mesaj ya da form hedefi olmayan kampanyalar.</li>
+<li>Fiyatın, metrekarenin ve konumun reklamda yazmaması.</li>
+<li>Gelen mesajlara saatler sonra dönülmesi.</li>
+</ul>
+<p>Reklamınız gösterim alıyor ama kimse yazmıyorsa [[post:mesaj-gelmiyor|gösterim alıp mesaj getirmeyen reklamların 5 sebebi]] yazımızdaki kontrolleri sırayla yapın. Reklam hiç yayına girmiyorsa önce [[post:gosterilmiyor|reklamın neden gösterilmediğini]] kontrol edin.</p>
+<h2>Bütçeyi nasıl belirlemelisiniz?</h2>
+<p>Emlakta tek bir doğru bütçe yok; maliyet bölgeye, portföy türüne ve rekabete göre değişir. Biz her portföy için dar bir kitle ve iki üç farklı görselle başlayıp birkaç gün sonra mesaj ya da form getiren reklama bütçe kaydırmayı tercih ediyoruz. Bütçeyi aynı anda çok sayıda portföye bölmek, hiçbirinin yeterli veri toplamamasına yol açar.</p>
+<h2>Nasıl destek alabilirsiniz?</h2>
+<p>Gayrimenkul ofisleri ve proje satış ekipleri için kampanyayı birlikte kurgulamak isterseniz [[services|gayrimenkul için Meta reklam yönetimi]] hizmetimize bakabilirsiniz. Reklamları kendiniz yönetmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kurulumu kendi hesabınız üzerinde eğitmenle birlikte yapıyoruz.</p>
+""",
+    "faq": [
+      ("Emlak reklamı için Facebook mu İnstagram mı daha iyi?", "İkisi de Meta Reklam Yöneticisi'nden tek kampanyayla yönetilir. Yerleşimleri otomatik bırakıp hangi platformdan mesaj ve form geldiğini raporlardan izlemek, baştan birini seçmekten daha sağlıklıdır."),
+      ("Türkiye'de emlak reklamı için Özel Reklam Kategorisi seçmek zorunlu mu?", "Meta'nın dokümanına göre zorunluluk ABD, Kanada ve Avrupa'yı hedefleyen konut reklamları için geçerlidir. Yalnızca Türkiye'deki kişilere ulaşıyorsanız zorunlu değildir; Avrupa'daki alıcıları hedefliyorsanız kategoriyi seçmeniz gerekir."),
+      ("Emlak reklamında yetki belgesi numarası yazmak gerekir mi?", "Ticaret Bakanlığı, tüm ilanlarda yetki belgesi numarasına yer verilmesi gerektiğini açıklamıştır. Sosyal medya reklamınızı da bir ilan olarak düşünüp numarayı metne ya da görsele eklemenizi öneriyoruz."),
+      ("Emlak reklamında mesaj mı form mu daha iyi?", "Hızlı konuşmak ve soruları anında cevaplamak istiyorsanız mesaj, alıcı bilgisini toplayıp sonra aramak istiyorsanız form daha uygundur. Formda tek bir eleme sorusu ciddi alıcıyı ayırmanıza yardım eder."),
+    ],
+  },
+  "en": {
+    "slug": "real-estate-facebook-ads",
+    "title": "Real estate Facebook ads: a step-by-step Meta guide",
+    "desc": "How to run real estate ads on Facebook and Instagram: the right objective, location, the Housing special ad category, lead forms and listing rules in Turkey.",
+    "answer": "Set up real estate ads in Meta Ads Manager with a messages or leads objective, keep the location tight around the property and where buyers live, and use real photos, a price range and your license number in the ad. If you target buyers in the US, Canada or Europe, Meta requires you to declare the Housing special ad category, which locks age, gender and lookalike options.",
+    "body": """
+<p>Most agents and brokerages start with real estate ads by boosting listing photos. A few likes come in, but serious buyers don't message. What decides results in property advertising is the setup, not the budget: the right objective, the right area, an ad that builds trust and a fast reply. Here's how we set up real estate ads on Facebook and Instagram, with notes on the rules that apply when you sell property in Turkey.</p>
+<h2>Which campaign objective should real estate ads use?</h2>
+<p>Pick it by what you want from the ad. To talk to buyers or renters right away, use the <strong>Engagement</strong> objective with WhatsApp or Messenger messages. To collect details and call later, use the <strong>Leads</strong> objective with an instant form. Awareness works for introducing a new development, but don't expect it to bring enquiries on its own. We explain why the Boost button falls short in [[post:one-cikar|Boost post vs Ads Manager]].</p>
+<table>
+<thead><tr><th>Your goal</th><th>Objective</th><th>What to expect</th></tr></thead>
+<tbody>
+<tr><td>Talk right away</td><td>Engagement (messages)</td><td>Questions on WhatsApp/Messenger; needs fast replies</td></tr>
+<tr><td>Collect buyer details</td><td>Leads (form)</td><td>Name, phone, budget and timing</td></tr>
+<tr><td>Launch a development</td><td>Awareness or traffic</td><td>Reach and site visits; enquiries come later</td></tr>
+</tbody>
+</table>
+<h2>How do you set up a real estate ad step by step?</h2>
+<ol>
+<li><strong>Advertise one listing or one project.</strong> A rental flat, a plot of land and a shop in the same ad speak to nobody.</li>
+<li><strong>Choose the objective</strong> from the table above.</li>
+<li><strong>Check the special ad category.</strong> If you target the US, Canada or Europe, tick “Housing” when you create the campaign.</li>
+<li><strong>Keep the location tight.</strong> For a flat, the district it's in and nearby districts where buyers live are usually enough. For investment projects, add the cities your buyers actually live in.</li>
+<li><strong>Use real photos and a short video.</strong> Rooms shot in daylight, a floor plan and the neighbourhood beat stock images.</li>
+<li><strong>Put the price or a price range, size, room count and your license number in the copy.</strong> Hiding the price fills your inbox with “how much?” messages that never reply again.</li>
+<li><strong>Keep the form short, with one qualifying question</strong> such as “When are you planning to move?” or “What's your budget range?”.</li>
+<li><strong>Reply within the hour.</strong> Speed of follow-up matters as much as the ad itself.</li>
+</ol>
+<h2>What is the Housing special ad category?</h2>
+<p>Meta treats housing, employment and credit ads as special ad categories. According to Meta's developer documentation, declaring the category is required for housing ads targeting the US, Canada and Europe; businesses outside those regions that don't target them can choose whether to apply the restrictions (<a href="https://developers.facebook.com/docs/marketing-api/audiences/special-ad-category" target="_blank" rel="noopener">Meta for Developers</a>). So a Turkish developer selling only to buyers in Turkey isn't required to, but one promoting an Antalya or Istanbul project to buyers in Germany or the Netherlands is.</p>
+<p>When the category is on, the same documentation says:</p>
+<ul>
+<li>Age is generally fixed at 18–65+ and gender can't be targeted.</li>
+<li>Location selections must include a minimum radius, and ZIP code targeting isn't available.</li>
+<li>Detailed targeting options related to protected classes, and detailed targeting exclusions, aren't available.</li>
+<li>Lookalike Audiences aren't available.</li>
+</ul>
+<p>For international buyers we therefore rely less on interest targeting and more on creative, language and message to attract the right people.</p>
+<h2>What rules apply to property ads in Turkey?</h2>
+<p>Under Turkey's real estate trade regulation, you can't operate as an agency without an authorization certificate. The Ministry of Trade states that all listings must show the certificate number and the trade name on it, that misleading information isn't allowed, and that businesses breaking these rules face administrative fines (<a href="https://ticaret.gov.tr/haberler/emlakcilik-faaliyetlerinde-yeni-duzen" target="_blank" rel="noopener">Turkish Ministry of Trade</a>). A social media ad is a listing too, so we recommend adding your certificate number to the copy or the image.</p>
+<p>Listing portals also use the Electronic Listing Verification System (EİDS): since 1 January 2025, listings can't be posted on these platforms without authority verification (<a href="https://ticaret.gov.tr/kurumsal-haberler/elektronik-ilan-dogrulama-sistemi-eids-yetki-dogrulama-uygulamasi-hayata-gecirildi" target="_blank" rel="noopener">Turkish Ministry of Trade</a>). If your Meta ad links to a portal listing, make sure that listing is verified.</p>
+<h2>Why don't real estate ads bring messages?</h2>
+<ul>
+<li>The location is open to the whole city, so enquiries come from far away.</li>
+<li>The campaign is optimized for views or engagement rather than messages or leads.</li>
+<li>Price, size and location are missing from the ad.</li>
+<li>Replies come hours later.</li>
+</ul>
+<p>If your ad gets impressions but nobody writes, work through [[post:mesaj-gelmiyor|why an ad gets impressions but no messages]]. If it isn't delivering at all, start with [[post:gosterilmiyor|why an active ad isn't delivering]].</p>
+<h2>How should you set the budget?</h2>
+<p>There's no single right budget in real estate; cost depends on the area, property type and competition. We start each listing with a focused audience and two or three creatives, then move budget to the ad that brings messages or leads after a few days. Spreading budget across many listings at once means none of them collects enough data.</p>
+<h2>How can we help?</h2>
+<p>If you'd like to plan campaigns for your agency or development together, see our [[services|Meta ads management for real estate]]. If you'd rather run the ads yourself, our [[training|live Meta ads training]] walks you through the setup on your own account with an instructor.</p>
+""",
+    "faq": [
+      ("Are Facebook or Instagram ads better for real estate?", "Both run from one campaign in Meta Ads Manager. Leaving placements automatic and checking which platform brings messages and leads in the reports is better than picking one up front."),
+      ("Do real estate ads always need the Housing special ad category?", "Per Meta's documentation, it's required for housing ads targeting the US, Canada and Europe. Advertisers outside those regions that don't target them can choose whether to apply the restrictions."),
+      ("Should a property ad show the agency license number in Turkey?", "Turkey's Ministry of Trade says all listings must show the authorization certificate number. We recommend treating social media ads as listings and adding the number to the copy or image."),
+      ("Messages or lead forms for real estate ads?", "Messages suit fast conversations and answering questions on the spot; lead forms suit collecting buyer details to call later. One qualifying question in the form helps separate serious buyers."),
+    ],
+  },
+},
+{
   "key": "anaokulu-google",
   "date": "2026-11-29",
   "minutes": 6,
@@ -460,7 +589,7 @@ POSTS = [
 <h2>Reklam Yöneticisi'ne geçince sonuçlar neden düşer?</h2>
 <p>Reklam Yöneticisi güçlüdür ama yanlış kurulursa Öne Çıkar'dan bile kötü sonuç verebilir. Yanlış hedef, gereksiz geniş kitle ya da çok küçük parçalara bölünmüş bütçe en yaygın sebeplerdir. Ayrıntıları [[post:mesaj-gelmiyor|mesaj gelmeyen reklamların 5 sebebi]] yazısında anlattık.</p>
 <h2>Hangisini seçmeli?</h2>
-<p>Tek bir gönderiyi hızlıca daha çok kişiye göstermek istiyorsanız Öne Çıkar yeterli olabilir. Düzenli mesaj, kayıt ya da satış hedefliyorsanız Reklam Yöneticisi'ni doğru kurgulamak uzun vadede her zaman daha verimlidir. Kurulumu kendiniz yapmak isterseniz [[training|canlı eğitimde]] kendi hesabınız üzerinde birlikte kuruyoruz.</p>
+<p>Tek bir gönderiyi hızlıca daha çok kişiye göstermek istiyorsanız Öne Çıkar yeterli olabilir. Düzenli mesaj, kayıt ya da satış hedefliyorsanız Reklam Yöneticisi'ni doğru kurgulamak uzun vadede her zaman daha verimlidir. Kurulumu kendiniz yapmak isterseniz [[training|canlı eğitimde]] kendi hesabınız üzerinde birlikte kuruyoruz. Satılık ya da kiralık bir portföyü duyururken neden Reklam Yöneticisi'ni tercih ettiğimizi [[post:emlak|emlak reklamı nasıl yapılır rehberimizde]] anlattık.</p>
 """,
     "faq": [
       ("Öne Çıkar ile reklam vermek aynı şey mi?", "Hayır. Öne Çıkar da bir reklamdır ama hedefleme, test ve ölçüm seçenekleri Reklam Yöneticisi'ne göre çok sınırlıdır."),
@@ -486,7 +615,7 @@ POSTS = [
 <h2>Why do results drop after switching to Ads Manager?</h2>
 <p>Ads Manager is powerful, but set up wrong it can perform worse than Boost. A wrong objective, an oversized audience or budgets split too thin are the usual causes. We cover them in [[post:mesaj-gelmiyor|5 reasons your ad gets no messages]].</p>
 <h2>Which one should you choose?</h2>
-<p>To quickly show one post to more people, Boost may be enough. If you want steady messages, sign-ups or sales, a well-built Ads Manager setup is always more efficient in the long run. Want to set it up yourself? In our [[training|live training]] we build it together on your own account.</p>
+<p>To quickly show one post to more people, Boost may be enough. If you want steady messages, sign-ups or sales, a well-built Ads Manager setup is always more efficient in the long run. Want to set it up yourself? In our [[training|live training]] we build it together on your own account. For property listings specifically, see our [[post:emlak|step-by-step guide to real estate Facebook ads]].</p>
 """,
     "faq": [
       ("Is boosting a post the same as running an ad?", "No. Boost is an ad too, but its targeting, testing and measurement options are far more limited than Ads Manager."),

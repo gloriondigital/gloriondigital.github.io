@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/emlak-reklami-nasil-yapilir/",
+   "title": "Emlak reklamı nasıl yapılır? Meta'da adım adım rehber",
+   "excerpt": "Emlak reklamı nasıl yapılır? Meta'da gayrimenkul reklamı için kampanya hedefi, konum, Özel Reklam Kategorisi, yetki belgesi numarası ve form kurulumu.",
+   "tag": "Gayrimenkul",
+   "date": "30 Kasım 2026"
+  },
+  "en": {
+   "url": "/en/blog/real-estate-facebook-ads/",
+   "title": "Real estate Facebook ads: a step-by-step Meta guide",
+   "excerpt": "How to run real estate ads on Facebook and Instagram: the right objective, location, the Housing special ad category, lead forms and listing rules in Turkey.",
+   "tag": "Real Estate",
+   "date": "November 30, 2026"
+  },
+  "minutes": 6
+ },
+ {
+  "tr": {
    "url": "/blog/anaokulu-google-ads/",
    "title": "Anaokulu için Google Ads: kurulum ve Meta'dan farkı",
    "excerpt": "Anaokulu için Google Ads nasıl kurulur? Okul çevresi konum ayarı, veli aramalarına göre anahtar kelime, negatif kelime, arama öğesi ve Meta reklamından farkı.",
