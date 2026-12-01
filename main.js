@@ -1,7 +1,8 @@
 (function () {
   const WA_NUMBER = (typeof WHATSAPP_NUMBER !== "undefined" && WHATSAPP_NUMBER) || "905434945528";
-  const ENDPOINT = (typeof FORM_ENDPOINT !== "undefined" && FORM_ENDPOINT) || "";
   const PANEL = (typeof PANEL_ENDPOINT !== "undefined" && PANEL_ENDPOINT) || "";
+  // Panel adresi girildiyse başvurular SADECE panele gider; Google Sheet'e gönderim durur.
+  const ENDPOINT = PANEL || (typeof FORM_ENDPOINT !== "undefined" && FORM_ENDPOINT) || "";
   // Reklam kaynağı (fbclid/gclid/utm) ilk girişte saklanır; başvuruyla panele gider
   try {
     const q = new URLSearchParams(location.search), a = {};
@@ -17,7 +18,7 @@
         data.service && `Hizmet: ${data.service}`, data.message].filter(Boolean).join(" | ");
       const govde = Object.assign({ ad: data.name, telefon: data.phone, eposta: data.email || "", mesaj,
         sayfa: data.page || location.pathname, kvkk: "1" }, k);
-      fetch(PANEL, { method: "POST", mode: "no-cors", keepalive: true, body: new URLSearchParams(govde) }).catch(() => {});
+      return fetch(PANEL, { method: "POST", mode: "no-cors", keepalive: true, body: new URLSearchParams(govde) }).catch(() => {});
     } catch (e) {}
   };
   // Analytics/pixel events via GTM dataLayer (no personal data is sent)
@@ -217,8 +218,8 @@
       const btn = pf.querySelector('button[type="submit"]');
       btn.disabled = true; st.textContent = m("sending"); st.dataset.kind = "";
       if (ENDPOINT) {
-        panele(data);
-        try { await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) }); } catch (e) {}
+        if (PANEL) panele(data);
+        else try { await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) }); } catch (e) {}
         st.textContent = m("ok");
       } else {
         const text = ["Merhaba, web sitenizden örnek eğitim PDF'ini indirdim.", `Ad Soyad: ${name}`, `Telefon: ${phone}`, `E-posta: ${email}`,
@@ -369,8 +370,8 @@
       btn.disabled = true; show(t("form.sending"), "");
       try {
         // Apps Script web apps don't return CORS headers; no-cors still delivers the request.
-        panele(data);
-        await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) });
+        if (PANEL) panele(data);
+        else await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) });
         show(t("form.ok"), "ok");
         // The conversion is counted once, on the thank-you page (see below), not here.
         // The same phone number sent again within 24 hours is marked as a duplicate and not counted.
