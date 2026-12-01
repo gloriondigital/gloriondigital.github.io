@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/meta-donusum-api-nedir/",
+   "title": "Meta Dönüşüm API nedir? Piksel ile farkı ve kurulumu",
+   "excerpt": "Meta Dönüşüm API nedir, Meta Pikseli ile farkı ne? E-ticaret siteleri için kurulum seçenekleri, tekilleştirme, etkinlik eşleşme kalitesi ve kontrol listesi.",
+   "tag": "E-Ticaret",
+   "date": "1 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/meta-conversions-api-vs-pixel/",
+   "title": "Meta Conversions API vs Pixel: what it is and how to set up",
+   "excerpt": "What is the Meta Conversions API and how is it different from the Meta Pixel? Setup options, deduplication, Event Match Quality and a checklist for stores.",
+   "tag": "E-Commerce",
+   "date": "December 1, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/emlak-reklami-nasil-yapilir/",
    "title": "Emlak reklamı nasıl yapılır? Meta'da adım adım rehber",
    "excerpt": "Emlak reklamı nasıl yapılır? Meta'da gayrimenkul reklamı için kampanya hedefi, konum, Özel Reklam Kategorisi, yetki belgesi numarası ve form kurulumu.",

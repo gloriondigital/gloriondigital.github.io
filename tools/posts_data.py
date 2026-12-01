@@ -13,6 +13,133 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "donusum-api",
+  "date": "2026-12-01",
+  "minutes": 7,
+  "cat": ("E-Ticaret", "E-Commerce"),
+  "related": ["one-cikar", "mesaj-gelmiyor", "gosterilmiyor"],
+  "tr": {
+    "slug": "meta-donusum-api-nedir",
+    "title": "Meta Dönüşüm API nedir? Piksel ile farkı ve kurulumu",
+    "desc": "Meta Dönüşüm API nedir, Meta Pikseli ile farkı ne? E-ticaret siteleri için kurulum seçenekleri, tekilleştirme, etkinlik eşleşme kalitesi ve kontrol listesi.",
+    "answer": "Meta Dönüşüm API (Conversions API), satın alma ve sepete ekleme gibi etkinlikleri tarayıcı yerine sunucunuzdan, uygulamanızdan ya da CRM'inizden Meta'ya gönderen bir bağlantıdır. Pikselin yerine geçmez; Meta, aynı etkinlikleri hem piksel hem Dönüşüm API ile göndermenizi ve çift sayımı event_id ile önlemenizi öneriyor.",
+    "body": """
+<p>E-ticaret reklamlarında en sık duyduğumuz şikâyet şu: “Mağazada satış var ama Reklam Yöneticisi'nde görünmüyor.” Bu farkın bir kısmı ölçümden gelir. Meta Pikseli ziyaretçinin tarayıcısında çalışır; tarayıcı ayarları, reklam engelleyiciler ya da yarıda kalan sayfa yüklemeleri bazı etkinliklerin Meta'ya hiç ulaşmamasına yol açabilir. Dönüşüm API bu açığı kapatmak için var. Bu yazıda ne olduğunu, pikselden farkını ve nasıl kurulduğunu sade bir dille anlatıyoruz.</p>
+<h2>Meta Dönüşüm API nedir?</h2>
+<p>Meta'nın geliştirici dokümanına göre Dönüşüm API; web sitesi, uygulama, işletme mesajlaşması ve çevrim dışı (mağaza içi) etkinliklerini reklamverenin sunucusundan, web sitesi altyapısından, mobil uygulamasından ya da CRM'inden Meta'ya bağlar. Bu yolla gönderilen etkinlikler, pikselle gönderilenler gibi işlenir ve reklam ölçümü ile optimizasyonunda kullanılır (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>Kısacası piksel “ziyaretçinin tarayıcısı Meta'ya haber veriyor”, Dönüşüm API ise “sitenizin sunucusu Meta'ya haber veriyor” demektir.</p>
+<h2>Piksel ile Dönüşüm API arasındaki fark nedir?</h2>
+<table>
+<thead><tr><th></th><th>Meta Pikseli</th><th>Dönüşüm API</th></tr></thead>
+<tbody>
+<tr><td>Nerede çalışır?</td><td>Ziyaretçinin tarayıcısında</td><td>Sunucunuzda, uygulamanızda veya CRM'de</td></tr>
+<tr><td>Hangi etkinlikler?</td><td>Web sitesi etkinlikleri</td><td>Web, uygulama, mesajlaşma ve çevrim dışı etkinlikler</td></tr>
+<tr><td>Kurulum</td><td>Kod veya altyapı eklentisi</td><td>Altyapı entegrasyonu, Gateway ya da doğrudan entegrasyon</td></tr>
+<tr><td>Tarayıcıdan etkilenir mi?</td><td>Evet</td><td>Etkinlik sunucudan gittiği için daha az</td></tr>
+</tbody>
+</table>
+<p>Önemli nokta şu: biri ötekinin alternatifi değil. Meta, Dönüşüm API'yi pikselle birlikte kullanmanızı ve aynı etkinlikleri iki araçla da paylaşmanızı öneriyor; buna “yedekli kurulum” diyor (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/best-practices" target="_blank" rel="noopener">Meta for Developers, en iyi uygulamalar</a>).</p>
+<h2>Dönüşüm API neden önemli?</h2>
+<p>Reklamın neyi getirdiğini göremezseniz bütçeyi doğru reklama kaydıramazsınız. Meta'nın dokümanına göre yalnızca bir Meta hesabıyla eşleştirilebilen etkinlikler reklam atfı ve teslimat optimizasyonu için kullanılabiliyor; eşleşme kalitesi ne kadar yüksekse o kadar iyi. Satın alma hedefli bir kampanyada Meta'nın daha fazla gerçek satış görmesi, algoritmanın benzer alıcıları bulmasına yardım eder. “Öne Çıkar” yerine Reklam Yöneticisi'ni seçmenin en büyük sebeplerinden biri de bu ölçüm gücüdür; farkı [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</p>
+<h2>Dönüşüm API nasıl kurulur?</h2>
+<p>Meta, entegrasyon yöntemlerinin emek, maliyet ve sunduğu özellikler bakımından farklılaştığını belirtiyor (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/get-started" target="_blank" rel="noopener">Meta for Developers, başlangıç</a>). Pratikte üç yol var:</p>
+<ul>
+<li><strong>Altyapı entegrasyonu:</strong> Kullandığınız e-ticaret altyapısının resmî Meta entegrasyonu varsa en kolay yol genellikle budur.</li>
+<li><strong>Dönüşüm API Gateway:</strong> Olaylar Yöneticisi'nden başlatılır, kendi AWS hesabınızda barındırılır; Meta kurulumun yaklaşık 30–40 dakika sürdüğünü, verinin ise 5 dakika ile 2 saat içinde görünmeye başladığını belirtiyor (<a href="https://developers.facebook.com/documentation/ads-commerce/gateway-products/conversions-api-gateway/setup" target="_blank" rel="noopener">Meta for Developers, Gateway kurulumu</a>).</li>
+<li><strong>Doğrudan entegrasyon:</strong> Yazılımcınız etkinlikleri sunucudan API ile gönderir; en esnek ama en çok emek isteyen yoldur.</li>
+</ul>
+<p>Hangi yolu seçerseniz seçin, temel adımlar aynıdır:</p>
+<ol>
+<li><strong>Piksel kimliğinizi bulun.</strong> Meta'ya göre sitenizde zaten bir piksel varsa tarayıcı ve sunucu etkinlikleri için aynı piksel kimliğini kullanmalısınız.</li>
+<li><strong>Erişim jetonu oluşturun.</strong> Olaylar Yöneticisi'nde pikseli seçip Ayarlar sekmesindeki Dönüşüm API bölümünden jeton oluşturulur; bu seçeneği işletmede geliştirici yetkisi olan kullanıcılar görür.</li>
+<li><strong>Önemli etkinlikleri seçin.</strong> E-ticarette genellikle ürün görüntüleme, sepete ekleme, ödeme başlatma ve satın alma yeterlidir. Satın alma etkinliğinde tutar ve para birimini mutlaka gönderin.</li>
+<li><strong>Müşteri bilgisi parametrelerini ekleyin.</strong> E-posta, telefon, ad-soyad, IP adresi ve tarayıcı çerezleri (fbp, fbc) eşleşmeyi güçlendirir. Meta, Business SDK kullanmıyorsanız bu bilgileri göndermeden önce hash'lemenizi öneriyor. Kişisel veri paylaşımında KVKK yükümlülüklerinizi ve aydınlatma metninizi ayrıca gözden geçirin.</li>
+<li><strong>Tekilleştirmeyi kurun.</strong> Aynı satın alma hem pikselden hem sunucudan gidiyorsa iki kez sayılmaması gerekir (aşağıda anlattık).</li>
+<li><strong>Test edin.</strong> Olaylar Yöneticisi'ndeki Test Etkinlikleri aracıyla bir deneme siparişi verip etkinliklerin geldiğini kontrol edin.</li>
+</ol>
+<h2>Aynı satış iki kez sayılır mı? Tekilleştirme nasıl çalışır?</h2>
+<p>Doğru kurulmazsa evet. Meta'nın önerdiği yöntemde pikseldeki etkinlik adı ile sunucudaki <code>event_name</code> aynı, pikseldeki <code>eventID</code> ile sunucudaki <code>event_id</code> de aynı olmalıdır. Aynı piksel için aynı etkinlik adı ve kimlikle 48 saat içinde gelen sonraki etkinlikler atılır (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events" target="_blank" rel="noopener">Meta for Developers, tekilleştirme</a>). Pratikte sipariş numarasını event_id olarak kullanmak işi kolaylaştırır.</p>
+<h2>Kurulumun doğru çalıştığını nasıl anlarsınız?</h2>
+<ul>
+<li><strong>Olaylar Yöneticisi'ne bakın:</strong> Meta'ya göre gönderilen etkinlikler yaklaşık 20 dakika içinde genel bakış ekranında doğrulanabilir.</li>
+<li><strong>Etkinlik eşleşme kalitesini izleyin:</strong> 1 ile 10 arasında puanlanır; Meta 6,0 ve üzerini hedeflemenizi öneriyor. Bu puan şu an yalnızca web etkinlikleri için gösteriliyor (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/verifying-setup" target="_blank" rel="noopener">Meta for Developers, kurulumu doğrulama</a>).</li>
+<li><strong>Tekilleştirme sekmesini kontrol edin:</strong> Etkinlik ayrıntılarında tekilleştirilen etkinlik oranını ve tekilleştirme anahtarı kullanım oranını görürsünüz.</li>
+<li><strong>Güncelliğe dikkat edin:</strong> Etkinlikleri gerçek zamanlı ya da gerçek zamana yakın gönderin; saatlerce bekleyen toplu gönderimler optimizasyonu zayıflatır.</li>
+</ul>
+<h2>Dönüşüm API her sorunu çözer mi?</h2>
+<p>Hayır. Dönüşüm API ölçümü güçlendirir ama zayıf bir teklifi ya da yanlış kampanya hedefini düzeltmez. Reklamınız gösterim alıp sonuç getirmiyorsa önce [[post:mesaj-gelmiyor|gösterim alıp sonuç getirmeyen reklamların 5 sebebini]] kontrol edin. Ölçüm altyapısı oturduktan sonra katalog, yeniden hedefleme ve ROAS takibi anlam kazanır.</p>
+<h2>Nasıl destek alabilirsiniz?</h2>
+<p>Piksel, Dönüşüm API ve katalog kurulumunu reklam yönetimiyle birlikte ele aldığımız [[services|e-ticaret büyüme hizmetimize]] bakabilirsiniz. Olaylar Yöneticisi'ni kendiniz okumayı öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kendi hesabınız üzerinde birlikte çalışıyoruz.</p>
+""",
+    "faq": [
+      ("Dönüşüm API pikselin yerine geçer mi?", "Hayır. Meta, Dönüşüm API'yi pikselle birlikte kullanmanızı ve aynı etkinlikleri iki araçla da göndermenizi öneriyor. Çift sayımı önlemek için event_id ile tekilleştirme kurulmalıdır."),
+      ("Dönüşüm API kurmak için yazılımcı gerekir mi?", "Altyapınızın resmî Meta entegrasyonu varsa çoğu zaman gerekmez. Doğrudan entegrasyon için yazılımcı, Gateway için ise AWS hesabına erişim gerekir."),
+      ("Tekilleştirme için hangi bilgiler eşleşmeli?", "Meta'nın önerdiği yöntemde pikseldeki etkinlik adı ve eventID ile sunucudaki event_name ve event_id aynı olmalıdır. Aynı etkinlik 48 saat içinde ikinci kez gelirse atılır."),
+      ("Etkinlik eşleşme kalitesi kaç olmalı?", "Meta, 1–10 arasındaki bu puanda 6,0 ve üzerini hedeflemenizi öneriyor. Puanı yükseltmenin yolu e-posta, telefon ve çerez gibi müşteri bilgisi parametrelerini eksiksiz göndermektir."),
+    ],
+  },
+  "en": {
+    "slug": "meta-conversions-api-vs-pixel",
+    "title": "Meta Conversions API vs Pixel: what it is and how to set up",
+    "desc": "What is the Meta Conversions API and how is it different from the Meta Pixel? Setup options, deduplication, Event Match Quality and a checklist for stores.",
+    "answer": "The Meta Conversions API sends events such as purchases and add-to-carts to Meta from your server, app or CRM instead of the visitor's browser. It doesn't replace the Pixel: Meta recommends sending the same events through both and deduplicating them with a shared event_id.",
+    "body": """
+<p>The complaint we hear most from online stores: “We're getting orders, but Ads Manager doesn't show them.” Part of that gap is measurement. The Meta Pixel runs in the visitor's browser, so browser settings, ad blockers or pages that never finish loading can stop some events from ever reaching Meta. The Conversions API exists to close that gap. Here's what it is, how it differs from the Pixel and how to set it up.</p>
+<h2>What is the Meta Conversions API?</h2>
+<p>According to Meta's developer documentation, the Conversions API connects website, app, business messaging and offline events from an advertiser's server, website platform, mobile app or CRM to Meta. Those events are processed like Pixel events and used for ad measurement and optimization (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>Put simply: with the Pixel, the shopper's browser tells Meta what happened; with the Conversions API, your store's server does.</p>
+<h2>Conversions API vs Pixel: what's the difference?</h2>
+<table>
+<thead><tr><th></th><th>Meta Pixel</th><th>Conversions API</th></tr></thead>
+<tbody>
+<tr><td>Where it runs</td><td>The visitor's browser</td><td>Your server, app or CRM</td></tr>
+<tr><td>Events</td><td>Website events</td><td>Web, app, messaging and offline events</td></tr>
+<tr><td>Setup</td><td>Code snippet or platform plugin</td><td>Platform integration, Gateway or direct integration</td></tr>
+<tr><td>Affected by the browser?</td><td>Yes</td><td>Less, since events come from the server</td></tr>
+</tbody>
+</table>
+<p>The key point: it's not either-or. Meta recommends using the Conversions API in addition to the Pixel and sharing the same events through both — what it calls a “redundant setup” (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/best-practices" target="_blank" rel="noopener">Meta for Developers, best practices</a>).</p>
+<h2>Why does the Conversions API matter for your ads?</h2>
+<p>If you can't see what an ad brings in, you can't move budget to the ads that work. Meta's documentation says only events matched to a Meta account can be used for attribution and delivery optimization, and the higher the match quality, the better. On a purchase campaign, Meta seeing more real sales helps it find more people like your buyers. That measurement power is also one of the main reasons to choose Ads Manager over the Boost button — see our [[post:one-cikar|Boost vs Ads Manager comparison]].</p>
+<h2>How do you set up the Conversions API?</h2>
+<p>Meta notes that integration methods vary by level of effort, cost and the features they enable (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/get-started" target="_blank" rel="noopener">Meta for Developers, get started</a>). In practice there are three routes:</p>
+<ul>
+<li><strong>Platform integration:</strong> if your e-commerce platform has an official Meta integration, this is usually the easiest path.</li>
+<li><strong>Conversions API Gateway:</strong> started from Events Manager and hosted in your own AWS account. Meta says setup takes about 30–40 minutes and data can take 5 minutes to 2 hours to appear (<a href="https://developers.facebook.com/documentation/ads-commerce/gateway-products/conversions-api-gateway/setup" target="_blank" rel="noopener">Meta for Developers, Gateway setup</a>).</li>
+<li><strong>Direct integration:</strong> your developer sends events from the server through the API — the most flexible route, and the most work.</li>
+</ul>
+<p>Whichever route you take, the core steps are the same:</p>
+<ol>
+<li><strong>Find your Pixel ID.</strong> Meta says that if your site already has a Pixel, use the same Pixel ID for browser and server events.</li>
+<li><strong>Generate an access token.</strong> In Events Manager, select the Pixel and generate a token under Conversions API in the Settings tab; only users with developer privileges for the business see this option.</li>
+<li><strong>Pick the events that matter.</strong> For most stores that's ViewContent, AddToCart, InitiateCheckout and Purchase. Always send value and currency with Purchase.</li>
+<li><strong>Add customer information parameters.</strong> Email, phone, name, IP address and the fbp and fbc cookies improve matching. Meta recommends hashing this data before sending if you don't use its Business SDK. Check your privacy notice and data-protection obligations too.</li>
+<li><strong>Set up deduplication</strong> so a purchase sent by both the Pixel and the server isn't counted twice (see below).</li>
+<li><strong>Test it.</strong> Place a test order and confirm the events arrive in the Test Events tool in Events Manager.</li>
+</ol>
+<h2>Will the same sale be counted twice? How deduplication works</h2>
+<p>It can be, if you skip this step. With Meta's recommended method, the Pixel event name must match the server's <code>event_name</code> and the Pixel's <code>eventID</code> must match the server's <code>event_id</code>. Later events with the same name and ID for the same Pixel within 48 hours are discarded (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events" target="_blank" rel="noopener">Meta for Developers, deduplication</a>). Using the order number as the event_id keeps it simple.</p>
+<h2>How do you know your setup is working?</h2>
+<ul>
+<li><strong>Check Events Manager:</strong> Meta says events should be verifiable on the overview screen within about 20 minutes of being sent.</li>
+<li><strong>Watch Event Match Quality:</strong> it's scored from 1 to 10 and Meta suggests aiming for 6.0 or higher. It's currently available for web events only (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/verifying-setup" target="_blank" rel="noopener">Meta for Developers, verifying setup</a>).</li>
+<li><strong>Open the deduplication tab:</strong> event details show the rate of events deduplicated and the rate of deduplication key usage.</li>
+<li><strong>Mind freshness:</strong> send events in real time or close to it; batches that sit for hours weaken optimization.</li>
+</ul>
+<h2>Does the Conversions API fix everything?</h2>
+<p>No. It strengthens measurement, but it won't fix a weak offer or the wrong campaign objective. If your ad gets impressions but no results, first work through [[post:mesaj-gelmiyor|5 reasons an ad gets impressions but no messages]]. Once tracking is solid, catalog ads, retargeting and ROAS tracking start to pay off.</p>
+<h2>How can we help?</h2>
+<p>Our [[services|e-commerce growth service]] covers Pixel, Conversions API and catalog setup together with ad management. If you'd rather learn to read Events Manager yourself, our [[training|live Meta ads training]] works through it on your own account.</p>
+""",
+    "faq": [
+      ("Does the Conversions API replace the Meta Pixel?", "No. Meta recommends using the Conversions API alongside the Pixel and sending the same events through both, with event_id deduplication to avoid double counting."),
+      ("Do I need a developer to set up the Conversions API?", "Often not, if your platform has an official Meta integration. A direct integration needs a developer, and the Gateway needs access to an AWS account."),
+      ("What has to match for deduplication?", "With Meta's recommended method, the Pixel event name and eventID must match the server's event_name and event_id. A duplicate received within 48 hours is discarded."),
+      ("What is a good Event Match Quality score?", "Meta suggests aiming for 6.0 or higher on its 1–10 scale. Sending complete customer information such as email, phone and cookie values is the main way to raise it."),
+    ],
+  },
+},
+{
   "key": "emlak",
   "date": "2026-11-30",
   "minutes": 6,
@@ -584,7 +711,7 @@ POSTS = [
 <li><strong>Doğru hedef:</strong> Mesaj, form veya satış gibi net bir sonuç için optimize edersiniz.</li>
 <li><strong>Kitle kontrolü:</strong> Lokasyon, ilgi alanı, benzer kitle ve yeniden hedefleme kullanırsınız.</li>
 <li><strong>Test:</strong> Farklı görsel ve metinleri aynı anda deneyip kazananı bulursunuz.</li>
-<li><strong>Ölçüm:</strong> Piksel ve dönüşüm takibiyle reklamın gerçekten ne getirdiğini görürsünüz.</li>
+<li><strong>Ölçüm:</strong> Piksel ve dönüşüm takibiyle reklamın gerçekten ne getirdiğini görürsünüz; e-ticarette bunun için [[post:donusum-api|Meta Dönüşüm API ile pikseli birlikte kurmanızı]] öneriyoruz.</li>
 </ul>
 <h2>Reklam Yöneticisi'ne geçince sonuçlar neden düşer?</h2>
 <p>Reklam Yöneticisi güçlüdür ama yanlış kurulursa Öne Çıkar'dan bile kötü sonuç verebilir. Yanlış hedef, gereksiz geniş kitle ya da çok küçük parçalara bölünmüş bütçe en yaygın sebeplerdir. Ayrıntıları [[post:mesaj-gelmiyor|mesaj gelmeyen reklamların 5 sebebi]] yazısında anlattık.</p>
@@ -610,7 +737,7 @@ POSTS = [
 <li><strong>The right objective:</strong> optimize for a clear result like messages, leads or sales.</li>
 <li><strong>Audience control:</strong> use location, interests, lookalikes and retargeting.</li>
 <li><strong>Testing:</strong> try different images and copy at once and find the winner.</li>
-<li><strong>Measurement:</strong> with the pixel and conversion tracking you see what the ad really brings in.</li>
+<li><strong>Measurement:</strong> with the pixel and conversion tracking you see what the ad really brings in; for online stores we recommend pairing it with the [[post:donusum-api|Meta Conversions API]].</li>
 </ul>
 <h2>Why do results drop after switching to Ads Manager?</h2>
 <p>Ads Manager is powerful, but set up wrong it can perform worse than Boost. A wrong objective, an oversized audience or budgets split too thin are the usual causes. We cover them in [[post:mesaj-gelmiyor|5 reasons your ad gets no messages]].</p>
