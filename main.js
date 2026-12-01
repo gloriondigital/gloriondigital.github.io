@@ -1,6 +1,25 @@
 (function () {
   const WA_NUMBER = (typeof WHATSAPP_NUMBER !== "undefined" && WHATSAPP_NUMBER) || "905434945528";
   const ENDPOINT = (typeof FORM_ENDPOINT !== "undefined" && FORM_ENDPOINT) || "";
+  const PANEL = (typeof PANEL_ENDPOINT !== "undefined" && PANEL_ENDPOINT) || "";
+  // Reklam kaynağı (fbclid/gclid/utm) ilk girişte saklanır; başvuruyla panele gider
+  try {
+    const q = new URLSearchParams(location.search), a = {};
+    ["fbclid", "gclid", "utm_source", "utm_medium", "utm_campaign"].forEach(k => { if (q.get(k)) a[k] = q.get(k); });
+    if (Object.keys(a).length) sessionStorage.setItem("gd_kaynak", JSON.stringify(a));
+  } catch (e) {}
+  // Başvuruyu Glorion Panel'e de gönder (Sheet'e gönderimden bağımsız; hata olursa formu etkilemez)
+  const panele = data => {
+    if (!PANEL) return;
+    try {
+      let k = {}; try { k = JSON.parse(sessionStorage.getItem("gd_kaynak") || "{}"); } catch (e) {}
+      const mesaj = [data.business && `İşletme: ${data.business}`, data.sector && `Sektör: ${data.sector}`,
+        data.service && `Hizmet: ${data.service}`, data.message].filter(Boolean).join(" | ");
+      const govde = Object.assign({ ad: data.name, telefon: data.phone, eposta: data.email || "", mesaj,
+        sayfa: data.page || location.pathname, kvkk: "1" }, k);
+      fetch(PANEL, { method: "POST", mode: "no-cors", keepalive: true, body: new URLSearchParams(govde) }).catch(() => {});
+    } catch (e) {}
+  };
   // Analytics/pixel events via GTM dataLayer (no personal data is sent)
   const track = (event, params) => { window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({ event }, params || {})); };
   // Instagram link clicks → GTM (Meta + Google conversions are set up there)
@@ -198,6 +217,7 @@
       const btn = pf.querySelector('button[type="submit"]');
       btn.disabled = true; st.textContent = m("sending"); st.dataset.kind = "";
       if (ENDPOINT) {
+        panele(data);
         try { await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) }); } catch (e) {}
         st.textContent = m("ok");
       } else {
@@ -349,6 +369,7 @@
       btn.disabled = true; show(t("form.sending"), "");
       try {
         // Apps Script web apps don't return CORS headers; no-cors still delivers the request.
+        panele(data);
         await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) });
         show(t("form.ok"), "ok");
         // The conversion is counted once, on the thank-you page (see below), not here.
