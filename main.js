@@ -16,11 +16,16 @@
       let k = {}; try { k = JSON.parse(sessionStorage.getItem("gd_kaynak") || "{}"); } catch (e) {}
       const mesaj = [data.business && `İşletme: ${data.business}`, data.sector && `Sektör: ${data.sector}`,
         data.service && `Hizmet: ${data.service}`, data.message].filter(Boolean).join(" | ");
+      // Meta eşleştirme: _fbp/_fbc çerezleri (yoksa fbclid'den fbc üretilir) ve piksel ile aynı event_id
+      const cerez = n => { const m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; };
+      const fbc = cerez("_fbc") || (k.fbclid ? `fb.1.${Date.now()}.${k.fbclid}` : "");
       const govde = Object.assign({ ad: data.name, telefon: data.phone, eposta: data.email || "", mesaj,
-        sayfa: data.page || location.pathname, kvkk: "1" }, k);
+        sayfa: data.page || location.pathname, kvkk: "1",
+        event_id: data.lead_id || "", fbp: cerez("_fbp"), fbc, kaynak_url: location.href.split("?")[0] }, k);
       return fetch(PANEL, { method: "POST", mode: "no-cors", keepalive: true, body: new URLSearchParams(govde) }).catch(() => {});
     } catch (e) {}
   };
+  const yeniLeadId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   // Analytics/pixel events via GTM dataLayer (no personal data is sent)
   const track = (event, params) => { window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({ event }, params || {})); };
   // Instagram link clicks → GTM (Meta + Google conversions are set up there)
@@ -214,7 +219,8 @@
         st.textContent = m("err"); st.dataset.kind = "err"; return;
       }
       const data = { name, phone, email, business: (fd.get("business") || "").trim(), sector: "",
-                     service: "Örnek PDF indirme", message: "Örnek eğitim PDF'ini indirdi", language: current, page: location.pathname };
+                     service: "Örnek PDF indirme", message: "Örnek eğitim PDF'ini indirdi", language: current, page: location.pathname,
+                     lead_id: yeniLeadId() };
       const btn = pf.querySelector('button[type="submit"]');
       btn.disabled = true; st.textContent = m("sending"); st.dataset.kind = "";
       if (ENDPOINT) {
@@ -228,7 +234,7 @@
         st.textContent = m("wa");
       }
       st.dataset.kind = "ok";
-      track("lead_form_submit", { form_name: "ornek_pdf", service: "Örnek PDF indirme", sector: "" });
+      track("lead_form_submit", { form_name: "ornek_pdf", service: "Örnek PDF indirme", sector: "", lead_id: data.lead_id });
       unlocked = true;
       try { localStorage.setItem("gd-pdf", "1"); } catch (e) {}
       downloadPdf();
@@ -350,7 +356,8 @@
         service: fd.get("service") || "",
         message: (fd.get("message") || "").trim(),
         language: current,
-        page: location.pathname
+        page: location.pathname,
+        lead_id: yeniLeadId()
       };
 
       if (!ENDPOINT) {
@@ -383,7 +390,7 @@
           localStorage.setItem("gd-lead-last", JSON.stringify({ k: key, ts: Date.now() }));
         } catch (e) {}
         const lead = { form_name: form.dataset.formName || "on_gorusme", service: data.service, sector: data.sector, dup,
-                       ts: Date.now(), lead_id: Date.now().toString(36) + Math.random().toString(36).slice(2, 8) };
+                       ts: Date.now(), lead_id: data.lead_id };
         let stored = false;
         try { sessionStorage.setItem("gd-lead", JSON.stringify(lead)); stored = true; } catch (e) {}
         if (stored) {
