@@ -105,19 +105,19 @@ const POSTS = [
  {
   "tr": {
    "url": "/blog/one-cikar-mi-reklam-yoneticisi-mi/",
-   "title": "“Öne Çıkar” mı, Reklam Yöneticisi mi? Farkı ve doğru seçim",
-   "excerpt": "İnstagram'daki Öne Çıkar butonu ile Meta Reklam Yöneticisi arasındaki fark: hedefleme, test, ölçüm ve hangisinin ne zaman kullanılacağı.",
+   "title": "Öne Çıkar mı, Reklam Yöneticisi mi? Farklar ve doğru seçim",
+   "excerpt": "Öne Çıkar ile Meta Reklam Yöneticisi arasındaki farklar: hedef, kitle, test, ölçüm ve bütçe. Hangisi ne zaman seçilmeli, gönderiden kampanyaya nasıl geçilir?",
    "tag": "Başlangıç",
    "date": "21 Ekim 2026"
   },
   "en": {
    "url": "/en/blog/boost-or-ads-manager/",
-   "title": "Boost post vs Ads Manager: which gets better results?",
-   "excerpt": "Boost post or Meta Ads Manager? Compare objectives, targeting, testing and tracking, and see when boosting a Facebook or Instagram post is enough.",
+   "title": "Boost post vs Ads Manager: differences and which to use",
+   "excerpt": "Boost post or Meta Ads Manager? See the key differences in objectives, targeting, testing and tracking, when boosting is enough, and how to move a boost over.",
    "tag": "Basics",
    "date": "October 21, 2026"
   },
-  "minutes": 3
+  "minutes": 6
  },
  {
   "tr": {

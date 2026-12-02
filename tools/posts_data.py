@@ -694,18 +694,32 @@ POSTS = [
 {
   "key": "one-cikar",
   "date": "2026-10-21",
-  "minutes": 3,
+  "updated": "2026-12-02",
+  "minutes": 6,
   "cat": ("Başlangıç", "Basics"),
-  "related": ["mesaj-gelmiyor", "gosterilmiyor", "anaokulu"],
+  "related": ["mesaj-gelmiyor", "gosterilmiyor", "donusum-api"],
   "tr": {
     "slug": "one-cikar-mi-reklam-yoneticisi-mi",
-    "title": "“Öne Çıkar” mı, Reklam Yöneticisi mi? Farkı ve doğru seçim",
-    "desc": "Instagram'daki Öne Çıkar butonu ile Meta Reklam Yöneticisi arasındaki fark: hedefleme, test, ölçüm ve hangisinin ne zaman kullanılacağı.",
-    "answer": "Öne Çıkar, mevcut bir gönderiyi birkaç dokunuşla reklama çeviren hızlı ama sınırlı bir araçtır. Meta Reklam Yöneticisi ise kampanya hedefi, kitle, test ve dönüşüm ölçümü üzerinde tam kontrol verir. Tek bir gönderiyi hızlıca yaymak için Öne Çıkar yeterli olabilir; düzenli mesaj, kayıt veya satış hedefliyorsanız doğru kurulmuş Reklam Yöneticisi her zaman daha verimlidir.",
+    "title": "Öne Çıkar mı, Reklam Yöneticisi mi? Farklar ve doğru seçim",
+    "desc": "Öne Çıkar ile Meta Reklam Yöneticisi arasındaki farklar: hedef, kitle, test, ölçüm ve bütçe. Hangisi ne zaman seçilmeli, gönderiden kampanyaya nasıl geçilir?",
+    "answer": "Öne Çıkar, mevcut bir gönderiyi birkaç dokunuşla reklama çeviren hızlı ama sınırlı bir araçtır. Meta Reklam Yöneticisi ise kampanya hedefi, kitle, yerleşim, test ve dönüşüm ölçümü üzerinde tam kontrol verir. Tek bir gönderiyi hızlıca yaymak için Öne Çıkar yeterli olabilir; düzenli mesaj, kayıt veya satış hedefliyorsanız doğru kurulmuş bir Reklam Yöneticisi kampanyası genellikle daha verimlidir.",
     "body": """
-<p>“Öne Çıkar yaptığımda mesaj geliyordu, şimdi reklam veriyoruz ama kimse yazmıyor.” Bu cümleyi işletme sahiplerinden çok sık duyuyoruz. Asıl mesele butonun kendisi değil, arkasındaki [[services|reklam kurgusu]].</p>
+<p>“Öne Çıkar yaptığımda mesaj geliyordu, şimdi reklam veriyoruz ama kimse yazmıyor.” Bu cümleyi işletme sahiplerinden çok sık duyuyoruz. Asıl mesele butonun kendisi değil, arkasındaki [[services|reklam kurgusu]]. Bu yazıda iki aracın farkını, hangisini ne zaman seçmeniz gerektiğini ve Öne Çıkar'dan Reklam Yöneticisi'ne nasıl geçeceğinizi anlatıyoruz.</p>
 <h2>Öne Çıkar nedir?</h2>
-<p>Mevcut bir gönderiyi birkaç dokunuşla reklama çeviren hızlı bir araçtır. Kolaydır ama hedefleme, yerleşim ve ölçüm seçenekleri sınırlıdır.</p>
+<p>Facebook sayfanızdaki ya da İnstagram profilinizdeki mevcut bir gönderiyi birkaç dokunuşla reklama çeviren hızlı bir araçtır. Gönderinin altındaki butona basar; hedefi, kitleyi, bütçeyi ve süreyi seçer, ödemeyi onaylarsınız (<a href="https://www.facebook.com/business/help/347839548598012" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi: Facebook'ta gönderi öne çıkarma</a>, <a href="https://www.facebook.com/business/help/1067656009937668" target="_blank" rel="noopener">İnstagram gönderisi öne çıkarma</a>). Kolaydır ama hedefleme, yerleşim ve ölçüm seçenekleri sınırlıdır.</p>
+<h2>Öne Çıkar ile Reklam Yöneticisi arasındaki farklar nelerdir?</h2>
+<table>
+<thead><tr><th></th><th>Öne Çıkar</th><th>Reklam Yöneticisi</th></tr></thead>
+<tbody>
+<tr><td>Nereden açılır?</td><td>Gönderinin altındaki butondan</td><td>Reklam Yöneticisi panelinden</td></tr>
+<tr><td>Reklam içeriği</td><td>Yalnızca mevcut bir gönderi</td><td>Mevcut gönderi veya sıfırdan reklam, birden fazla varyasyon</td></tr>
+<tr><td>Kampanya hedefi</td><td>Sınırlı hedef seçenekleri</td><td>Bilinirlik, trafik, etkileşim, potansiyel müşteri, satış gibi hedefler</td></tr>
+<tr><td>Kitle</td><td>Temel konum, yaş ve ilgi alanı seçimi</td><td>Özel kitle, benzer kitle, yeniden hedefleme, hariç tutma</td></tr>
+<tr><td>Test</td><td>Pratikte tek reklam</td><td>Aynı kampanyada farklı görsel ve metinleri karşılaştırma</td></tr>
+<tr><td>Ölçüm</td><td>Temel sonuçlar</td><td>Piksel ve dönüşüm takibiyle ayrıntılı raporlama</td></tr>
+</tbody>
+</table>
+<p>Özetle Öne Çıkar “bu gönderiyi daha çok kişi görsün” der; Reklam Yöneticisi ise “şu sonucu, şu kitleden, şu bütçeyle getir” diye kurulur.</p>
 <h2>Reklam Yöneticisi neyi farklı yapar?</h2>
 <ul>
 <li><strong>Doğru hedef:</strong> Mesaj, form veya satış gibi net bir sonuç için optimize edersiniz.</li>
@@ -713,25 +727,60 @@ POSTS = [
 <li><strong>Test:</strong> Farklı görsel ve metinleri aynı anda deneyip kazananı bulursunuz.</li>
 <li><strong>Ölçüm:</strong> Piksel ve dönüşüm takibiyle reklamın gerçekten ne getirdiğini görürsünüz; e-ticarette bunun için [[post:donusum-api|Meta Dönüşüm API ile pikseli birlikte kurmanızı]] öneriyoruz.</li>
 </ul>
+<h2>Öne Çıkar ne zaman yeterlidir?</h2>
+<p>Öne Çıkar'ı tamamen kötü bir araç olarak görmüyoruz. Şu durumlarda işinizi görebilir:</p>
+<ul>
+<li>Zaten iyi etkileşim almış tek bir gönderiyi yerel çevrenizde daha çok kişiye göstermek istiyorsanız,</li>
+<li>Bir etkinliği, açılışı ya da kısa süreli bir duyuruyu hızlıca yaymak istiyorsanız,</li>
+<li>Reklam hesabınız yeni ve küçük bir bütçeyle platformu tanımak istiyorsanız.</li>
+</ul>
+<p>Ama düzenli mesaj, kayıt ya da satış bekliyorsanız, sonucu ölçmeden ve test etmeden bütçe artırmak çoğu zaman parayı tahmine harcamak demektir.</p>
 <h2>Reklam Yöneticisi'ne geçince sonuçlar neden düşer?</h2>
 <p>Reklam Yöneticisi güçlüdür ama yanlış kurulursa Öne Çıkar'dan bile kötü sonuç verebilir. Yanlış hedef, gereksiz geniş kitle ya da çok küçük parçalara bölünmüş bütçe en yaygın sebeplerdir. Ayrıntıları [[post:mesaj-gelmiyor|mesaj gelmeyen reklamların 5 sebebi]] yazısında anlattık.</p>
+<h2>Öne Çıkar'dan Reklam Yöneticisi'ne nasıl geçilir?</h2>
+<p>İyi çalışan bir gönderiyi kaybetmeden Reklam Yöneticisi'ne taşıyabilirsiniz. Meta, sayfa gönderilerinden Reklam Yöneticisi'nde reklam oluşturmayı destekliyor (<a href="https://www.facebook.com/business/help/286603491434313" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Biz şu sırayı izliyoruz:</p>
+<ol>
+<li><strong>Hedefi belirleyin:</strong> Mesaj mı, form mu, satış mı? Kampanya hedefini buna göre seçin.</li>
+<li><strong>Mevcut gönderiyi seçin:</strong> Reklam düzeyinde yeni reklam yazmak yerine mevcut gönderiyi kullanın; böylece gönderinin beğeni ve yorumları reklamda görünmeye devam eder.</li>
+<li><strong>Kitleyi daraltmadan kurun:</strong> Konumu gerçekten hizmet verdiğiniz bölgeyle sınırlayın, ilgi alanlarını üst üste yığmayın.</li>
+<li><strong>Bir varyasyon ekleyin:</strong> Aynı reklam setine farklı görsel ya da açılış cümlesiyle ikinci bir reklam koyun.</li>
+<li><strong>Ölçümü kontrol edin:</strong> Mesaj, form veya satış sonuçlarının raporda görüldüğünden emin olun.</li>
+<li><strong>Birkaç gün bekleyin:</strong> İlk günlerde sık değişiklik yapmayın; karar vermeden önce yeterli sonuç birikmesine izin verin.</li>
+</ol>
+<h2>Öne Çıkar butonu neden görünmüyor?</h2>
+<p>Bazı gönderilerde ya da hesap durumlarında Öne Çıkar seçeneği kullanılamayabilir; Meta olası sebepleri ayrı bir yardım sayfasında listeliyor (<a href="https://www.facebook.com/business/help/1575107409431290" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi: Öne Çıkar kullanılamıyor</a>). Buton görünüyor, reklam onaylanıyor ama yine de yayına girmiyorsa [[post:gosterilmiyor|reklamın aktif olup gösterilmemesinin 7 sebebine]] bakın.</p>
 <h2>Hangisini seçmeli?</h2>
-<p>Tek bir gönderiyi hızlıca daha çok kişiye göstermek istiyorsanız Öne Çıkar yeterli olabilir. Düzenli mesaj, kayıt ya da satış hedefliyorsanız Reklam Yöneticisi'ni doğru kurgulamak uzun vadede her zaman daha verimlidir. Kurulumu kendiniz yapmak isterseniz [[training|canlı eğitimde]] kendi hesabınız üzerinde birlikte kuruyoruz. Satılık ya da kiralık bir portföyü duyururken neden Reklam Yöneticisi'ni tercih ettiğimizi [[post:emlak|emlak reklamı nasıl yapılır rehberimizde]] anlattık.</p>
+<p>Tek bir gönderiyi hızlıca daha çok kişiye göstermek istiyorsanız Öne Çıkar yeterli olabilir. Düzenli mesaj, kayıt ya da satış hedefliyorsanız Reklam Yöneticisi'ni doğru kurgulamak uzun vadede genellikle daha verimlidir. Kurulumu kendiniz yapmak isterseniz [[training|canlı eğitimde]] kendi hesabınız üzerinde birlikte kuruyoruz. Satılık ya da kiralık bir portföyü duyururken neden Reklam Yöneticisi'ni tercih ettiğimizi [[post:emlak|emlak reklamı nasıl yapılır rehberimizde]] anlattık.</p>
 """,
     "faq": [
       ("Öne Çıkar ile reklam vermek aynı şey mi?", "Hayır. Öne Çıkar da bir reklamdır ama hedefleme, test ve ölçüm seçenekleri Reklam Yöneticisi'ne göre çok sınırlıdır."),
-      ("Küçük bir işletme Reklam Yöneticisi kullanmalı mı?", "Düzenli müşteri hedefliyorsa evet. Küçük bütçede bile doğru hedef ve dar bir kitleyle Reklam Yöneticisi daha verimli sonuç verir."),
+      ("Küçük bir işletme Reklam Yöneticisi kullanmalı mı?", "Düzenli müşteri hedefliyorsa evet. Küçük bütçede bile doğru hedef ve odaklı bir kitleyle Reklam Yöneticisi genellikle daha verimli sonuç verir."),
+      ("Öne çıkardığım gönderiyi Reklam Yöneticisi'nde kullanabilir miyim?", "Evet. Reklam Yöneticisi'nde reklam oluştururken mevcut gönderiyi seçebilirsiniz; böylece gönderinin beğeni ve yorumları reklamda görünmeye devam eder."),
+      ("Öne Çıkar butonu neden görünmüyor?", "Bazı gönderi türlerinde, reklam politikalarına takılan içeriklerde ya da hesap kısıtlamalarında Öne Çıkar kullanılamayabilir. Meta'nın yardım sayfasında olası sebepler listeleniyor."),
     ],
   },
   "en": {
     "slug": "boost-or-ads-manager",
-    "title": "Boost post vs Ads Manager: which gets better results?",
-    "desc": "Boost post or Meta Ads Manager? Compare objectives, targeting, testing and tracking, and see when boosting a Facebook or Instagram post is enough.",
-    "answer": "Boost turns an existing post into an ad in a few taps — fast but limited. Meta Ads Manager gives full control over the campaign objective, audience, testing and conversion tracking. Boost can be enough to quickly spread one post; if you want steady messages, sign-ups or sales, a well-built Ads Manager setup is always more efficient.",
+    "title": "Boost post vs Ads Manager: differences and which to use",
+    "desc": "Boost post or Meta Ads Manager? See the key differences in objectives, targeting, testing and tracking, when boosting is enough, and how to move a boost over.",
+    "answer": "Boost turns an existing post into an ad in a few taps — fast but limited. Meta Ads Manager gives full control over the campaign objective, audience, placements, testing and conversion tracking. Boost can be enough to quickly spread one post; if you want steady messages, sign-ups or sales, a well-built Ads Manager campaign is usually more efficient.",
     "body": """
-<p>“We got messages when we boosted posts, but now that we run ads nobody writes.” We hear this from business owners all the time. The issue isn't the button itself, it's the [[services|ad setup]] behind it.</p>
+<p>“We got messages when we boosted posts, but now that we run ads nobody writes.” We hear this from business owners all the time. The issue isn't the button itself, it's the [[services|ad setup]] behind it. Below we compare the two tools, explain when each one makes sense and show how to move a boosted post into Ads Manager.</p>
 <h2>What is Boost?</h2>
-<p>A quick tool that turns an existing post into an ad in a few taps. It's easy, but its targeting, placement and measurement options are limited.</p>
+<p>A quick tool that turns an existing Facebook Page or Instagram post into an ad. You tap the button under the post, pick a goal, audience, budget and duration, and confirm payment (<a href="https://www.facebook.com/business/help/347839548598012" target="_blank" rel="noopener">Meta Business Help Center: boost a post on Facebook</a>, <a href="https://www.facebook.com/business/help/1067656009937668" target="_blank" rel="noopener">boost an Instagram post</a>). It's easy, but its targeting, placement and measurement options are limited.</p>
+<h2>Boost vs Ads Manager: what are the key differences?</h2>
+<table>
+<thead><tr><th></th><th>Boost</th><th>Ads Manager</th></tr></thead>
+<tbody>
+<tr><td>Where you start</td><td>The button under a post</td><td>The Ads Manager dashboard</td></tr>
+<tr><td>Creative</td><td>One existing post only</td><td>An existing post or a new ad, with several variations</td></tr>
+<tr><td>Objective</td><td>A short list of goals</td><td>Awareness, traffic, engagement, leads, sales and more</td></tr>
+<tr><td>Audience</td><td>Basic location, age and interests</td><td>Custom and lookalike audiences, retargeting, exclusions</td></tr>
+<tr><td>Testing</td><td>In practice, a single ad</td><td>Compare images and copy within one campaign</td></tr>
+<tr><td>Measurement</td><td>Basic results</td><td>Detailed reporting with the pixel and conversion tracking</td></tr>
+</tbody>
+</table>
+<p>In short, Boost says “show this post to more people”; an Ads Manager campaign says “bring this result, from this audience, on this budget”.</p>
 <h2>What does Ads Manager do differently?</h2>
 <ul>
 <li><strong>The right objective:</strong> optimize for a clear result like messages, leads or sales.</li>
@@ -739,14 +788,36 @@ POSTS = [
 <li><strong>Testing:</strong> try different images and copy at once and find the winner.</li>
 <li><strong>Measurement:</strong> with the pixel and conversion tracking you see what the ad really brings in; for online stores we recommend pairing it with the [[post:donusum-api|Meta Conversions API]].</li>
 </ul>
+<h2>When is boosting a post enough?</h2>
+<p>Boost isn't a bad tool. It can do the job when:</p>
+<ul>
+<li>you want a post that already performs well organically to reach more people nearby,</li>
+<li>you're promoting an event, an opening or a short-lived announcement,</li>
+<li>your ad account is new and you want to get familiar with paid reach on a small budget.</li>
+</ul>
+<p>If you expect steady messages, sign-ups or sales, though, raising the budget without measuring or testing usually means spending on guesswork.</p>
 <h2>Why do results drop after switching to Ads Manager?</h2>
 <p>Ads Manager is powerful, but set up wrong it can perform worse than Boost. A wrong objective, an oversized audience or budgets split too thin are the usual causes. We cover them in [[post:mesaj-gelmiyor|5 reasons your ad gets no messages]].</p>
+<h2>How do you move from Boost to Ads Manager?</h2>
+<p>You can take a post that works into Ads Manager without losing it — Meta supports creating ads from Page posts there (<a href="https://www.facebook.com/business/help/286603491434313" target="_blank" rel="noopener">Meta Business Help Center</a>). This is the order we follow:</p>
+<ol>
+<li><strong>Pick the objective:</strong> messages, leads or sales — choose the campaign objective to match.</li>
+<li><strong>Use the existing post:</strong> at ad level, select the existing post instead of writing a new ad, so its likes and comments carry over.</li>
+<li><strong>Keep the audience realistic:</strong> limit location to where you actually serve and don't stack interests.</li>
+<li><strong>Add one variation:</strong> put a second ad with a different image or opening line in the same ad set.</li>
+<li><strong>Check tracking:</strong> make sure messages, leads or purchases show up in reporting.</li>
+<li><strong>Give it a few days:</strong> avoid frequent edits early on and let results build up before deciding.</li>
+</ol>
+<h2>Why is the Boost button missing or unavailable?</h2>
+<p>Boost can be unavailable for some posts or account situations; Meta lists the possible reasons on a dedicated help page (<a href="https://www.facebook.com/business/help/1575107409431290" target="_blank" rel="noopener">Meta Business Help Center: boost unavailable</a>). If the ad is approved but still not running, see [[post:gosterilmiyor|7 reasons an active Meta ad isn't delivering]].</p>
 <h2>Which one should you choose?</h2>
-<p>To quickly show one post to more people, Boost may be enough. If you want steady messages, sign-ups or sales, a well-built Ads Manager setup is always more efficient in the long run. Want to set it up yourself? In our [[training|live training]] we build it together on your own account. For property listings specifically, see our [[post:emlak|step-by-step guide to real estate Facebook ads]].</p>
+<p>To quickly show one post to more people, Boost may be enough. If you want steady messages, sign-ups or sales, a well-built Ads Manager setup is usually more efficient in the long run. Want to set it up yourself? In our [[training|live training]] we build it together on your own account. For property listings specifically, see our [[post:emlak|step-by-step guide to real estate Facebook ads]].</p>
 """,
     "faq": [
       ("Is boosting a post the same as running an ad?", "No. Boost is an ad too, but its targeting, testing and measurement options are far more limited than Ads Manager."),
-      ("Should a small business use Ads Manager?", "Yes, if it wants steady customers. Even on a small budget, the right objective and a focused audience make Ads Manager more efficient."),
+      ("Should a small business use Ads Manager?", "Yes, if it wants steady customers. Even on a small budget, the right objective and a focused audience usually make Ads Manager more efficient."),
+      ("Can I use a boosted post in Ads Manager?", "Yes. When creating an ad in Ads Manager you can select an existing post, so its likes and comments stay visible on the ad."),
+      ("Why can't I boost my post?", "Boost may be unavailable for certain post types, content that conflicts with ad policies, or restricted accounts. Meta's help page lists the possible reasons."),
     ],
   },
 },
