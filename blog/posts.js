@@ -122,18 +122,18 @@ const POSTS = [
  {
   "tr": {
    "url": "/blog/anaokulu-reklamlari-dogru-veliye-ulasmak/",
-   "title": "Anaokulu reklamlarında doğru veliye ulaşmanın 4 kuralı",
-   "excerpt": "Anaokulu Meta reklamlarında görüntülenmeyi kayda çevirmek için 4 kural: dar lokasyon, güven veren içerik, fiyat sorusuna doğru cevap ve doğru zamanlanmış bütçe.",
+   "title": "Anaokulu reklamında veli hedefleme: doğru veliye ulaşmak",
+   "excerpt": "Anaokulu reklamında veli hedefleme nasıl yapılır? Meta'da lokasyon, yaş, kendi veli listeniz ve benzer kitlelerle doğru veliye ulaşmanın 4 kuralı.",
    "tag": "Anaokulları",
    "date": "14 Ekim 2026"
   },
   "en": {
    "url": "/en/blog/preschool-ads-reaching-the-right-parents/",
-   "title": "4 rules for reaching the right parents with preschool ads",
-   "excerpt": "4 rules to turn preschool Meta ad views into enrollments: a narrow location, trust-building content, the right answer to price questions and well-timed budget.",
+   "title": "Targeting parents with ads: 4 rules for preschools",
+   "excerpt": "How to target parents with Meta ads for your preschool: location, age, your own parent list and lookalikes, plus 4 rules that turn ad views into enrollments.",
    "tag": "Preschools",
    "date": "October 14, 2026"
   },
-  "minutes": 4
+  "minutes": 6
  }
 ];

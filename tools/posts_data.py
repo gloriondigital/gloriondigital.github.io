@@ -824,52 +824,99 @@ POSTS = [
 {
   "key": "anaokulu",
   "date": "2026-10-14",
-  "minutes": 4,
+  "updated": "2026-12-03",
+  "minutes": 6,
   "cat": ("Anaokulları", "Preschools"),
-  "related": ["anaokulu-rehber", "mesaj-gelmiyor", "one-cikar"],
+  "related": ["anaokulu-rehber", "anaokulu-google", "mesaj-gelmiyor"],
   "tr": {
     "slug": "anaokulu-reklamlari-dogru-veliye-ulasmak",
-    "title": "Anaokulu reklamlarında doğru veliye ulaşmanın 4 kuralı",
-    "desc": "Anaokulu Meta reklamlarında görüntülenmeyi kayda çevirmek için 4 kural: dar lokasyon, güven veren içerik, fiyat sorusuna doğru cevap ve doğru zamanlanmış bütçe.",
-    "answer": "Anaokulu reklamlarında kayıt getirmenin 4 kuralı: okulun çevresinde dar bir lokasyon seçmek, gerçek sınıf ve öğretmen içerikleriyle güven vermek, “fiyatınız nedir?” sorusuna sadece rakamla değil okulun farkı ve ziyaret davetiyle cevap vermek, bütçeyi kayıt döneminden önce ve kayıt döneminde doğru dağıtmak.",
+    "title": "Anaokulu reklamında veli hedefleme: doğru veliye ulaşmak",
+    "desc": "Anaokulu reklamında veli hedefleme nasıl yapılır? Meta'da lokasyon, yaş, kendi veli listeniz ve benzer kitlelerle doğru veliye ulaşmanın 4 kuralı.",
+    "answer": "Anaokulu reklamında doğru veliye ulaşmak için hedeflemeyi okulun çevresindeki dar bir lokasyonla başlatın, yaşı kendi kayıt verinize göre seçin, “ebeveyn” ilgi alanlarına tek başına güvenmeyin. Ardından gerçek sınıf içerikleriyle güven verin, fiyat sorusuna ziyaret davetiyle cevap verin ve bütçeyi kayıt dönemine göre dağıtın.",
     "body": """
-<p>Anaokulu reklamlarında yüksek görüntülenme her zaman yüksek kayıt anlamına gelmez. Bir veli, çocuğunu emanet edeceği okulu seçerken yalnızca etkinliklere veya fiyata bakmaz; önce güven arar. Anaokulları için yürüttüğümüz [[services|Meta reklam yönetiminde]] en çok şu dört kurala dikkat ediyoruz.</p>
+<p>Anaokulu reklamlarında yüksek görüntülenme her zaman yüksek kayıt anlamına gelmez. Bir veli, çocuğunu emanet edeceği okulu seçerken yalnızca etkinliklere veya fiyata bakmaz; önce güven arar. Reklamın bu veliye ulaşması ise doğru hedeflemeyle başlar. Anaokulları için yürüttüğümüz [[services|Meta reklam yönetiminde]] en çok aşağıdaki dört kurala dikkat ediyoruz; önce de en sık sorulan soruyu cevaplayalım: Meta'da veliler nasıl hedeflenir?</p>
+<h2>Meta'da velileri nasıl hedeflersiniz?</h2>
+<p>Meta'da “okul öncesi çağda çocuğu olan veli” diye kesin bir kitle seçemezsiniz. Ayrıntılı hedeflemede ebeveynlikle ilgili seçenekler zaman zaman görünse de Meta bu listeyi dönem dönem daraltıyor; örneğin hassas konularla ilgili seçenekleri 19 Ocak 2022'den itibaren kaldırdı (<a href="https://developers.facebook.com/blog/post/2021/12/08/updating-metas-detailed-targeting-options/" target="_blank" rel="noopener">Meta for Developers</a>). Bu yüzden veli kitlesini birkaç katmanın birleşimiyle kuruyoruz:</p>
+<ol>
+<li><strong>Lokasyon:</strong> Okul adresine iğne bırakın ve velinin her gün rahatça ulaşabileceği bir yarıçap seçin. Meta, bir noktanın çevresinde 1 ile 80 kilometre arasında yarıçap tanımlamaya izin verir (<a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/basic-targeting" target="_blank" rel="noopener">Meta for Developers</a>). Veli hedeflemesinde asıl sınırı bu katman çizer.</li>
+<li><strong>Yaş:</strong> Kayıtlı velilerinizin yaş aralığına bakın ve reklamı bu aralığa göre kurun. Tahmin yerine kendi verinizi kullanmak, gösterimleri gerçek velilere yaklaştırır.</li>
+<li><strong>Kendi veli listeniz:</strong> Mevcut ya da önceki dönem velilerinizin iletişim bilgileriyle bir özel hedef kitle oluşturabilirsiniz; Meta bu bilgileri hash'leyerek kullanıcılarla eşleştirir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/custom-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Listeyi yalnızca KVKK kapsamında gerekli aydınlatmayı yaptığınız ve izin aldığınız kişilerle kullanın.</li>
+<li><strong>Benzer hedef kitle:</strong> Veli listenizi ya da okul sayfanızla etkileşime geçenleri kaynak olarak kullanıp onlara benzeyen kişilere ulaşabilirsiniz (<a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Okul çevresiyle sınırlandırıldığında yeni veli bulmak için iyi bir başlangıçtır.</li>
+<li><strong>Etkileşim ve site ziyaretçisi kitleleri:</strong> İnstagram hesabınızla, Facebook sayfanızla ya da web sitenizle etkileşime geçen veliler, okulu zaten tanıyan sıcak bir kitledir. Bu kişilere tanışma ziyareti veya açık kapı daveti gösterebilirsiniz. Site ziyaretçilerini doğru yakalamak için ölçüm altyapısını [[post:donusum-api|Meta Pikseli ve Dönüşüm API]] ile kurmanız gerekir.</li>
+</ol>
+<p>Son bir not: Advantage+ kitle açıkken Meta, daha iyi sonuç öngördüğünde yaş önerilerinizin dışına çıkabilir (<a href="https://www.facebook.com/business/help/273363992030035" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Bu kötü bir şey değildir; ama lokasyonu dar tutmak, bütçenin şehrin öbür ucuna gitmesini önler.</p>
+<table>
+<thead><tr><th>Hedefleme katmanı</th><th>Ne işe yarar?</th><th>Dikkat edilecek nokta</th></tr></thead>
+<tbody>
+<tr><td>Lokasyon yarıçapı</td><td>Okula ulaşabilecek velileri ayırır</td><td>Şehir geneli seçmeyin</td></tr>
+<tr><td>Yaş aralığı</td><td>Veli olma ihtimali yüksek yaşları seçer</td><td>Kendi kayıt verinize dayandırın</td></tr>
+<tr><td>Veli listesi (özel hedef kitle)</td><td>Tanıdığınız velilere yeniden ulaşır</td><td>KVKK izni ve aydınlatma şart</td></tr>
+<tr><td>Benzer hedef kitle</td><td>Velilerinize benzeyen yeni kişileri bulur</td><td>Lokasyonla birlikte kullanın</td></tr>
+<tr><td>Etkileşim kitlesi</td><td>Okulu tanıyanlara ziyaret daveti gösterir</td><td>Kitle küçükse sık gösterime dikkat</td></tr>
+</tbody>
+</table>
+<p>Hedefleme doğru kurulsa bile reklamın kayıt getirmesi için aşağıdaki dört kural belirleyicidir.</p>
 <h2>1. Lokasyonu neden daraltmalısınız?</h2>
-<p>Veliler çoğunlukla evlerine ya da iş yerlerine yakın okul tercih eder. Okulunuzun çevresinde makul bir yarıçap seçin; şehrin öbür ucundaki gösterimler bütçenizi boşa harcar. Bu, [[post:mesaj-gelmiyor|mesaj gelmeyen reklamların]] en yaygın sebeplerinden biridir.</p>
+<p>Veliler çoğunlukla evlerine ya da iş yerlerine yakın okul tercih eder. Okulunuzun çevresinde makul bir yarıçap seçin; şehrin öbür ucundaki gösterimler bütçenizi boşa harcar. Bu, [[post:mesaj-gelmiyor|mesaj gelmeyen reklamların]] en yaygın sebeplerinden biridir. Servis güzergâhınız varsa yarıçapı ona göre genişletin.</p>
 <h2>2. Güveni nasıl öne çıkarırsınız?</h2>
-<p>Gerçek sınıf fotoğrafları, öğretmen tanıtımları, güvenlik önlemleri ve veli yorumları stok görsellerden çok daha fazla mesaj getirir. Veli, okulun içini görmek ister.</p>
+<p>Gerçek sınıf fotoğrafları, öğretmen tanıtımları, güvenlik önlemleri ve veli yorumları stok görsellerden çok daha fazla mesaj getirir. Veli, okulun içini görmek ister. Çocukların yüzünün göründüğü her içerik için velilerden yazılı izin alın.</p>
 <h2>3. “Fiyatınız nedir?” sorusuna nasıl cevap vermeli?</h2>
 <p>Fiyat soran veli bir daha yazmıyorsa sorun her zaman fiyatın yüksekliği değildir. Cevabınızda okulunuzun farkını, bir ziyaret davetini ve net bir sonraki adımı verin. Sadece rakam yazmak konuşmayı bitirir.</p>
 <h2>4. Bütçeyi ne zaman harcamalı?</h2>
-<p>Kayıt döneminden önce bilinirliği artırın, kayıt döneminde mesaj ve form kampanyalarına ağırlık verin. Tüm bütçeyi son haftaya bırakmak hem pahalıdır hem de güven oluşturmaya zaman bırakmaz. Bunun için “Öne Çıkar” yerine [[post:one-cikar|Reklam Yöneticisi]] kullanmak gerekir.</p>
+<p>Kayıt döneminden önce bilinirliği artırın, kayıt döneminde mesaj ve form kampanyalarına ağırlık verin. Tüm bütçeyi son haftaya bırakmak hem pahalıdır hem de güven oluşturmaya zaman bırakmaz. Bunun için “Öne Çıkar” yerine [[post:one-cikar|Reklam Yöneticisi]] kullanmak gerekir. Okul arayan velileri arama anında yakalamak istiyorsanız Meta'yı [[post:anaokulu-google|anaokulu Google Ads kampanyası]] ile tamamlayabilirsiniz.</p>
 <h2>Sonuç</h2>
-<p>Doğru lokasyon, güven veren içerik ve iyi yönetilen mesaj akışı bir araya geldiğinde reklam bütçeniz görüntülenme değil kayıt getirmeye başlar. Kurulumu adım adım görmek isterseniz [[post:anaokulu-rehber|anaokulu reklamı nasıl yapılır rehberimize]] bakabilir, okulunuz için [[contact|ücretsiz ön görüşme]] talep edebilirsiniz.</p>
+<p>Doğru veli hedeflemesi, güven veren içerik ve iyi yönetilen mesaj akışı bir araya geldiğinde reklam bütçeniz görüntülenme değil kayıt getirmeye başlar. Kurulumu adım adım görmek isterseniz [[post:anaokulu-rehber|anaokulu reklamı nasıl yapılır rehberimize]] bakabilir, okulunuz için [[contact|ücretsiz ön görüşme]] talep edebilirsiniz.</p>
 """,
     "faq": [
-      ("Anaokulu reklamı için lokasyon yarıçapı ne kadar olmalı?", "Okulun bulunduğu semte ve ulaşıma göre değişir; genelde velilerin günlük olarak ulaşabileceği birkaç kilometrelik bir alan yeterlidir."),
+      ("Meta'da sadece velileri hedeflemek mümkün mü?", "Kesin bir “veli” kitlesi seçilemez. Okul çevresiyle sınırlı lokasyon, kayıt verinize dayalı yaş aralığı, kendi veli listenizden özel hedef kitle ve benzer hedef kitle birlikte kullanıldığında gösterimler büyük ölçüde velilere yönelir."),
+      ("Anaokulu reklamı için lokasyon yarıçapı ne kadar olmalı?", "Okulun bulunduğu semte ve ulaşıma göre değişir; genelde velilerin günlük olarak ulaşabileceği birkaç kilometrelik bir alan yeterlidir. Meta 1 ile 80 kilometre arasında yarıçap tanımlamaya izin verir."),
+      ("Veli telefon listemi reklamda kullanabilir miyim?", "Meta'da müşteri listesiyle özel hedef kitle oluşturulabilir; ancak listeyi yalnızca KVKK kapsamında aydınlatma yaptığınız ve izin aldığınız kişilerle kullanmalısınız."),
       ("Anaokulu reklamlarında hangi içerik daha çok mesaj getirir?", "Gerçek sınıf fotoğrafları, öğretmen tanıtımları, güvenlik önlemleri ve veli yorumları stok görsellerden daha fazla güven ve mesaj getirir."),
     ],
   },
   "en": {
     "slug": "preschool-ads-reaching-the-right-parents",
-    "title": "4 rules for reaching the right parents with preschool ads",
-    "desc": "4 rules to turn preschool Meta ad views into enrollments: a narrow location, trust-building content, the right answer to price questions and well-timed budget.",
-    "answer": "The 4 rules for preschool ads that bring enrollments: choose a narrow radius around the school, build trust with real classroom and teacher content, answer “what's your price?” with your difference and a visit invitation rather than just a number, and spread the budget before and during enrollment season.",
+    "title": "Targeting parents with ads: 4 rules for preschools",
+    "desc": "How to target parents with Meta ads for your preschool: location, age, your own parent list and lookalikes, plus 4 rules that turn ad views into enrollments.",
+    "answer": "Meta has no exact “parents of preschoolers” audience, so build one in layers: a tight radius around your school, an age range based on your own enrollment data, a customer list of parents who agreed to it, and lookalikes of that list. Then earn trust with real classroom content, answer price questions with a visit invitation and time your budget around enrollment.",
     "body": """
-<p>In preschool advertising, high views don't always mean high enrollment. When choosing a school for their child, parents don't just look at activities or price; first they look for trust. In our [[services|Meta ads management]] for preschools, these are the four rules we focus on most.</p>
+<p>In preschool advertising, high views don't always mean high enrollment. When choosing a school for their child, parents don't just look at activities or price; first they look for trust. Reaching those parents starts with targeting. In our [[services|Meta ads management]] for preschools, these are the four rules we focus on most, but first, the question we hear most: how do you actually target parents with ads on Meta?</p>
+<h2>How do you target parents with Meta ads?</h2>
+<p>You can't select an exact “parents of preschool-age children” audience on Meta. Parent-related detailed targeting options appear at times, but Meta trims that list periodically, for example removing options tied to sensitive topics from January 19, 2022 (<a href="https://developers.facebook.com/blog/post/2021/12/08/updating-metas-detailed-targeting-options/" target="_blank" rel="noopener">Meta for Developers</a>). So we build the parent audience from several layers:</p>
+<ol>
+<li><strong>Location:</strong> Drop a pin on your school and choose a radius parents can travel daily. Meta allows a radius of 1 to 80 km (0.63 to 50 miles) around a point (<a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/basic-targeting" target="_blank" rel="noopener">Meta for Developers</a>). This is the layer that does the real limiting.</li>
+<li><strong>Age:</strong> Look at the age range of your enrolled parents and set the ad to match. Your own data beats guesswork.</li>
+<li><strong>Your own parent list:</strong> You can create a custom audience from the contact details of current or past parents; Meta hashes the data and matches it to people on its platforms (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/custom-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Only use contacts who have agreed to it under your local privacy law.</li>
+<li><strong>Lookalike audiences:</strong> Use that list, or people who engaged with your school's profile, as a source to reach people similar to them (<a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Combined with your radius, it's a solid way to find new families.</li>
+<li><strong>Engagement and website audiences:</strong> Parents who engaged with your Instagram, Facebook Page or website already know your school. Show them a tour or open-house invitation. Capturing website visitors reliably needs tracking set up with the [[post:donusum-api|Meta Pixel and Conversions API]].</li>
+</ol>
+<p>One caveat: with Advantage+ audience on, Meta may go beyond your age suggestions when it expects better results (<a href="https://www.facebook.com/business/help/273363992030035" target="_blank" rel="noopener">Meta Business Help Center</a>). That's fine, but keeping the location tight stops budget leaking across the city.</p>
+<table>
+<thead><tr><th>Targeting layer</th><th>What it does</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Location radius</td><td>Keeps ads to families who can reach you</td><td>Don't pick the whole city</td></tr>
+<tr><td>Age range</td><td>Focuses on likely parent ages</td><td>Base it on your enrollment data</td></tr>
+<tr><td>Parent list (custom audience)</td><td>Re-reaches families you know</td><td>Consent and privacy notice required</td></tr>
+<tr><td>Lookalike audience</td><td>Finds people similar to your parents</td><td>Pair it with your radius</td></tr>
+<tr><td>Engagement audience</td><td>Invites people who already know you</td><td>Small audiences see ads too often</td></tr>
+</tbody>
+</table>
+<p>Even with targeting right, these four rules decide whether ads bring enrollments.</p>
 <h2>1. Why narrow the location?</h2>
-<p>Parents mostly prefer schools close to home or work. Pick a sensible radius around your school; impressions on the other side of the city waste your budget. It's one of the most common reasons [[post:mesaj-gelmiyor|ads get no messages]].</p>
+<p>Parents mostly prefer schools close to home or work. Pick a sensible radius around your school; impressions on the other side of the city waste your budget. It's one of the most common reasons [[post:mesaj-gelmiyor|ads get no messages]]. If you run a bus route, widen the radius to match it.</p>
 <h2>2. How do you put trust first?</h2>
-<p>Real classroom photos, teacher introductions, safety measures and parent reviews bring far more messages than stock images. Parents want to see inside the school.</p>
+<p>Real classroom photos, teacher introductions, safety measures and parent reviews bring far more messages than stock images. Parents want to see inside the school. Get written consent from parents for any content showing children's faces.</p>
 <h2>3. How should you answer “What's your price?”</h2>
 <p>If a parent who asked about price never writes back, the price isn't always too high. In your reply, give your school's difference, an invitation to visit and a clear next step. Just sending a number ends the conversation.</p>
 <h2>4. When should you spend the budget?</h2>
-<p>Build awareness before enrollment season, then focus on message and lead campaigns during it. Leaving the whole budget for the last week is expensive and leaves no time to build trust. This requires [[post:one-cikar|Ads Manager]] rather than Boost.</p>
+<p>Build awareness before enrollment season, then focus on message and lead campaigns during it. Leaving the whole budget for the last week is expensive and leaves no time to build trust. This requires [[post:one-cikar|Ads Manager]] rather than Boost. To catch parents at the moment they search, complement Meta with [[post:anaokulu-google|Google Ads for preschools]].</p>
 <h2>The result</h2>
-<p>When the right location, trust-building content and a well-managed message flow come together, your budget starts bringing enrollments instead of just views. For the hands-on setup, see our step-by-step guide on [[post:anaokulu-rehber|how to advertise to parents]], or request a [[contact|free consultation]] for your school.</p>
+<p>When smart parent targeting, trust-building content and a well-managed message flow come together, your budget starts bringing enrollments instead of just views. For the hands-on setup, see our step-by-step guide on [[post:anaokulu-rehber|how to advertise to parents]], or request a [[contact|free consultation]] for your school.</p>
 """,
     "faq": [
-      ("What location radius should a preschool ad use?", "It depends on the neighborhood and transport, but generally a few kilometers that parents can reach daily is enough."),
+      ("Can you target only parents with Meta ads?", "There's no exact “parents” audience. A tight radius around your school, an age range from your enrollment data, a custom audience from your parent list and lookalikes of it together point most impressions at parents."),
+      ("What location radius should a preschool ad use?", "It depends on the neighborhood and transport, but generally a few kilometers that parents can reach daily is enough. Meta allows 1 to 80 km (0.63 to 50 miles)."),
+      ("Can I upload my parent phone list for ads?", "Meta lets you build a custom audience from a customer list, but only use contacts who agreed to it under your privacy law and were given a privacy notice."),
       ("What content brings the most messages in preschool ads?", "Real classroom photos, teacher introductions, safety measures and parent reviews build more trust and bring more messages than stock images."),
     ],
   },
