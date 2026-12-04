@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/guzellik-salonu-reklami-nasil-yapilir/",
+   "title": "Güzellik salonu reklamı nasıl yapılır? Meta rehberi",
+   "excerpt": "Güzellik salonu reklamı nasıl yapılır? Meta'da kampanya hedefi, salon çevresine konum hedefleme, 18 yaş kuralı, öncesi-sonrası görseller ve indirim reklamları.",
+   "tag": "Güzellik & Wellness",
+   "date": "4 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/beauty-salon-facebook-ads/",
+   "title": "Beauty salon Facebook ads: a step-by-step Meta guide",
+   "excerpt": "How to run beauty salon ads on Facebook and Instagram: the right objective, radius targeting, Meta's 18+ rule, before-and-after images and discount rules.",
+   "tag": "Beauty & Wellness",
+   "date": "December 4, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/meta-donusum-api-nedir/",
    "title": "Meta Dönüşüm API nedir? Piksel ile farkı ve kurulumu",
    "excerpt": "Meta Dönüşüm API nedir, Meta Pikseli ile farkı ne? E-ticaret siteleri için kurulum seçenekleri, tekilleştirme, etkinlik eşleşme kalitesi ve kontrol listesi.",

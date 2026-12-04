@@ -13,6 +13,145 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "guzellik",
+  "date": "2026-12-04",
+  "minutes": 7,
+  "cat": ("Güzellik & Wellness", "Beauty & Wellness"),
+  "related": ["mesaj-gelmiyor", "one-cikar", "emlak"],
+  "tr": {
+    "slug": "guzellik-salonu-reklami-nasil-yapilir",
+    "title": "Güzellik salonu reklamı nasıl yapılır? Meta rehberi",
+    "desc": "Güzellik salonu reklamı nasıl yapılır? Meta'da kampanya hedefi, salon çevresine konum hedefleme, 18 yaş kuralı, öncesi-sonrası görseller ve indirim reklamları.",
+    "answer": "Güzellik salonu reklamını Meta Reklam Yöneticisi'nde mesaj hedefiyle kurun, konumu salonunuzun çevresindeki birkaç kilometreyle sınırlayın ve reklamda tek bir hizmeti fiyatıyla gösterin. Estetik işlem ve kilo verme hizmetlerinde reklamı 18 yaş ve üzerine hedefleyin; kişinin görünüşünü kötüleyen ya da öncesi-sonrası kıyaslayan görsellerden kaçının, çünkü Meta bunları reddedebilir.",
+    "body": """
+<p>Güzellik salonları, cilt bakım merkezleri ve wellness stüdyoları için müşteri genellikle salonun yakınında yaşayan ya da çalışan kişilerdir. Buna rağmen çoğu salon reklama İnstagram'daki bir gönderiyi “Öne Çıkar” ile tüm şehre yayarak başlar; beğeni gelir, randevu gelmez. Bu yazıda Meta'da (Facebook ve İnstagram) güzellik salonu reklamını nasıl kurduğumuzu, reklam politikalarında en sık takılınan noktaları ve Türkiye'de dikkat etmeniz gereken kuralları anlatıyoruz.</p>
+<h2>Güzellik salonu reklamı için hangi kampanya hedefi seçilmeli?</h2>
+<p>Salonlarda randevu çoğunlukla bir soruyla başlar: “Fiyat nedir?”, “Cumartesi boşluk var mı?” Bu yüzden biz çoğu salon için <strong>Etkileşim</strong> hedefinde WhatsApp ya da İnstagram mesajını öneriyoruz. Online randevu sisteminiz varsa <strong>Trafik</strong> ya da <strong>Satış</strong> hedefiyle randevu sayfasına yönlendirebilirsiniz; ancak bunun için sitenizde ölçüm kurulu olmalı. Yeni açılan bir salonu çevrede tanıtmak için Bilinirlik hedefi işe yarar, ama tek başına randevu getirmesini beklemeyin. “Öne Çıkar” butonunun neden sınırlı kaldığını [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</p>
+<table>
+<thead><tr><th>Amacınız</th><th>Kampanya hedefi</th><th>Ne beklemeli?</th></tr></thead>
+<tbody>
+<tr><td>Randevu sorusu almak</td><td>Etkileşim (mesaj)</td><td>WhatsApp/İnstagram'dan fiyat ve gün soruları; hızlı cevap gerekir</td></tr>
+<tr><td>Online randevu almak</td><td>Trafik veya satış</td><td>Randevu sayfasına ziyaret; ölçüm kurulu olmalı</td></tr>
+<tr><td>Yeni salonu tanıtmak</td><td>Bilinirlik</td><td>Çevrede erişim; talep daha sonra gelir</td></tr>
+</tbody>
+</table>
+<h2>Güzellik salonu reklamı adım adım nasıl kurulur?</h2>
+<ol>
+<li><strong>Tek bir hizmet seçin.</strong> Cilt bakımı, kalıcı makyaj, epilasyon ve manikürü aynı reklama koymak yerine her reklamda tek bir hizmeti anlatın.</li>
+<li><strong>Hedefi belirleyin.</strong> Yukarıdaki tabloya göre çoğu salon için mesaj hedefi yeterlidir.</li>
+<li><strong>Konumu salonun çevresiyle sınırlayın.</strong> Reklam Yöneticisi'nde salonunuzun adresine iğne bırakıp çevresine yarıçap verebilirsiniz. Meta'nın dokümanına göre adres çevresindeki yarıçap 1 ile 80 kilometre arasında seçilebiliyor (<a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/basic-targeting" target="_blank" rel="noopener">Meta for Developers</a>). Şehir içindeki bir salon için birkaç kilometre çoğu zaman yeterlidir.</li>
+<li><strong>Yaş sınırını kontrol edin.</strong> Estetik işlem veya kilo verme hizmeti tanıtıyorsanız yaşı 18 ve üzeri olarak ayarlayın (aşağıda anlattık).</li>
+<li><strong>Gerçek salon görüntüsü kullanın.</strong> Salonunuzun içi, ekibiniz ve uygulamanın nasıl yapıldığını gösteren kısa bir video, stok görsellerden daha fazla güven verir.</li>
+<li><strong>Metne hizmeti, süresini ve fiyatı ya da başlangıç fiyatını yazın.</strong> Fiyatı gizlemek, “fiyat nedir?” diye yazıp bir daha dönmeyen kişilerle mesaj kutunuzu doldurur.</li>
+<li><strong>Hazır cevapları ayarlayın ve hızlı dönün.</strong> Fiyat, adres ve uygun günler için hazır mesajlar, ilk cevabı hızlandırır; randevuya dönüşen konuşmalar genellikle hızlı cevap verilenlerdir.</li>
+</ol>
+<h2>Meta güzellik ve estetik reklamlarında nelere izin vermiyor?</h2>
+<p>Meta'nın reklam standartlarına göre estetik cerrahi ve estetik işlemleri, kilo verme ürün ve hizmetlerini ve takviyeleri tanıtan reklamlar yalnızca 18 yaş ve üzerindeki kişilere hedeflenebilir (<a href="https://transparency.meta.com/policies/ad-standards/content-specific-restrictions/cosmetic-procedures-and-wellness" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Reklam kurarken yaş alt sınırını 18'in altına bırakırsanız reklam reddedilebilir.</p>
+<p>İkinci önemli kural görsellerle ilgili. Meta, sağlık ve görünümle ilgili ürünlerin reklamlarının kişide olumsuz bir öz algı yaratmaya çalışmamasını istiyor. Politika sayfasında uygun olmayan örnekler arasında kilo verme öncesi ve sonrası görselleri, cilt beyazlatma görselleri, kırışıklığa yakından odaklanan görseller ve yakın çekim karın kası fotoğrafı yer alıyor (<a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/personal-health-and-appearance" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Aynı sayfaya göre makyaj ürünleri, saç kaynağı gibi kalıcı olmayan güzellik ürünleri bu politikanın kapsamında değil.</p>
+<p>Pratikte biz şöyle ilerliyoruz:</p>
+<ul>
+<li>Öncesi-sonrası kıyaslama yerine uygulamanın kendisini, salonu ve rahat bir deneyimi gösteriyoruz.</li>
+<li>“Kırışıklıklarınızdan utanıyor musunuz?” gibi kişinin görünüşünü hedef alan sorular yerine hizmetin ne olduğunu ve nasıl yapıldığını anlatıyoruz.</li>
+<li>Yakın çekim kusur odaklı görseller kullanmıyoruz.</li>
+</ul>
+<p>Reklamınız reddedildi ya da onaylandığı hâlde yayına girmiyorsa [[post:gosterilmiyor|reklamın neden gösterilmediğini]] anlattığımız yazıdaki kontrolleri yapın.</p>
+<h2>Türkiye'de güzellik salonu reklamında hangi kurallara dikkat etmelisiniz?</h2>
+<p>Ticaret Bakanlığı, Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği'nde yapılan değişikliklerin 1 Temmuz 2026'da Resmî Gazete'de yayımlandığını duyurdu (<a href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-ticari-reklam-ve-haksiz-ticari-uygulamalar-yonetmeliginde-yapilan-degisikliklerle-tuketicilerin-aldatici-reklam-ve-ticari-uygulamalara-karsi-korunmasi-guclendiriliyor" target="_blank" rel="noopener">T.C. Ticaret Bakanlığı</a>). Bakanlığın açıklamasına göre salonları en çok ilgilendiren başlıklar şunlar:</p>
+<ul>
+<li><strong>İndirim reklamları:</strong> Hizmetlerde indirimden önceki fiyat olarak, indirimli fiyattan bir önceki fiyat esas alınıyor. “Önce 2.000, şimdi 1.000” gibi bir reklamda gösterdiğiniz eski fiyatın gerçekten uygulanmış olması gerekir.</li>
+<li><strong>Fenomen iş birlikleri:</strong> Kazanç, indirimli ürün veya hizmet ya da etkinliğe katılım karşılığı yapılan paylaşımlarda “reklam” veya “tanıtım” ibaresi kullanılmalı. Ücretsiz bakım karşılığı paylaşım yapan bir hesap da bu kapsama girer.</li>
+<li><strong>Yapay zekâ ile oluşturulan kişiler:</strong> Gerçek bir kişinin yapay zekâ ile oluşturulmuş dijital kopyasının hizmeti denemiş gibi gösterildiği ya da tavsiye ettiği reklamlar yasaklandı.</li>
+<li><strong>Müşteri yorumları:</strong> Satın almanın doğrulanamadığı mecralardan alınan tüketici değerlendirmeleri reklamlarda yayınlanamıyor.</li>
+</ul>
+<p>Ayrıca botoks, dolgu gibi tıbbi işlemler güzellik salonu hizmeti değildir ve sağlık mevzuatına tabidir. Salonunuzda yapılmayan bir işlemi reklamda çağrıştırmayın; emin olmadığınız bir hizmetin reklamını vermeden önce hukuki destek alın.</p>
+<h2>Güzellik salonu reklamı neden randevu getirmez?</h2>
+<ul>
+<li>Konumun tüm şehre açık bırakılması ve salona uzak kişilerden ilgisiz mesaj gelmesi.</li>
+<li>Görüntüleme ya da etkileşim için optimize edilmiş, mesaj hedefi olmayan kampanyalar.</li>
+<li>Reklamda hizmetin, süresinin ve fiyatın yazmaması.</li>
+<li>Gelen mesajlara saatler sonra dönülmesi.</li>
+</ul>
+<p>Reklamınız gösterim alıyor ama kimse yazmıyorsa [[post:mesaj-gelmiyor|gösterim alıp mesaj getirmeyen reklamların 5 sebebi]] yazımızdaki kontrolleri sırayla yapın.</p>
+<h2>Bütçeyi nasıl belirlemelisiniz?</h2>
+<p>Güzellik salonları için tek bir doğru bütçe yok; maliyet bölgeye, hizmete ve çevredeki rekabete göre değişir. Biz her hizmet için dar bir konum ve iki üç farklı görselle başlayıp birkaç gün sonra mesaj getiren reklama bütçe kaydırmayı tercih ediyoruz. Bütçeyi aynı anda çok sayıda hizmete bölmek, hiçbirinin yeterli veri toplamamasına yol açar.</p>
+<h2>Nasıl destek alabilirsiniz?</h2>
+<p>Salonunuz için kampanyayı birlikte kurgulamak isterseniz [[services|güzellik ve wellness işletmeleri için Meta reklam yönetimi]] hizmetimize bakabilirsiniz. Reklamları kendiniz yönetmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kurulumu kendi hesabınız üzerinde eğitmenle birlikte yapıyoruz.</p>
+""",
+    "faq": [
+      ("Güzellik salonu reklamı için Facebook mu İnstagram mı daha iyi?", "İkisi de Meta Reklam Yöneticisi'nden tek kampanyayla yönetilir. Yerleşimleri otomatik bırakıp hangi platformdan mesaj geldiğini raporlardan izlemek, baştan birini seçmekten daha sağlıklıdır."),
+      ("Güzellik salonu reklamında öncesi-sonrası fotoğraf kullanılabilir mi?", "Meta, kilo verme öncesi ve sonrası, kırışıklık ya da cilt beyazlatma gibi görünüme odaklanan görselleri uygun olmayan örnekler arasında sayıyor. Reddedilme riskini azaltmak için uygulamanın kendisini ve salonu gösteren görselleri tercih edin."),
+      ("Estetik işlem reklamı 18 yaş altına gösterilebilir mi?", "Hayır. Meta'nın reklam standartlarına göre estetik işlem ve kilo verme ürün ya da hizmetlerini tanıtan reklamlar yalnızca 18 yaş ve üzerindeki kişilere hedeflenebilir."),
+      ("Güzellik salonu reklamında konum ne kadar geniş olmalı?", "Müşterilerin çoğu salona yakın yaşayan ya da çalışan kişilerdir. Meta'da adres çevresine 1 ile 80 kilometre arasında yarıçap verilebiliyor; şehir içindeki bir salon için birkaç kilometreyle başlamanızı öneriyoruz."),
+    ],
+  },
+  "en": {
+    "slug": "beauty-salon-facebook-ads",
+    "title": "Beauty salon Facebook ads: a step-by-step Meta guide",
+    "desc": "How to run beauty salon ads on Facebook and Instagram: the right objective, radius targeting, Meta's 18+ rule, before-and-after images and discount rules.",
+    "answer": "Set up beauty salon ads in Meta Ads Manager with a messages objective, keep the location to a few kilometres around your salon and show one service with its price in each ad. Target cosmetic procedure and weight loss ads to people 18 and over, and avoid images that compare before and after or focus on flaws, because Meta can reject them.",
+    "body": """
+<p>For beauty salons, skin clinics and wellness studios, most clients live or work nearby. Yet many salons start advertising by boosting an Instagram post to the whole city: likes come in, bookings don't. Here's how we set up beauty salon ads on Facebook and Instagram, the ad policies salons most often run into, and the rules that apply when you advertise in Turkey.</p>
+<h2>Which campaign objective should a beauty salon use?</h2>
+<p>Salon bookings usually start with a question: “How much is it?”, “Any slots on Saturday?” So for most salons we recommend the <strong>Engagement</strong> objective with WhatsApp or Instagram messages. If you have online booking, you can send people to your booking page with a <strong>Traffic</strong> or <strong>Sales</strong> objective, as long as measurement is set up on your site. Awareness helps introduce a new salon to the neighbourhood, but don't expect it to bring bookings on its own. We explain why the Boost button falls short in [[post:one-cikar|Boost post vs Ads Manager]].</p>
+<table>
+<thead><tr><th>Your goal</th><th>Objective</th><th>What to expect</th></tr></thead>
+<tbody>
+<tr><td>Get booking enquiries</td><td>Engagement (messages)</td><td>Price and availability questions on WhatsApp/Instagram; needs fast replies</td></tr>
+<tr><td>Take online bookings</td><td>Traffic or sales</td><td>Visits to your booking page; needs measurement</td></tr>
+<tr><td>Launch a new salon</td><td>Awareness</td><td>Local reach; enquiries come later</td></tr>
+</tbody>
+</table>
+<h2>How do you set up a beauty salon ad step by step?</h2>
+<ol>
+<li><strong>Pick one service.</strong> Facials, permanent make-up, hair removal and nails in one ad speak to nobody. One service per ad.</li>
+<li><strong>Choose the objective</strong> from the table above; messages suit most salons.</li>
+<li><strong>Target a radius around the salon.</strong> In Ads Manager you can drop a pin on your address and set a radius. Meta's documentation allows a radius of 1 to 80 kilometres around an address (<a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/basic-targeting" target="_blank" rel="noopener">Meta for Developers</a>). For a city salon, a few kilometres is usually enough.</li>
+<li><strong>Check the age setting.</strong> If you promote cosmetic procedures or weight loss services, set the minimum age to 18 (more below).</li>
+<li><strong>Show your real salon.</strong> A short video of the space, the team and how the treatment is done builds more trust than stock images.</li>
+<li><strong>Put the service, duration and price (or a starting price) in the copy.</strong> Hiding the price fills your inbox with “how much?” messages that never reply again.</li>
+<li><strong>Set up saved replies and answer fast.</strong> Ready answers for price, address and availability speed up the first reply, and conversations that become bookings are usually the ones answered quickly.</li>
+</ol>
+<h2>What doesn't Meta allow in beauty and cosmetic ads?</h2>
+<p>Under Meta's Advertising Standards, ads for cosmetic surgery and procedures, weight loss products and services, and supplements must be targeted to people 18 or older (<a href="https://transparency.meta.com/policies/ad-standards/content-specific-restrictions/cosmetic-procedures-and-wellness" target="_blank" rel="noopener">Meta Advertising Standards</a>). Leave the minimum age below 18 and the ad can be rejected.</p>
+<p>The second rule is about images. Meta says ads for health or appearance-related products must not imply or try to generate negative self-perception. Its non-compliant examples include before-and-after weight loss images, skin lightening, close-ups of wrinkles and a zoomed-in shot of abs (<a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/personal-health-and-appearance" target="_blank" rel="noopener">Meta Advertising Standards</a>). The same page says cosmetics and non-permanent beauty products such as hair extensions are outside this policy's scope.</p>
+<p>In practice, we:</p>
+<ul>
+<li>Show the treatment, the salon and a relaxed experience instead of before-and-after comparisons.</li>
+<li>Describe what the service is and how it's done instead of questions aimed at someone's looks, like “Embarrassed by your wrinkles?”.</li>
+<li>Skip close-ups that focus on flaws.</li>
+</ul>
+<p>If your ad was rejected, or approved but not delivering, work through [[post:gosterilmiyor|why an active ad isn't delivering]].</p>
+<h2>What rules apply to salon ads in Turkey?</h2>
+<p>Turkey's Ministry of Trade announced that amendments to the Commercial Advertising and Unfair Commercial Practices Regulation were published in the Official Gazette on 1 July 2026 (<a href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-ticari-reklam-ve-haksiz-ticari-uygulamalar-yonetmeliginde-yapilan-degisikliklerle-tuketicilerin-aldatici-reklam-ve-ticari-uygulamalara-karsi-korunmasi-guclendiriliyor" target="_blank" rel="noopener">Turkish Ministry of Trade</a>). According to the Ministry, the points that matter most for salons are:</p>
+<ul>
+<li><strong>Discount ads:</strong> for services, the reference “before” price is the price charged just before the discounted price. If an ad says “was 2,000, now 1,000”, that old price must actually have been charged.</li>
+<li><strong>Influencer collaborations:</strong> posts made in return for earnings, discounted products or services, or event participation must be labelled “reklam” (ad) or “tanıtım” (promotion). A free treatment in exchange for a post counts.</li>
+<li><strong>AI-generated people:</strong> ads where an AI-made digital copy of a real person appears to have tried or recommends a service are banned.</li>
+<li><strong>Customer reviews:</strong> reviews taken from channels where the purchase can't be verified can't be published in ads.</li>
+</ul>
+<p>Medical procedures such as Botox and fillers aren't salon services and fall under health regulations. Don't hint in your ads at treatments your salon doesn't provide, and get legal advice before advertising a service you're unsure about.</p>
+<h2>Why don't beauty salon ads bring bookings?</h2>
+<ul>
+<li>The location is open to the whole city, so enquiries come from people far from the salon.</li>
+<li>The campaign is optimized for views or engagement rather than messages.</li>
+<li>The service, duration and price are missing from the ad.</li>
+<li>Replies come hours later.</li>
+</ul>
+<p>If your ad gets impressions but nobody writes, go through [[post:mesaj-gelmiyor|why an ad gets impressions but no messages]] step by step.</p>
+<h2>How should you set the budget?</h2>
+<p>There's no single right budget for a salon; cost depends on the area, the service and local competition. We start each service with a tight radius and two or three creatives, then move budget to the ad that brings messages after a few days. Spreading budget across many services at once means none of them collects enough data.</p>
+<h2>How can we help?</h2>
+<p>If you'd like to plan campaigns for your salon together, see our [[services|Meta ads management for beauty and wellness businesses]]. If you'd rather run the ads yourself, our [[training|live Meta ads training]] walks you through the setup on your own account with an instructor.</p>
+""",
+    "faq": [
+      ("Are Facebook or Instagram ads better for a beauty salon?", "Both run from one campaign in Meta Ads Manager. Leaving placements automatic and checking which platform brings messages in the reports is better than picking one up front."),
+      ("Can beauty salon ads use before-and-after photos?", "Meta lists before-and-after weight loss images, close-ups of wrinkles and skin lightening among non-compliant examples. To lower the risk of rejection, show the treatment and the salon instead."),
+      ("Can cosmetic procedure ads be shown to people under 18?", "No. Meta's Advertising Standards say ads for cosmetic procedures and weight loss products or services must be targeted to people 18 or older."),
+      ("How wide should the location be for a salon ad?", "Most clients live or work near the salon. Meta allows a radius of 1 to 80 kilometres around an address; for a city salon we suggest starting with a few kilometres."),
+    ],
+  },
+},
+{
   "key": "donusum-api",
   "date": "2026-12-01",
   "minutes": 7,
@@ -195,7 +334,7 @@ POSTS = [
 </ul>
 <p>Reklamınız gösterim alıyor ama kimse yazmıyorsa [[post:mesaj-gelmiyor|gösterim alıp mesaj getirmeyen reklamların 5 sebebi]] yazımızdaki kontrolleri sırayla yapın. Reklam hiç yayına girmiyorsa önce [[post:gosterilmiyor|reklamın neden gösterilmediğini]] kontrol edin.</p>
 <h2>Bütçeyi nasıl belirlemelisiniz?</h2>
-<p>Emlakta tek bir doğru bütçe yok; maliyet bölgeye, portföy türüne ve rekabete göre değişir. Biz her portföy için dar bir kitle ve iki üç farklı görselle başlayıp birkaç gün sonra mesaj ya da form getiren reklama bütçe kaydırmayı tercih ediyoruz. Bütçeyi aynı anda çok sayıda portföye bölmek, hiçbirinin yeterli veri toplamamasına yol açar.</p>
+<p>Emlakta tek bir doğru bütçe yok; maliyet bölgeye, portföy türüne ve rekabete göre değişir. Biz her portföy için dar bir kitle ve iki üç farklı görselle başlayıp birkaç gün sonra mesaj ya da form getiren reklama bütçe kaydırmayı tercih ediyoruz. Bütçeyi aynı anda çok sayıda portföye bölmek, hiçbirinin yeterli veri toplamamasına yol açar. Salonun çevresine yarıçapla hedeflenen yerel reklamlarda benzer bir kurguyu [[post:guzellik|güzellik salonu reklamı nasıl yapılır]] yazımızda anlattık.</p>
 <h2>Nasıl destek alabilirsiniz?</h2>
 <p>Gayrimenkul ofisleri ve proje satış ekipleri için kampanyayı birlikte kurgulamak isterseniz [[services|gayrimenkul için Meta reklam yönetimi]] hizmetimize bakabilirsiniz. Reklamları kendiniz yönetmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kurulumu kendi hesabınız üzerinde eğitmenle birlikte yapıyoruz.</p>
 """,
@@ -256,7 +395,7 @@ POSTS = [
 </ul>
 <p>If your ad gets impressions but nobody writes, work through [[post:mesaj-gelmiyor|why an ad gets impressions but no messages]]. If it isn't delivering at all, start with [[post:gosterilmiyor|why an active ad isn't delivering]].</p>
 <h2>How should you set the budget?</h2>
-<p>There's no single right budget in real estate; cost depends on the area, property type and competition. We start each listing with a focused audience and two or three creatives, then move budget to the ad that brings messages or leads after a few days. Spreading budget across many listings at once means none of them collects enough data.</p>
+<p>There's no single right budget in real estate; cost depends on the area, property type and competition. We start each listing with a focused audience and two or three creatives, then move budget to the ad that brings messages or leads after a few days. Spreading budget across many listings at once means none of them collects enough data. We use a similar local, radius-based setup in our [[post:guzellik|guide to beauty salon Facebook ads]].</p>
 <h2>How can we help?</h2>
 <p>If you'd like to plan campaigns for your agency or development together, see our [[services|Meta ads management for real estate]]. If you'd rather run the ads yourself, our [[training|live Meta ads training]] walks you through the setup on your own account with an instructor.</p>
 """,
@@ -750,7 +889,7 @@ POSTS = [
 <h2>Öne Çıkar butonu neden görünmüyor?</h2>
 <p>Bazı gönderilerde ya da hesap durumlarında Öne Çıkar seçeneği kullanılamayabilir; Meta olası sebepleri ayrı bir yardım sayfasında listeliyor (<a href="https://www.facebook.com/business/help/1575107409431290" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi: Öne Çıkar kullanılamıyor</a>). Buton görünüyor, reklam onaylanıyor ama yine de yayına girmiyorsa [[post:gosterilmiyor|reklamın aktif olup gösterilmemesinin 7 sebebine]] bakın.</p>
 <h2>Hangisini seçmeli?</h2>
-<p>Tek bir gönderiyi hızlıca daha çok kişiye göstermek istiyorsanız Öne Çıkar yeterli olabilir. Düzenli mesaj, kayıt ya da satış hedefliyorsanız Reklam Yöneticisi'ni doğru kurgulamak uzun vadede genellikle daha verimlidir. Kurulumu kendiniz yapmak isterseniz [[training|canlı eğitimde]] kendi hesabınız üzerinde birlikte kuruyoruz. Satılık ya da kiralık bir portföyü duyururken neden Reklam Yöneticisi'ni tercih ettiğimizi [[post:emlak|emlak reklamı nasıl yapılır rehberimizde]] anlattık.</p>
+<p>Tek bir gönderiyi hızlıca daha çok kişiye göstermek istiyorsanız Öne Çıkar yeterli olabilir. Düzenli mesaj, kayıt ya da satış hedefliyorsanız Reklam Yöneticisi'ni doğru kurgulamak uzun vadede genellikle daha verimlidir. Kurulumu kendiniz yapmak isterseniz [[training|canlı eğitimde]] kendi hesabınız üzerinde birlikte kuruyoruz. Satılık ya da kiralık bir portföyü duyururken neden Reklam Yöneticisi'ni tercih ettiğimizi [[post:emlak|emlak reklamı nasıl yapılır rehberimizde]] anlattık. Salon gibi yerel hizmet işletmeleri için aynı geçişi [[post:guzellik|güzellik salonu reklamı rehberimizde]] adım adım ele aldık.</p>
 """,
     "faq": [
       ("Öne Çıkar ile reklam vermek aynı şey mi?", "Hayır. Öne Çıkar da bir reklamdır ama hedefleme, test ve ölçüm seçenekleri Reklam Yöneticisi'ne göre çok sınırlıdır."),
@@ -811,7 +950,7 @@ POSTS = [
 <h2>Why is the Boost button missing or unavailable?</h2>
 <p>Boost can be unavailable for some posts or account situations; Meta lists the possible reasons on a dedicated help page (<a href="https://www.facebook.com/business/help/1575107409431290" target="_blank" rel="noopener">Meta Business Help Center: boost unavailable</a>). If the ad is approved but still not running, see [[post:gosterilmiyor|7 reasons an active Meta ad isn't delivering]].</p>
 <h2>Which one should you choose?</h2>
-<p>To quickly show one post to more people, Boost may be enough. If you want steady messages, sign-ups or sales, a well-built Ads Manager setup is usually more efficient in the long run. Want to set it up yourself? In our [[training|live training]] we build it together on your own account. For property listings specifically, see our [[post:emlak|step-by-step guide to real estate Facebook ads]].</p>
+<p>To quickly show one post to more people, Boost may be enough. If you want steady messages, sign-ups or sales, a well-built Ads Manager setup is usually more efficient in the long run. Want to set it up yourself? In our [[training|live training]] we build it together on your own account. For property listings specifically, see our [[post:emlak|step-by-step guide to real estate Facebook ads]]. For local service businesses such as salons, see our [[post:guzellik|beauty salon Facebook ads guide]].</p>
 """,
     "faq": [
       ("Is boosting a post the same as running an ad?", "No. Boost is an ad too, but its targeting, testing and measurement options are far more limited than Ads Manager."),
