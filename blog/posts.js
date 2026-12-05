@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/meta-yeniden-hedefleme-nasil-yapilir/",
+   "title": "Meta'da yeniden hedefleme (retargeting) nasıl yapılır?",
+   "excerpt": "Facebook ve İnstagram'da yeniden hedefleme nasıl yapılır? Site ziyaretçisi, etkileşim ve müşteri listesi özel hedef kitleleri, süreler ve adım adım kurulum.",
+   "tag": "E-Ticaret",
+   "date": "5 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/facebook-retargeting-ads/",
+   "title": "Facebook retargeting ads: how to set them up on Meta",
+   "excerpt": "How to set up retargeting on Facebook and Instagram: website, engagement and customer list Custom Audiences, retention windows and a step-by-step setup.",
+   "tag": "E-Commerce",
+   "date": "December 5, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/guzellik-salonu-reklami-nasil-yapilir/",
    "title": "Güzellik salonu reklamı nasıl yapılır? Meta rehberi",
    "excerpt": "Güzellik salonu reklamı nasıl yapılır? Meta'da kampanya hedefi, salon çevresine konum hedefleme, 18 yaş kuralı, öncesi-sonrası görseller ve indirim reklamları.",
