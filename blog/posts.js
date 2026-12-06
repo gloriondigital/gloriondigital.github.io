@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/meta-katalog-reklami-nasil-yapilir/",
+   "title": "Meta katalog reklamı nasıl yapılır? Adım adım kurulum",
+   "excerpt": "Facebook ve İnstagram'da katalog reklamı nasıl yapılır? Ticaret Yöneticisi'nde katalog, piksel eşleşmesi, Advantage+ katalog reklamları ve sık hatalar.",
+   "tag": "E-Ticaret",
+   "date": "6 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/meta-catalog-ads-setup/",
+   "title": "Meta catalog ads: how to set them up step by step",
+   "excerpt": "How to run catalog ads on Facebook and Instagram: build a catalog in Commerce Manager, match Pixel events, launch Advantage+ catalog ads and avoid errors.",
+   "tag": "E-Commerce",
+   "date": "December 6, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/meta-yeniden-hedefleme-nasil-yapilir/",
    "title": "Meta'da yeniden hedefleme (retargeting) nasıl yapılır?",
    "excerpt": "Facebook ve İnstagram'da yeniden hedefleme nasıl yapılır? Site ziyaretçisi, etkileşim ve müşteri listesi özel hedef kitleleri, süreler ve adım adım kurulum.",

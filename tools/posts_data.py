@@ -13,6 +13,133 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "katalog",
+  "date": "2026-12-06",
+  "minutes": 7,
+  "cat": ("E-Ticaret", "E-Commerce"),
+  "related": ["yeniden-hedefleme", "donusum-api", "gosterilmiyor"],
+  "tr": {
+    "slug": "meta-katalog-reklami-nasil-yapilir",
+    "title": "Meta katalog reklamı nasıl yapılır? Adım adım kurulum",
+    "desc": "Facebook ve İnstagram'da katalog reklamı nasıl yapılır? Ticaret Yöneticisi'nde katalog, piksel eşleşmesi, Advantage+ katalog reklamları ve sık hatalar.",
+    "answer": "Meta katalog reklamı yapmak için önce Ticaret Yöneticisi'nde ürünlerinizi bir kataloğa yüklersiniz, sonra Meta Pikselini ürün görüntüleme, sepete ekleme ve satın alma etkinliklerini katalogdaki ürün kimlikleriyle gönderecek şekilde kurarsınız. Ardından Reklam Yöneticisi'nde Satışlar hedefli bir kampanyada kataloğu seçip Advantage+ katalog reklamı oluşturursunuz; Meta her kişiye ilgilenebileceği ürünleri otomatik gösterir.",
+    "body": """
+<p>Yüzlerce ürünü olan bir e-ticaret sitesi için her ürüne ayrı reklam hazırlamak mümkün değildir. Meta'nın katalog reklamları (eski adıyla dinamik reklamlar, bugünkü adıyla Advantage+ katalog reklamları) bu sorunu çözer: ürünlerinizi bir kez kataloğa yüklersiniz, Meta da her kişiye ilgilenebileceği ürünleri görseli, adı ve fiyatıyla otomatik gösterir. Bu yazıda katalog reklamını nasıl kurduğumuzu, hangi parçaların birbirine bağlı olduğunu ve en sık gördüğümüz hataları anlatıyoruz.</p>
+<h2>Meta katalog reklamı nedir?</h2>
+<p>Katalog reklamı, tek bir reklam şablonundan katalogdaki ürünlere göre çoğalan bir reklamdır. Siz başlık, metin ve format belirlersiniz; görsel, ürün adı ve fiyat katalogdan gelir. Meta bu reklamları sitenizde ürün görüntüleyen ya da sepete ekleyen kişilere tekrar gösterebildiği gibi, sizi hiç tanımayan ama ürünlerinizle ilgilenme ihtimali olan geniş kitlelere de gösterebilir (<a href="https://developers.facebook.com/docs/marketing-api/advantage-catalog-ads" target="_blank" rel="noopener">Meta for Developers, Advantage+ katalog reklamları</a>).</p>
+<p>Klasik bir reklamla farkı şöyle özetlenebilir:</p>
+<table>
+<thead><tr><th></th><th>Klasik reklam</th><th>Katalog reklamı</th></tr></thead>
+<tbody>
+<tr><td>Görsel ve fiyat</td><td>Siz elle girersiniz</td><td>Katalogdan otomatik gelir</td></tr>
+<tr><td>Ürün sayısı</td><td>Reklam başına bir veya birkaç ürün</td><td>Kataloğun tamamı ya da seçtiğiniz ürün grubu</td></tr>
+<tr><td>Fiyat veya stok değişince</td><td>Reklamı düzenlemeniz gerekir</td><td>Katalog güncellenince reklam da güncellenir</td></tr>
+<tr><td>Ön koşul</td><td>Reklam hesabı</td><td>Katalog + piksel etkinlikleri + ürün kimliği eşleşmesi</td></tr>
+</tbody>
+</table>
+<h2>Katalog reklamı için neye ihtiyacınız var?</h2>
+<ul>
+<li><strong>Bir ürün kataloğu:</strong> Meta Ticaret Yöneticisi'nde (Commerce Manager) oluşturulur.</li>
+<li><strong>Meta Pikseli:</strong> Sitenizde kurulu olmalı ve kataloğa bağlanmalıdır.</li>
+<li><strong>Doğru etkinlikler:</strong> Ürün görüntüleme (ViewContent), sepete ekleme (AddToCart) ve satın alma (Purchase) etkinlikleri, katalogdaki ürün kimliğini <code>content_ids</code> parametresiyle göndermelidir (<a href="https://developers.facebook.com/docs/meta-pixel/get-started/advantage-catalog-ads" target="_blank" rel="noopener">Meta for Developers, Advantage+ katalog reklamları için Meta Pikseli</a>).</li>
+<li><strong>Reklam Yöneticisi:</strong> Katalog reklamı “Öne Çıkar” butonuyla verilemez. Farkı [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</li>
+</ul>
+<h2>Meta katalog reklamı adım adım nasıl yapılır?</h2>
+<ol>
+<li><strong>Kataloğu oluşturun.</strong> Ticaret Yöneticisi'nde yeni bir katalog açın ve katalog türü olarak e-ticaret seçin. Katalog, reklam hesabınızın bağlı olduğu işletme portföyünde olmalıdır.</li>
+<li><strong>Ürünleri yükleyin.</strong> Az ürününüz varsa elle ekleyebilirsiniz. Ürün sayısı fazlaysa ve sık değişiyorsa düzenli aralıklarla çekilen bir veri akışı (feed) ya da e-ticaret altyapınızın Meta entegrasyonu daha sağlıklıdır; stok ve fiyat böylece kendiliğinden güncellenir.</li>
+<li><strong>Zorunlu alanları eksiksiz doldurun.</strong> Her ürün için kimlik (id), başlık, açıklama, stok durumu, ürün durumu, fiyat, ürün sayfası linki, görsel linki ve marka gibi alanlar gerekir; alanların tam listesi Meta'nın katalog alanları dokümanında yer alır (<a href="https://developers.facebook.com/docs/commerce-platform/catalog/fields/" target="_blank" rel="noopener">Meta for Developers, katalog alanları</a>).</li>
+<li><strong>Pikseli kataloğa bağlayın.</strong> Ticaret Yöneticisi'nde kataloğun etkinlik kaynağı olarak pikselinizi seçin. Ardından Olaylar Yöneticisi'nde ViewContent, AddToCart ve Purchase etkinliklerinin geldiğini ve <code>content_ids</code> değerlerinin katalogdaki id'lerle aynı olduğunu kontrol edin. Tarayıcı kaynaklı kayıpları azaltmak için [[post:donusum-api|Meta Dönüşüm API kurulumunu]] da öneriyoruz.</li>
+<li><strong>Ürün grupları oluşturun.</strong> Tüm kataloğu tek seferde reklama vermek yerine kategori, marka ya da fiyat aralığına göre ürün grupları kurun. Stokta olmayan ürünleri dışarıda bırakan bir filtre ekleyin.</li>
+<li><strong>Kampanyayı kurun.</strong> Reklam Yöneticisi'nde Satışlar hedefli bir kampanya açın, kampanya ayarlarında kataloğu etkinleştirin ve ürün grubunu seçin.</li>
+<li><strong>Kitleyi seçin.</strong> Ürünlerinizi görüntüleyen veya sepete ekleyen kişilere yeniden ulaşmak ya da ürünlerinizle ilgilenebilecek geniş bir kitleye göstermek arasında seçim yapın. Bu iki kullanımı ayrı reklam setlerinde izlemek, hangisinin sonuç getirdiğini görmeyi kolaylaştırır.</li>
+<li><strong>Reklam şablonunu hazırlayın.</strong> Karusel ya da koleksiyon gibi bir format seçin; başlık ve açıklamada ürün adı, fiyat gibi katalog alanlarını kullanın. Kargo, iade ya da ödeme kolaylığı gibi bilgileri metne ekleyin.</li>
+</ol>
+<h2>Katalog reklamıyla yeniden hedefleme arasındaki fark nedir?</h2>
+<p>Yeniden hedefleme bir kitle stratejisidir; katalog reklamı ise bir reklam türüdür. İkisi sık sık birlikte kullanılır: sepete ekleyip satın almayan kişiye, baktığı ürünü katalogdan otomatik çeken bir reklam gösterilir. Ama yeniden hedefleme katalog olmadan da yapılabilir; İnstagram etkileşimi ya da müşteri listesi gibi kaynaklarla nasıl kurulduğunu [[post:yeniden-hedefleme|Meta'da yeniden hedefleme rehberimizde]] anlattık.</p>
+<h2>Katalog reklamı neden çalışmıyor? Sık gördüğümüz hatalar</h2>
+<ul>
+<li><strong>Ürün kimlikleri eşleşmiyor:</strong> Pikselin gönderdiği <code>content_ids</code> ile katalogdaki id farklıysa Meta kişinin baktığı ürünü bulamaz. Ticaret Yöneticisi'ndeki etkinlik eşleşmesi ekranı bu sorunu gösterir.</li>
+<li><strong>Ürünler reddedilmiş:</strong> Katalogdaki ürünler de Meta'nın politikalarına göre incelenir; reddedilen ürün reklamda gösterilmez. Ticaret Yöneticisi'ndeki sorunlar bölümünü düzenli kontrol edin.</li>
+<li><strong>Fiyat ve stok güncel değil:</strong> Sitede tükenen ürün reklamda görünmeye devam ederse hem bütçe boşa gider hem de müşteri kötü bir deneyim yaşar. Veri akışının güncellenme sıklığını kontrol edin.</li>
+<li><strong>Görseller uygun değil:</strong> Bulanık, üzerine yoğun yazı basılmış ya da farklı oranlarda görseller karusel ve koleksiyon formatında kötü görünür.</li>
+<li><strong>Reklam hiç gösterilmiyor:</strong> Bu durumda sorun çoğu zaman katalogda değil, bütçe, inceleme ya da kitle tarafındadır; [[post:gosterilmiyor|reklamın aktif ama gösterilmemesinin 7 sebebini]] kontrol edin.</li>
+</ul>
+<h2>Katalog reklamının başarısını nasıl ölçersiniz?</h2>
+<p>Katalog reklamında temel ölçü satın alma ve reklam harcamasının getirisidir (ROAS). Bu değerlerin anlamlı olması için Purchase etkinliğinin sipariş tutarını ve para birimini doğru göndermesi gerekir. Raporlarda reklam düzeyinin yanında ürün düzeyindeki dökümlere de bakın; bazı ürünler bütçenin büyük kısmını harcayıp az satış getiriyorsa onları ayrı bir ürün grubuna alıp ayrı bütçeyle yönetebilirsiniz.</p>
+<h2>Katalog reklamı kurulumunda nasıl destek alabilirsiniz?</h2>
+<p>Katalog, piksel, Dönüşüm API ve ROAS takibini reklam yönetimiyle birlikte ele aldığımız [[services|e-ticaret büyüme hizmetimize]] göz atabilirsiniz. Kurulumu kendi hesabınızda adım adım öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] eğitmenle birlikte çalışıyoruz.</p>
+""",
+    "faq": [
+      ("Meta katalog reklamı için web sitesi şart mı?", "Ürünlerinizin satın alınabileceği ya da incelenebileceği bir ürün sayfası olmalıdır; katalogdaki her ürün için bir link alanı istenir. Ziyaretçilere baktıkları ürünü yeniden göstermek için de sitenizde Meta Pikselinin kurulu olması gerekir."),
+      ("Dinamik reklam ile Advantage+ katalog reklamı aynı şey mi?", "Evet. Meta, eskiden dinamik reklam olarak bilinen ürünün adını Advantage+ katalog reklamları olarak değiştirdi. Çalışma mantığı aynıdır: reklam içeriği katalogdan otomatik olarak gelir."),
+      ("Katalog reklamında ürün fiyatları otomatik güncellenir mi?", "Katalog güncellendiğinde reklamdaki fiyat ve stok bilgisi de güncellenir. Bunun için ürünleri elle değil, düzenli çekilen bir veri akışı ya da e-ticaret altyapınızın Meta entegrasyonuyla yüklemenizi öneriyoruz."),
+      ("Katalog reklamı Öne Çıkar ile verilebilir mi?", "Hayır. Katalog seçmek, ürün grubu belirlemek ve kitle ayarlamak için Meta Reklam Yöneticisi'nde Satışlar hedefli bir kampanya kurmanız gerekir."),
+      ("Katalog reklamım neden ürün göstermiyor?", "En sık sebepler piksel etkinliklerindeki ürün kimliklerinin katalogla eşleşmemesi, ürünlerin politika incelemesinde reddedilmesi ve ürün grubunun boş kalmasıdır. Ticaret Yöneticisi'ndeki etkinlik eşleşmesi ve sorunlar ekranları bu durumları gösterir."),
+    ],
+  },
+  "en": {
+    "slug": "meta-catalog-ads-setup",
+    "title": "Meta catalog ads: how to set them up step by step",
+    "desc": "How to run catalog ads on Facebook and Instagram: build a catalog in Commerce Manager, match Pixel events, launch Advantage+ catalog ads and avoid errors.",
+    "answer": "To run Meta catalog ads, first upload your products to a catalog in Commerce Manager, then set up the Meta Pixel so ViewContent, AddToCart and Purchase events send the same product IDs as your catalog. Then create a Sales campaign in Ads Manager, turn on the catalog and build an Advantage+ catalog ad; Meta automatically shows each person the products they're most likely to care about.",
+    "body": """
+<p>If your store has hundreds of products, building a separate ad for each one isn't realistic. Meta's catalog ads, once called dynamic ads and now Advantage+ catalog ads, solve that: you upload your products to a catalog once, and Meta shows each person relevant products with their image, name and price. Below is how we set catalog ads up, which pieces depend on each other, and the mistakes we see most often.</p>
+<h2>What are Meta catalog ads?</h2>
+<p>A catalog ad is one template that multiplies across the products in your catalog. You set the headline, copy and format; the image, product name and price come from the catalog. Meta can show these ads to people who viewed or added products to cart on your site, and also to broad audiences who have never heard of you but are likely to be interested in what you sell (<a href="https://developers.facebook.com/docs/marketing-api/advantage-catalog-ads" target="_blank" rel="noopener">Meta for Developers, Advantage+ catalog ads</a>).</p>
+<p>Here's how they compare with a standard ad:</p>
+<table>
+<thead><tr><th></th><th>Standard ad</th><th>Catalog ad</th></tr></thead>
+<tbody>
+<tr><td>Image and price</td><td>Entered by hand</td><td>Pulled from the catalog</td></tr>
+<tr><td>Number of products</td><td>One or a few per ad</td><td>The whole catalog or a product set</td></tr>
+<tr><td>When price or stock changes</td><td>You edit the ad</td><td>The ad updates with the catalog</td></tr>
+<tr><td>Prerequisites</td><td>An ad account</td><td>Catalog + Pixel events + matching product IDs</td></tr>
+</tbody>
+</table>
+<h2>What do you need for catalog ads?</h2>
+<ul>
+<li><strong>A product catalog</strong>, created in Meta Commerce Manager.</li>
+<li><strong>The Meta Pixel</strong> installed on your site and connected to the catalog.</li>
+<li><strong>The right events:</strong> ViewContent, AddToCart and Purchase must send the catalog's product ID in the <code>content_ids</code> parameter (<a href="https://developers.facebook.com/docs/meta-pixel/get-started/advantage-catalog-ads" target="_blank" rel="noopener">Meta for Developers, Meta Pixel for Advantage+ catalog ads</a>).</li>
+<li><strong>Ads Manager:</strong> catalog ads can't be run with the Boost button. We cover the difference in our [[post:one-cikar|Boost vs Ads Manager comparison]].</li>
+</ul>
+<h2>How do you set up Meta catalog ads, step by step?</h2>
+<ol>
+<li><strong>Create the catalog.</strong> In Commerce Manager, create a new catalog and choose e-commerce as the type. It should sit in the same business portfolio as your ad account.</li>
+<li><strong>Add your products.</strong> A handful of products can be added manually. If you have many products that change often, use a scheduled data feed or your e-commerce platform's Meta integration so stock and prices update on their own.</li>
+<li><strong>Fill in the required fields.</strong> Each product needs fields such as id, title, description, availability, condition, price, link, image link and brand; the full list is in Meta's catalog fields reference (<a href="https://developers.facebook.com/docs/commerce-platform/catalog/fields/" target="_blank" rel="noopener">Meta for Developers, catalog fields</a>).</li>
+<li><strong>Connect the Pixel to the catalog.</strong> In Commerce Manager, add your Pixel as the catalog's event source. Then check in Events Manager that ViewContent, AddToCart and Purchase are firing and that their <code>content_ids</code> match the catalog IDs. To reduce browser-side data loss, we also recommend [[post:donusum-api|setting up the Meta Conversions API]].</li>
+<li><strong>Build product sets.</strong> Rather than advertising the whole catalog at once, group products by category, brand or price range, and add a filter that leaves out-of-stock items out.</li>
+<li><strong>Create the campaign.</strong> In Ads Manager, start a Sales campaign, turn on the catalog in the campaign settings and choose the product set.</li>
+<li><strong>Choose the audience.</strong> Decide between reaching people who viewed or added your products to cart, and showing products to a broad audience likely to be interested. Running these as separate ad sets makes it easier to see which one delivers.</li>
+<li><strong>Build the template.</strong> Pick a format such as carousel or collection, and use catalog fields like product name and price in the headline and description. Add shipping, returns or payment details to the copy.</li>
+</ol>
+<h2>How are catalog ads different from retargeting?</h2>
+<p>Retargeting is an audience strategy; a catalog ad is an ad type. They're often used together: someone who added to cart but didn't buy sees an ad that pulls the exact product from the catalog. But you can retarget without a catalog, using Instagram engagement or a customer list, as we explain in our [[post:yeniden-hedefleme|guide to Facebook retargeting ads]].</p>
+<h2>Why aren't my catalog ads working? Common mistakes</h2>
+<ul>
+<li><strong>Product IDs don't match:</strong> if the <code>content_ids</code> sent by the Pixel differ from the catalog IDs, Meta can't find the product someone viewed. Commerce Manager's event matching view shows this.</li>
+<li><strong>Products are rejected:</strong> catalog items are reviewed against Meta's policies too, and rejected items won't appear in ads. Check the issues section in Commerce Manager regularly.</li>
+<li><strong>Price and stock are stale:</strong> if an item that's sold out on your site keeps showing in ads, you waste budget and frustrate shoppers. Check how often your feed refreshes.</li>
+<li><strong>The images don't fit:</strong> blurry images, heavy text overlays or mixed aspect ratios look poor in carousel and collection formats.</li>
+<li><strong>The ad doesn't deliver at all:</strong> that's usually a budget, review or audience issue rather than a catalog one; work through [[post:gosterilmiyor|7 reasons an active ad isn't delivering]].</li>
+</ul>
+<h2>How do you measure catalog ad performance?</h2>
+<p>The core metrics are purchases and return on ad spend (ROAS). For those numbers to mean anything, the Purchase event has to send the order value and currency correctly. Look at product-level breakdowns as well as ad-level results; if a few products eat most of the budget without selling, move them into their own product set with a separate budget.</p>
+<h2>How can we help with catalog ads?</h2>
+<p>Our [[services|e-commerce growth service]] handles catalog, Pixel, Conversions API and ROAS tracking alongside ad management. If you'd rather learn the setup on your own account, we work through it with you in our [[training|live Meta ads training]].</p>
+""",
+    "faq": [
+      ("Do I need a website for Meta catalog ads?", "You need a product page where each item can be viewed or bought, since every catalog item needs a link. To show visitors the products they viewed, the Meta Pixel also has to be installed on your site."),
+      ("Are dynamic ads and Advantage+ catalog ads the same thing?", "Yes. Meta renamed what used to be called dynamic ads to Advantage+ catalog ads. They work the same way: ad content is pulled automatically from your catalog."),
+      ("Do prices in catalog ads update automatically?", "When the catalog updates, price and stock in the ad update too. That's why we recommend a scheduled data feed or your platform's Meta integration instead of adding products by hand."),
+      ("Can I run catalog ads with the Boost button?", "No. Choosing a catalog, a product set and an audience requires a Sales campaign in Meta Ads Manager."),
+      ("Why aren't my catalog ads showing products?", "The most common causes are Pixel product IDs that don't match the catalog, items rejected in policy review and an empty product set. Commerce Manager's event matching and issues views show these problems."),
+    ],
+  },
+},
+{
   "key": "yeniden-hedefleme",
   "date": "2026-12-05",
   "minutes": 7,
@@ -46,7 +173,7 @@ POSTS = [
 <li><strong>Kitleyi oluşturun.</strong> Reklam Yöneticisi'nde Hedef Kitleler bölümüne girip “Hedef kitle oluştur → Özel hedef kitle” seçin ve kaynağı belirleyin: web sitesi, İnstagram hesabı, Facebook sayfası, form ya da müşteri listesi.</li>
 <li><strong>Süreyi ve kuralı seçin.</strong> Örneğin “son 30 günde sepete ekleyip satın almayanlar” ya da “son 90 günde İnstagram profilinizle etkileşime girenler”. Kısa süreli kitle daha sıcaktır ama daha küçüktür.</li>
 <li><strong>Satın alanları hariç tutun.</strong> Satın alma etkinliği gelen kişileri reklam setinden çıkarın; aynı ürünü yeni almış birine o ürünün reklamını göstermek bütçe kaybıdır.</li>
-<li><strong>Kitleye uygun reklam hazırlayın.</strong> Baktığı ürünü, sık sorulan bir soruya cevabı, kargo ve iade bilgisini ya da müşteri yorumlarını gösterin. Tanıtım reklamını aynen tekrar etmeyin.</li>
+<li><strong>Kitleye uygun reklam hazırlayın.</strong> Baktığı ürünü, sık sorulan bir soruya cevabı, kargo ve iade bilgisini ya da müşteri yorumlarını gösterin. Tanıtım reklamını aynen tekrar etmeyin. Ürün sayınız fazlaysa her kişiye baktığı ürünü otomatik göstermek için [[post:katalog|Meta katalog reklamı kurulumuna]] bakın.</li>
 <li><strong>Sıklığı izleyin.</strong> Küçük kitlelerde aynı kişi reklamı kısa sürede çok kez görebilir. Reklam Yöneticisi'nde sıklık sütununu takip edin, yükseldiğinde reklamı yenileyin ya da süreyi uzatın.</li>
 </ol>
 <p>Bu kurulum “Öne Çıkar” butonuyla yapılamaz; özel hedef kitle, hariç tutma ve ayrı bütçe için Reklam Yöneticisi gerekir. Farkı [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</p>
@@ -100,7 +227,7 @@ POSTS = [
 <li><strong>Create the audience.</strong> In Ads Manager, open Audiences, choose “Create audience → Custom audience” and pick the source: website, Instagram account, Facebook Page, lead form or customer list.</li>
 <li><strong>Choose the window and the rule.</strong> For example, “added to cart in the last 30 days but didn't purchase,” or “engaged with your Instagram profile in the last 90 days.” Shorter windows are warmer but smaller.</li>
 <li><strong>Exclude buyers.</strong> Remove people who fired a Purchase event; showing a product ad to someone who just bought it wastes budget.</li>
-<li><strong>Write ads for that audience.</strong> Show the product they viewed, answer a common objection, explain shipping and returns, or share customer reviews. Don't just rerun the intro ad.</li>
+<li><strong>Write ads for that audience.</strong> Show the product they viewed, answer a common objection, explain shipping and returns, or share customer reviews. Don't just rerun the intro ad. With a large product range, [[post:katalog|Meta catalog ads]] can show each person the exact product they viewed.</li>
 <li><strong>Watch frequency.</strong> Small audiences can see the same ad many times quickly. Keep an eye on the Frequency column in Ads Manager and refresh the creative or widen the window when it climbs.</li>
 </ol>
 <p>None of this is possible with the Boost button: Custom Audiences, exclusions and a separate budget all need Ads Manager. We cover the difference in our [[post:one-cikar|Boost vs Ads Manager comparison]].</p>
@@ -321,7 +448,7 @@ POSTS = [
 <li><strong>Güncelliğe dikkat edin:</strong> Etkinlikleri gerçek zamanlı ya da gerçek zamana yakın gönderin; saatlerce bekleyen toplu gönderimler optimizasyonu zayıflatır.</li>
 </ul>
 <h2>Dönüşüm API her sorunu çözer mi?</h2>
-<p>Hayır. Dönüşüm API ölçümü güçlendirir ama zayıf bir teklifi ya da yanlış kampanya hedefini düzeltmez. Reklamınız gösterim alıp sonuç getirmiyorsa önce [[post:mesaj-gelmiyor|gösterim alıp sonuç getirmeyen reklamların 5 sebebini]] kontrol edin. Ölçüm altyapısı oturduktan sonra katalog, [[post:yeniden-hedefleme|Meta'da yeniden hedefleme]] ve ROAS takibi anlam kazanır.</p>
+<p>Hayır. Dönüşüm API ölçümü güçlendirir ama zayıf bir teklifi ya da yanlış kampanya hedefini düzeltmez. Reklamınız gösterim alıp sonuç getirmiyorsa önce [[post:mesaj-gelmiyor|gösterim alıp sonuç getirmeyen reklamların 5 sebebini]] kontrol edin. Ölçüm altyapısı oturduktan sonra [[post:katalog|Meta katalog reklamları]], [[post:yeniden-hedefleme|Meta'da yeniden hedefleme]] ve ROAS takibi anlam kazanır.</p>
 <h2>Nasıl destek alabilirsiniz?</h2>
 <p>Piksel, Dönüşüm API ve katalog kurulumunu reklam yönetimiyle birlikte ele aldığımız [[services|e-ticaret büyüme hizmetimize]] bakabilirsiniz. Olaylar Yöneticisi'ni kendiniz okumayı öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kendi hesabınız üzerinde birlikte çalışıyoruz.</p>
 """,
@@ -381,7 +508,7 @@ POSTS = [
 <li><strong>Mind freshness:</strong> send events in real time or close to it; batches that sit for hours weaken optimization.</li>
 </ul>
 <h2>Does the Conversions API fix everything?</h2>
-<p>No. It strengthens measurement, but it won't fix a weak offer or the wrong campaign objective. If your ad gets impressions but no results, first work through [[post:mesaj-gelmiyor|5 reasons an ad gets impressions but no messages]]. Once tracking is solid, catalog ads, [[post:yeniden-hedefleme|retargeting on Facebook and Instagram]] and ROAS tracking start to pay off.</p>
+<p>No. It strengthens measurement, but it won't fix a weak offer or the wrong campaign objective. If your ad gets impressions but no results, first work through [[post:mesaj-gelmiyor|5 reasons an ad gets impressions but no messages]]. Once tracking is solid, [[post:katalog|Meta catalog ads]], [[post:yeniden-hedefleme|retargeting on Facebook and Instagram]] and ROAS tracking start to pay off.</p>
 <h2>How can we help?</h2>
 <p>Our [[services|e-commerce growth service]] covers Pixel, Conversions API and catalog setup together with ad management. If you'd rather learn to read Events Manager yourself, our [[training|live Meta ads training]] works through it on your own account.</p>
 """,
