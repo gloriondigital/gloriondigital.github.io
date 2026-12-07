@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/meta-reklam-reddedildi/",
+   "title": "Meta reklamınız reddedildi mi? Sebepler ve ne yapmalı",
+   "excerpt": "Facebook ve İnstagram reklamınız neden reddedildi? Ret gerekçesini nerede görürsünüz, reklamı nasıl düzeltirsiniz, ne zaman yeniden inceleme istemelisiniz?",
+   "tag": "Meta Reklamları",
+   "date": "7 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/facebook-ad-rejected/",
+   "title": "Facebook ad rejected? Why it happens and how to fix it",
+   "excerpt": "Why was your Facebook or Instagram ad rejected? Where to find the reason, how to fix the ad, and when to request another review instead of editing it.",
+   "tag": "Meta Ads",
+   "date": "December 7, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/meta-katalog-reklami-nasil-yapilir/",
    "title": "Meta katalog reklamı nasıl yapılır? Adım adım kurulum",
    "excerpt": "Facebook ve İnstagram'da katalog reklamı nasıl yapılır? Ticaret Yöneticisi'nde katalog, piksel eşleşmesi, Advantage+ katalog reklamları ve sık hatalar.",
