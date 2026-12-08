@@ -13,6 +13,135 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "form-reklami",
+  "date": "2026-12-08",
+  "minutes": 7,
+  "cat": ("Meta Reklamları", "Meta Ads"),
+  "related": ["anaokulu-rehber", "emlak", "donusum-api"],
+  "tr": {
+    "slug": "meta-form-reklami-nasil-yapilir",
+    "title": "Meta form reklamı nasıl yapılır? Adım adım kurulum",
+    "desc": "Facebook ve İnstagram form reklamı (potansiyel müşteri reklamı) nasıl yapılır? Form türü, sorular, gizlilik metni, formları indirme ve geri dönüş adım adım.",
+    "answer": "Meta form reklamı yapmak için Reklam Yöneticisi'nde Potansiyel Müşteri hedefli bir kampanya açın, dönüşüm yeri olarak anında formu seçin ve kısa bir form hazırlayın: ad, telefon ve en fazla bir iki eleme sorusu, gizlilik politikası linki ve teşekkür ekranı. Gelen formları Meta Business Suite'teki Potansiyel Müşteri Merkezi'nden indirin ya da CRM'inize bağlayın ve formu bırakan kişiyi aynı gün arayın.",
+    "body": """
+<p>Form reklamı, Meta'da “potansiyel müşteri reklamı” ya da “anında form” olarak da geçer: kullanıcı reklamdaki butona dokunur, sitenize gitmeden Facebook veya İnstagram içinde açılan kısa bir formu doldurur, bilgileri size ulaşır. Siteniz yoksa ya da yavaşsa, telefonla geri dönüş yapan bir işletmeyseniz bu format çok işe yarar. Bu yazıda form reklamını nasıl kurduğumuzu, formu nasıl kısa ama seçici tuttuğumuzu ve gelen kayıtları nasıl takip ettiğimizi anlatıyoruz.</p>
+<h2>Meta form reklamı nedir, nasıl çalışır?</h2>
+<p>Meta'nın geliştirici dokümanına göre potansiyel müşteri reklamları, insanlara işletmenizden bilgi almak için hızlı ve gizliliğe duyarlı bir kayıt yolu sunar; form mobil uyumludur ve kişinin Facebook'ta zaten paylaştığı bilgileri kullanır (<a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/" target="_blank" rel="noopener">Meta for Developers</a>). Yani ad, e-posta ya da telefon gibi alanlar çoğu zaman önceden dolu gelir, kullanıcı yalnızca kontrol edip gönderir. Aynı dokümana göre form reklamıyla gelen kayıtlar Facebook sayfanıza aittir; reklamı İnstagram'da da göstermek istiyorsanız İnstagram hesabınızın bağlı olması gerekir.</p>
+<h2>Form reklamı mı, mesaj reklamı mı?</h2>
+<p>İkisi de “talep toplama” işine yarar ama farklı çalışır:</p>
+<table>
+<thead><tr><th></th><th>Form reklamı</th><th>Mesaj reklamı</th></tr></thead>
+<tbody>
+<tr><td>Kullanıcı ne yapar?</td><td>Ad ve telefonunu bırakır</td><td>WhatsApp, Messenger veya İnstagram'dan yazar</td></tr>
+<tr><td>Size kalan iş</td><td>Formu bırakanı aramak</td><td>Mesaja hızlı cevap vermek</td></tr>
+<tr><td>Güçlü yanı</td><td>Kayıtlar düzenli bir listede birikir, CRM'e aktarılabilir</td><td>Sorular anında cevaplanır, sohbet hemen başlar</td></tr>
+<tr><td>Kime uygun?</td><td>Telefonla satış yapan, randevu veren işletmeler</td><td>Gün içinde mesajlara dönebilen işletmeler</td></tr>
+</tbody>
+</table>
+<p>Anaokulu, emlak ve güzellik gibi sektörlerde ikisini de kullanıyoruz; seçimi ekibin nasıl çalıştığı belirliyor. Anaokulları için bu karşılaştırmayı [[post:anaokulu-rehber|anaokulu reklamı nasıl yapılır]] rehberimizde, emlakçılar için [[post:emlak|emlak reklamı rehberimizde]] sektöre göre ayrıca anlattık.</p>
+<h2>Meta form reklamı adım adım nasıl kurulur?</h2>
+<ol>
+<li><strong>Hedefi seçin.</strong> Reklam Yöneticisi'nde yeni kampanya açıp <strong>Potansiyel Müşteri</strong> hedefini seçin. Reklam seti düzeyinde dönüşüm yeri olarak “Anında formlar”ı işaretleyin (<a href="https://www.facebook.com/business/help/761812391313386" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>).</li>
+<li><strong>Kitleyi ve konumu belirleyin.</strong> Yerel bir işletmeyseniz hizmet verdiğiniz bölgeyle sınırlayın. Form doldurmak kolay olduğu için gereksiz geniş bir kitle, ilgisiz kayıt demektir.</li>
+<li><strong>Form türünü seçin.</strong> Meta form oluştururken daha fazla kayıt mı (hacim) yoksa daha bilinçli kayıt mı (yüksek niyet) istediğinizi sorar. Yüksek niyet seçeneği, gönderimden önce kişinin bilgilerini kontrol ettiği bir onay adımı ekler. Telefonla dönüş yapacaksanız çoğu zaman bu seçeneği tercih ediyoruz.</li>
+<li><strong>Giriş ekranını yazın.</strong> Kısa bir başlık ve kullanıcının formu doldurunca ne olacağını anlatan bir iki cümle yeterlidir: “Formu bırakın, aynı gün sizi arayıp ziyaret saati planlayalım” gibi.</li>
+<li><strong>Soruları az tutun.</strong> Ad ve telefon çoğu iş için yeterlidir. Üstüne yalnızca bir iki eleme sorusu ekleyin: “Ne zaman başlamak istiyorsunuz?”, “Hangi ilçedesiniz?” gibi. Her ek soru formu bırakmayı zorlaştırır.</li>
+<li><strong>Gizlilik politikası ve onay metnini ekleyin.</strong> Meta, form oluştururken işletmenizin gizlilik politikasının linkini ister. Türkiye'de kişisel veri topladığınız için 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 10. maddesindeki aydınlatma yükümlülüğü de geçerlidir (<a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" target="_blank" rel="noopener">Mevzuat Bilgi Sistemi</a>); linklediğiniz metin bu aydınlatmayı içermeli. Gerekirse forma özel bir onay kutusu ekleyebilirsiniz; Meta bu kutuların yanıtlarını kayıtla birlikte saklar (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/retrieving.md" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Teşekkür ekranını kullanın.</strong> Formu bırakan kişiye ne zaman aranacağını söyleyin; WhatsApp ya da web sitesi butonu ekleyerek hemen iletişime geçmek isteyenlere yol açın.</li>
+<li><strong>Reklamı hazırlayın ve yayına alın.</strong> Görsel, metin ve formun giriş ekranı aynı teklifi anlatmalı. Reklamda “ücretsiz deneme dersi” yazıp formda farklı bir şey sormak, formu yarıda bırakma sebebidir.</li>
+</ol>
+<h2>Gelen formları nereden görür, nasıl takip edersiniz?</h2>
+<p>Meta, kayıtlara ulaşmak için üç yol sunuyor: Meta Business Suite'teki Potansiyel Müşteri Merkezi'nden kayıtları yönetip indirebilir, CRM'inizi webhook ile bağlayıp kayıtları gerçek zamanlıya yakın alabilir ya da Graph API ile toplu çekebilirsiniz (<a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/" target="_blank" rel="noopener">Meta for Developers</a>). Webhook bildirimleri birkaç dakikaya kadar gecikebilir. Küçük işletmeler için en pratik yol, Potansiyel Müşteri Merkezi'ni her gün belirli saatlerde kontrol edip arama listesi çıkarmaktır; kayıt sayısı arttıkça CRM entegrasyonuna geçmek mantıklı olur.</p>
+<p>Unutmayın: form reklamında satış formla değil, telefonla kazanılır. Biz form bırakanı ilk birkaç saat içinde aramayı, ulaşılamayan kişiye aynı gün kısa bir mesaj atmayı öneriyoruz.</p>
+<h2>Form kalitesi nasıl artırılır?</h2>
+<p>Form reklamlarında en sık şikâyet “çok form geliyor ama telefonu açan yok” olur. Kaliteyi artırmak için şunları yapıyoruz:</p>
+<ul>
+<li><strong>Eleme sorusu ekleyin:</strong> Tek bir çoktan seçmeli soru, ilgisiz kayıtları ayıklar.</li>
+<li><strong>Yüksek niyet form türünü seçin:</strong> Onay adımı, yanlışlıkla gönderilen formları azaltır.</li>
+<li><strong>Sonuçları Meta'ya geri bildirin:</strong> Meta, kayıtlarınızla ilgili CRM verisini (ör. “arandı”, “randevu aldı”, “satışa döndü”) geri gönderdiğinizde daha kaliteli kayıtlar için optimizasyon yapılabileceğini belirtiyor (<a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/" target="_blank" rel="noopener">Meta for Developers</a>). Bu veri aktarımı Dönüşüm API ile yapılır; altyapısını [[post:donusum-api|Meta Dönüşüm API nedir]] yazımızda anlattık.</li>
+<li><strong>Formu açıp doldurmayanlara yeniden ulaşın:</strong> Formunuzu açan ya da dolduran kişilerden özel hedef kitle oluşturabilirsiniz; nasıl yapılacağını [[post:yeniden-hedefleme|Meta'da yeniden hedefleme]] rehberimizde gösterdik.</li>
+</ul>
+<h2>Form reklamında en sık yapılan hatalar nelerdir?</h2>
+<ul>
+<li>Formda altı yedi soru sormak; kayıt sayısını düşürür.</li>
+<li>Gizlilik politikası linkini genel bir sayfaya ya da ana sayfaya vermek.</li>
+<li>Formları haftada bir indirmek; kişi sizi unutmuş olur.</li>
+<li>Yalnızca form başına maliyete bakmak; asıl ölçü, kaç formun görüşmeye ve satışa döndüğüdür.</li>
+</ul>
+<h2>Form reklamlarınızı birlikte kuralım mı?</h2>
+<p>Form akışını, eleme sorularını ve CRM bağlantısını sizin için kurmamızı isterseniz [[services|Meta reklam yönetimi hizmetimize]] göz atın. Kendi hesabınızda, eğitmenle birlikte form reklamı kurmayı öğrenmek isterseniz bunu [[training|canlı Meta reklam eğitimimizde]] uyguluyoruz.</p>
+""",
+    "faq": [
+      ("Meta form reklamı ile potansiyel müşteri reklamı aynı şey mi?", "Evet. Meta'da Potansiyel Müşteri hedefiyle açılan ve Facebook ya da İnstagram içinde anında form gösteren reklamlara genellikle form reklamı denir."),
+      ("Form reklamı için web sitesi gerekir mi?", "Form, Facebook ve İnstagram içinde açıldığı için web sitesi şart değildir. Ancak Meta formda gizlilik politikası linki ister; bu metni yayınlayabileceğiniz bir sayfanız olmalıdır."),
+      ("Form reklamından gelen bilgileri nereden indiririm?", "Meta Business Suite'teki Potansiyel Müşteri Merkezi'nden kayıtları görüp indirebilirsiniz. Kayıt sayısı fazlaysa CRM'inizi webhook ile bağlayarak kayıtları otomatik alabilirsiniz."),
+      ("Formda kaç soru olmalı?", "Çoğu işletme için ad, telefon ve bir iki eleme sorusu yeterlidir. Soru sayısı arttıkça formu tamamlayan kişi sayısı düşer."),
+      ("Form reklamı mı mesaj reklamı mı daha iyi?", "Telefonla geri dönüş yapan ve kayıtları liste hâlinde takip etmek isteyen işletmeler için form, gün içinde mesajlara hızlı cevap verebilen işletmeler için mesaj reklamı daha uygundur."),
+    ],
+  },
+  "en": {
+    "slug": "facebook-lead-ads-instant-forms",
+    "title": "Facebook lead ads: how to set up instant forms",
+    "desc": "How to run Facebook and Instagram lead ads with instant forms: objective, form type, questions, privacy policy, downloading leads and following up fast.",
+    "answer": "To run Meta lead ads, create a campaign with the Leads objective in Ads Manager, choose instant forms as the conversion location and keep the form short: name, phone and one or two qualifying questions, a privacy policy link and a thank-you screen. Download leads from the Leads Center in Meta Business Suite or connect your CRM, and call people back the same day.",
+    "body": """
+<p>Lead ads, also called instant forms, let people tap a button in your ad and fill in a short form inside Facebook or Instagram without leaving the app. If you don't have a website, your site is slow, or your team sells over the phone, this format works well. Here's how we set up lead ads, keep forms short but selective, and follow up on the leads that come in.</p>
+<h2>What are Meta lead ads and how do they work?</h2>
+<p>According to Meta's developer documentation, lead ads give people a quick and privacy-safe way to sign up for information from your business; the form is mobile-friendly and uses information people have already shared with Facebook (<a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/" target="_blank" rel="noopener">Meta for Developers</a>). In practice, fields like name, email or phone are often prefilled, so people just check and submit. The same documentation notes that leads belong to your Facebook Page, and that an Instagram account is required if you want to run lead ads on Instagram.</p>
+<h2>Lead ads or messaging ads?</h2>
+<p>Both bring in enquiries, but they work differently:</p>
+<table>
+<thead><tr><th></th><th>Lead ads</th><th>Messaging ads</th></tr></thead>
+<tbody>
+<tr><td>What people do</td><td>Leave a name and phone number</td><td>Write on WhatsApp, Messenger or Instagram</td></tr>
+<tr><td>Your job</td><td>Call them back</td><td>Reply fast</td></tr>
+<tr><td>Strength</td><td>Leads collected in one list, easy to push to a CRM</td><td>Questions answered on the spot</td></tr>
+<tr><td>Best for</td><td>Businesses that sell or book by phone</td><td>Teams that can reply during the day</td></tr>
+</tbody>
+</table>
+<p>We use both for preschools, real estate and beauty businesses; the team's way of working decides. We compare them by sector in our [[post:anaokulu-rehber|guide to advertising a preschool to parents]] and in our [[post:emlak|real estate Facebook ads guide]].</p>
+<h2>How do you set up a Meta lead ad step by step?</h2>
+<ol>
+<li><strong>Pick the objective.</strong> In Ads Manager, create a campaign with the <strong>Leads</strong> objective and choose “Instant forms” as the conversion location at ad set level (<a href="https://www.facebook.com/business/help/761812391313386" target="_blank" rel="noopener">Meta Business Help Center</a>).</li>
+<li><strong>Set the audience and location.</strong> If you're local, limit it to the area you serve. Forms are easy to submit, so an oversized audience means irrelevant leads.</li>
+<li><strong>Choose the form type.</strong> Meta asks whether you want more volume or higher intent. Higher intent adds a review step where people confirm their details before submitting. If you'll follow up by phone, we usually pick this one.</li>
+<li><strong>Write the intro screen.</strong> A short headline and a sentence on what happens next is enough, for example “Leave your details and we'll call you today to book a visit.”</li>
+<li><strong>Keep questions few.</strong> Name and phone cover most businesses. Add only one or two qualifying questions such as “When do you want to start?” or “Which area are you in?”. Every extra question costs completions.</li>
+<li><strong>Add your privacy policy and consent text.</strong> Meta asks for a link to your privacy policy when you create the form. If you collect personal data in Turkey, the disclosure duty in Article 10 of Personal Data Protection Law No. 6698 also applies (<a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" target="_blank" rel="noopener">Turkish legislation database</a>), so the linked page should include that notice. You can also add custom consent checkboxes; Meta stores the answers with each lead (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/retrieving.md" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Use the thank-you screen.</strong> Tell people when they'll be called, and add a WhatsApp or website button for those who want to reach you right away.</li>
+<li><strong>Build the ad and publish.</strong> The image, copy and the form's intro screen should promise the same thing. Advertising a “free trial class” and then asking about something else is a classic reason people abandon the form.</li>
+</ol>
+<h2>Where do you find your leads and how do you follow up?</h2>
+<p>Meta offers three ways to get leads: manage and download them in the Leads Center in Meta Business Suite, connect your CRM with webhooks to receive them in near real time, or pull them in bulk through the Graph API (<a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/" target="_blank" rel="noopener">Meta for Developers</a>). Webhook notifications can arrive with a delay of a few minutes. For a small business, checking the Leads Center at set times every day and turning it into a call list is the simplest approach; move to a CRM integration as volume grows.</p>
+<p>Remember: lead ads are won on the phone, not in the form. We recommend calling within the first few hours and sending a short message the same day to anyone you can't reach.</p>
+<h2>How do you improve lead quality?</h2>
+<p>The most common complaint about lead ads is “lots of leads, nobody picks up”. Here's what we do about it:</p>
+<ul>
+<li><strong>Add a qualifying question:</strong> one multiple-choice question filters out casual sign-ups.</li>
+<li><strong>Use the higher-intent form type:</strong> the review step cuts accidental submissions.</li>
+<li><strong>Send outcomes back to Meta:</strong> Meta says that sharing CRM data about your leads (called, booked, converted) lets it optimize for lead quality (<a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/" target="_blank" rel="noopener">Meta for Developers</a>). That data flows through the Conversions API, which we explain in [[post:donusum-api|Meta Conversions API vs Pixel]].</li>
+<li><strong>Re-reach people who opened the form:</strong> you can build a custom audience of people who opened or submitted your form; see our [[post:yeniden-hedefleme|Facebook retargeting guide]].</li>
+</ul>
+<h2>What are the most common lead ad mistakes?</h2>
+<ul>
+<li>Asking six or seven questions, which drags down completions.</li>
+<li>Linking the privacy policy field to your homepage or a generic page.</li>
+<li>Downloading leads once a week, by which time people have forgotten you.</li>
+<li>Judging only on cost per lead; what matters is how many leads become conversations and sales.</li>
+</ul>
+<h2>Want help setting up lead ads?</h2>
+<p>If you'd like us to build the form flow, qualifying questions and CRM connection, see our [[services|Meta ads management service]]. If you'd rather learn to set up lead ads on your own account with an instructor, we do exactly that in our [[training|live Meta ads training]].</p>
+""",
+    "faq": [
+      ("Are lead ads and instant forms the same thing?", "Yes. Ads created with the Leads objective that open a form inside Facebook or Instagram are usually called lead ads or instant form ads."),
+      ("Do I need a website for Facebook lead ads?", "No, the form opens inside Facebook and Instagram. Meta does ask for a privacy policy link in the form, though, so you need a page where that policy is published."),
+      ("Where do I download leads from Facebook lead ads?", "In the Leads Center in Meta Business Suite. If you get many leads, connect your CRM with webhooks to receive them automatically."),
+      ("How many questions should a lead form have?", "For most businesses, name, phone and one or two qualifying questions are enough. Each extra question lowers the number of completed forms."),
+      ("Are lead ads or messaging ads better?", "Lead ads suit businesses that follow up by phone and want leads in one list; messaging ads suit teams that can reply to messages quickly during the day."),
+    ],
+  },
+},
+{
   "key": "reddedildi",
   "date": "2026-12-07",
   "minutes": 7,
@@ -668,7 +797,7 @@ POSTS = [
 <li><strong>Konumu daraltın.</strong> Satılık bir daire için portföyün bulunduğu ilçe ve alıcıların yaşadığı yakın ilçeler genellikle yeterlidir. Yatırımlık projelerde alıcının bulunduğu şehirleri ayrıca ekleyin.</li>
 <li><strong>Gerçek görsel ve kısa video kullanın.</strong> Gün ışığında çekilmiş oda fotoğrafları, kat planı ve çevre görüntüsü, stok görsellerden çok daha fazla güven verir.</li>
 <li><strong>Metne fiyat veya fiyat aralığı, metrekare, oda sayısı ve yetki belgesi numaranızı yazın.</strong> Fiyatı gizlemek, “fiyat nedir?” diye yazıp bir daha dönmeyen kişilerle mesaj kutunuzu doldurur.</li>
-<li><strong>Formu kısa tutun, bir eleme sorusu ekleyin.</strong> “Ne zaman taşınmayı düşünüyorsunuz?” ya da “Bütçe aralığınız?” gibi tek bir soru, ciddi alıcıyı ayırmanıza yardım eder.</li>
+<li><strong>Formu kısa tutun, bir eleme sorusu ekleyin.</strong> “Ne zaman taşınmayı düşünüyorsunuz?” ya da “Bütçe aralığınız?” gibi tek bir soru, ciddi alıcıyı ayırmanıza yardım eder; form kurulumunun ayrıntılarını [[post:form-reklami|Meta form reklamı rehberimizde]] bulabilirsiniz.</li>
 <li><strong>İlk saatte dönün.</strong> Gelen mesaj ve formlara hızlı cevap vermek, reklamın kendisi kadar önemlidir.</li>
 </ol>
 <h2>Konut Özel Reklam Kategorisi nedir, ne zaman gerekir?</h2>
@@ -729,7 +858,7 @@ POSTS = [
 <li><strong>Keep the location tight.</strong> For a flat, the district it's in and nearby districts where buyers live are usually enough. For investment projects, add the cities your buyers actually live in.</li>
 <li><strong>Use real photos and a short video.</strong> Rooms shot in daylight, a floor plan and the neighbourhood beat stock images.</li>
 <li><strong>Put the price or a price range, size, room count and your license number in the copy.</strong> Hiding the price fills your inbox with “how much?” messages that never reply again.</li>
-<li><strong>Keep the form short, with one qualifying question</strong> such as “When are you planning to move?” or “What's your budget range?”.</li>
+<li><strong>Keep the form short, with one qualifying question</strong> such as “When are you planning to move?” or “What's your budget range?”. The full form setup is in our [[post:form-reklami|Facebook lead ads guide]].</li>
 <li><strong>Reply within the hour.</strong> Speed of follow-up matters as much as the ad itself.</li>
 </ol>
 <h2>What is the Housing special ad category?</h2>
@@ -1062,6 +1191,7 @@ POSTS = [
 <tr><td>Kime uygun?</td><td>Mesajlara gün içinde dönebilen okullar</td><td>Telefonla geri dönüş yapan okullar</td></tr>
 </tbody>
 </table>
+<p>Form reklamını seçtiyseniz form türünü, eleme sorularını ve gelen kayıtların takibini [[post:form-reklami|Meta form reklamı nasıl yapılır]] yazımızda adım adım anlattık.</p>
 <h2>Reklamın işe yarayıp yaramadığını nasıl anlarsınız?</h2>
 <p>Gösterim ve beğeni sayısı tek başına bir şey söylemez. Biz anaokulu hesaplarında şu sırayla bakıyoruz: mesaj ya da form başına maliyet, gelen mesajların kaçının gerçek veli olduğu, kaçının ziyarete geldiği ve sonunda kaçının kayıt olduğu. İki görsel veya iki metin arasında kararsızsanız Meta'nın <a href="https://www.facebook.com/business/help/1738164643098669" target="_blank" rel="noopener">A/B testi</a> aracıyla aynı bütçeyi ikiye bölüp hangisinin daha iyi sonuç verdiğini görebilirsiniz.</p>
 <h2>“Öne Çıkar” butonu yeterli olur mu?</h2>
@@ -1114,6 +1244,7 @@ POSTS = [
 <tr><td>Best for</td><td>Schools that can reply during the day</td><td>Schools that follow up by phone</td></tr>
 </tbody>
 </table>
+<p>If you go with lead ads, we cover form types, qualifying questions and lead follow-up in [[post:form-reklami|how to set up Facebook lead ads with instant forms]].</p>
 <h2>How do you know if your parent advertising works?</h2>
 <p>Impressions and likes alone say little. In preschool accounts we look, in order, at cost per message or lead, how many conversations are real parents, how many book a visit and how many enroll. Torn between two images or two headlines? Meta's <a href="https://www.facebook.com/business/help/1738164643098669" target="_blank" rel="noopener">A/B testing</a> splits the same budget so you can see which performs better.</p>
 <h2>Is the Boost button enough?</h2>

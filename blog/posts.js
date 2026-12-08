@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/meta-form-reklami-nasil-yapilir/",
+   "title": "Meta form reklamı nasıl yapılır? Adım adım kurulum",
+   "excerpt": "Facebook ve İnstagram form reklamı (potansiyel müşteri reklamı) nasıl yapılır? Form türü, sorular, gizlilik metni, formları indirme ve geri dönüş adım adım.",
+   "tag": "Meta Reklamları",
+   "date": "8 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/facebook-lead-ads-instant-forms/",
+   "title": "Facebook lead ads: how to set up instant forms",
+   "excerpt": "How to run Facebook and Instagram lead ads with instant forms: objective, form type, questions, privacy policy, downloading leads and following up fast.",
+   "tag": "Meta Ads",
+   "date": "December 8, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/meta-reklam-reddedildi/",
    "title": "Meta reklamınız reddedildi mi? Sebepler ve ne yapmalı",
    "excerpt": "Facebook ve İnstagram reklamınız neden reddedildi? Ret gerekçesini nerede görürsünüz, reklamı nasıl düzeltirsiniz, ne zaman yeniden inceleme istemelisiniz?",
