@@ -13,6 +13,142 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "magaza",
+  "date": "2026-12-09",
+  "minutes": 7,
+  "cat": ("Perakende", "Retail"),
+  "related": ["guzellik", "donusum-api", "katalog"],
+  "tr": {
+    "slug": "magaza-reklami-nasil-yapilir",
+    "title": "Mağaza reklamı nasıl yapılır? Meta ile yerel müşteri",
+    "desc": "Mağaza reklamı nasıl yapılır? Meta'da kampanya hedefi, mağaza çevresine konum hedefleme, şubeler, mağaza satışını ölçme ve 2026 indirim reklamı kuralları.",
+    "answer": "Mağaza reklamı için Meta Reklam Yöneticisi'nde amacınıza uygun hedefi seçin (çevrede tanınmak için Bilinirlik, stok ve fiyat sorusu almak için mesaj), konumu mağazanızın adresi çevresinde birkaç kilometrelik bir yarıçapla sınırlayın ve reklamda tek bir ürünü ya da kampanyayı adres ve çalışma saatleriyle gösterin. İndirim duyuruyorsanız, 1 Ağustos 2026'dan beri indirim öncesi fiyat olarak son on günde uygulanan en düşük fiyatı gösterebileceğinizi unutmayın.",
+    "body": """
+<p>Bir giyim mağazası, ayakkabıcı, kırtasiye ya da züccaciye için en değerli müşteri, mağazaya yürüyerek ya da kısa bir yolculukla gelebilecek kişidir. Buna rağmen çoğu mağaza reklama İnstagram'daki bir gönderiyi “Öne Çıkar” ile tüm Türkiye'ye yayarak başlar; beğeni gelir, mağazaya gelen olmaz. Bu yazıda fiziksel mağazalar için Meta'da (Facebook ve İnstagram) reklamı nasıl kurduğumuzu, birden fazla şubeniz varsa nasıl ayırdığımızı, mağazadaki satışı nasıl ölçebileceğinizi ve 2026'da değişen indirim reklamı kurallarını anlatıyoruz.</p>
+<h2>Mağaza reklamı için hangi kampanya hedefi seçilmeli?</h2>
+<p>Doğru hedef, reklamdan sonra müşterinin ne yapmasını istediğinize bağlıdır. Fiziksel mağazalarda en sık kullandığımız üç kurgu şunlar:</p>
+<table>
+<thead><tr><th>Amacınız</th><th>Kampanya hedefi</th><th>Ne beklemeli?</th></tr></thead>
+<tbody>
+<tr><td>Yeni mağazayı ya da sezonu çevrede duyurmak</td><td>Bilinirlik</td><td>Mağaza çevresinde geniş erişim; ziyaret sonradan gelir</td></tr>
+<tr><td>“Bu ürün var mı, fiyatı ne?” sorusu almak</td><td>Etkileşim (WhatsApp veya İnstagram mesajı)</td><td>Stok ve fiyat soruları; hızlı cevap gerekir</td></tr>
+<tr><td>Online mağazanızdan da satış almak</td><td>Satışlar</td><td>Sitede satın alma; piksel ve ölçüm kurulu olmalı</td></tr>
+</tbody>
+</table>
+<p>Meta'nın geliştirici dokümanında ayrıca bir “mağaza trafiği” hedefi tanımlanıyor: birden fazla mağazası olan ve mağaza konumlarını Facebook'a eklemiş işletmeler bu hedefle fiziksel mağazalarına ziyaretçi çekmeyi amaçlayabiliyor ve reklam, kişiye en yakın mağaza için gösteriliyor (<a href="https://developers.facebook.com/docs/marketing-api/guides/advantage-catalog-ads/store-traffic/" target="_blank" rel="noopener">Meta for Developers</a>). Aynı dokümantasyona göre mağaza ziyareti, konum servisleri açık kullanıcıların verisine dayanan tahmini bir metrik ve yalnızca Meta'nın ölçülebilir olarak onayladığı mağazalar için raporlanıyor (<a href="https://developers.facebook.com/docs/marketing-api/guides/dynamic-ad/store-visits" target="_blank" rel="noopener">Meta for Developers</a>). Bu seçenek her hesapta görünmeyebilir; tek mağazalı işletmelerde biz yukarıdaki üç kurguyla ilerliyoruz.</p>
+<h2>Mağaza reklamı adım adım nasıl kurulur?</h2>
+<ol>
+<li><strong>Tek bir mesaj seçin.</strong> Yeni sezon, tek bir ürün grubu ya da süreli bir kampanya: her reklam tek bir şeyi anlatsın. Mağazadaki her şeyi aynı reklama sığdırmak, hiçbirini akılda bırakmaz.</li>
+<li><strong>Hedefi belirleyin.</strong> Yukarıdaki tabloya göre çoğu tek şubeli mağaza için mesaj hedefi, açılış ve sezon duyurularında Bilinirlik yeterlidir.</li>
+<li><strong>Konumu mağazanın çevresiyle sınırlayın.</strong> Reklam Yöneticisi'nde mağazanızın adresine iğne bırakıp yarıçap verin. Meta'nın dokümanına göre bir adres çevresindeki yarıçap 1 ile 80 kilometre arasında seçilebiliyor ve konum hedeflemesi varsayılan olarak hem o bölgede yaşayanları hem de yakın zamanda orada bulunmuş kişileri kapsıyor (<a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/basic-targeting" target="_blank" rel="noopener">Meta for Developers</a>). Şehir içindeki bir mahalle mağazası için birkaç kilometre çoğu zaman yeterlidir; AVM'deki bir mağaza için yarıçapı biraz genişletebilirsiniz.</li>
+<li><strong>Şubeleri ayırın.</strong> Birden fazla mağazanız varsa her şube için ayrı reklam seti açın ve metinde o şubenin semtini yazın. Meta da birden fazla konumu yarıçapla hedeflerken hata alınabileceğini belirtip her konum için ayrı reklam öneriyor (aynı doküman). Böylece hangi şubenin reklamı daha çok mesaj ya da ziyaret getiriyor, ayrı ayrı görürsünüz.</li>
+<li><strong>Mağazayı gösterin.</strong> Raflarınız, vitrininiz, ekibiniz ve ürünün elde nasıl durduğunu gösteren kısa bir video, stok görsellerden daha çok güven verir. Ürün fotoğrafının yanına fiyatı yazın.</li>
+<li><strong>Adres ve çalışma saatlerini yazın.</strong> Metnin sonunda semt, mağaza adı ve açık olduğunuz saatler olsun. Kişi “nerede bu?” diye sormadan karar verebilmeli.</li>
+<li><strong>Mesajlara hızlı dönün.</strong> Stok, beden, renk ve adres için hazır cevaplar hazırlayın. Mağazada çalışan ekibin telefondan mesajlara bakabileceği saatleri baştan belirleyin.</li>
+</ol>
+<p>Mağaza çevresine yarıçapla hedeflenen benzer bir yerel kurguyu hizmet işletmeleri için [[post:guzellik|güzellik salonu reklamı nasıl yapılır]] yazımızda ayrıntılı anlattık.</p>
+<h2>Mağazadaki satışın reklamdan geldiğini nasıl anlarsınız?</h2>
+<p>Fiziksel mağazanın en zor tarafı ölçümdür: kişi reklamı görür, iki gün sonra mağazaya gelip nakit öder. Bunu takip etmek için üç yol kullanıyoruz:</p>
+<ul>
+<li><strong>Reklama özel kod ya da cümle:</strong> “Kasada GLR10 deyin” gibi bir kod, reklamdan gelenleri kasada saymanın en basit yoludur. Kodun sağladığı faydayı ve süresini reklamda açıkça yazın.</li>
+<li><strong>Mesaj kayıtları:</strong> Mesaj hedefli reklamlarda kim yazdı, kim mağazaya geldi, basit bir listede tutulabilir.</li>
+<li><strong>Mağaza satışını Meta'ya göndermek:</strong> Meta, çevrim dışı ve fiziksel mağaza etkinliklerini göndermek için önerdiği yolun Dönüşüm API olduğunu belirtiyor; bu etkinliklerde kaynak olarak “physical_store” gönderiliyor ve mağaza işlemlerinin gerçekleştikten sonraki 62 gün içinde yüklenmesi gerekiyor (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/offline-events" target="_blank" rel="noopener">Meta for Developers</a>). Bunun için kasa ya da sadakat sisteminizde müşteri telefonu veya e-postası gibi, kişisel verileri koruma mevzuatına uygun toplanmış bir eşleştirme bilgisi olmalıdır. Dönüşüm API'nin ne olduğunu ve piksel ile farkını [[post:donusum-api|Meta Dönüşüm API nedir]] yazımızda anlattık.</li>
+</ul>
+<h2>2026'da indirim reklamlarında neler değişti?</h2>
+<p>Perakende reklamlarının büyük kısmı indirim duyurusudur ve bu alanda kurallar 2026'da değişti. Ticaret Bakanlığı'nın açıklamasına göre Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği'ndeki değişiklikler 1 Temmuz 2026 tarihli ve 33297 sayılı Resmî Gazete'de yayımlandı ve 1 Ağustos 2026'da yürürlüğe girdi (<a href="https://ticaret.gov.tr/haberler/aldaticici-reklam-ve-haksiz-ticari-uygulamalarla-mucadelede-yeni-donem-basliyor" target="_blank" rel="noopener">T.C. Ticaret Bakanlığı</a>). Mağazaları en çok ilgilendiren başlıklar:</p>
+<ul>
+<li><strong>İndirim öncesi fiyat:</strong> İndirimin başlangıç tarihinden önceki son on gün içinde uygulanan en düşük fiyat, üzeri çizilerek indirimden önceki fiyat olarak gösterilebiliyor. Meyve, sebze gibi çabuk bozulan ürünlerde ve hizmetlerde indirimli fiyattan bir önceki fiyat esas alınıyor.</li>
+<li><strong>Şartlı kampanyalar:</strong> “İkinci ürüne yüzde 50” ya da “500 TL üzerine hediye” gibi, indirimi veya faydayı bir şarta bağlayan reklamlar da indirimli satış reklamı kurallarına tabi.</li>
+<li><strong>Fenomen iş birlikleri:</strong> Kazanç, indirimli ürün ya da etkinliğe katılım karşılığı yapılan paylaşımlarda “reklam” veya “tanıtım” ibaresi kullanılması zorunlu (<a href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-ticari-reklam-ve-haksiz-ticari-uygulamalar-yonetmeliginde-yapilan-degisikliklerle-tuketicilerin-aldatici-reklam-ve-ticari-uygulamalara-karsi-korunmasi-guclendiriliyor" target="_blank" rel="noopener">T.C. Ticaret Bakanlığı</a>).</li>
+</ul>
+<p>Pratikte reklam görselinde üstü çizili bir fiyat kullanacaksanız, kampanya başlamadan önceki on günün fiyat geçmişini kasa sisteminizden ya da etiket kayıtlarınızdan saklamanızı öneriyoruz. Emin olmadığınız bir kampanya kurgusunda reklamı yayına almadan önce hukuki destek alın.</p>
+<h2>Online mağazanız da varsa ne yapmalısınız?</h2>
+<p>Ürünleriniz bir e-ticaret sitesinde de satılıyorsa, mağaza reklamlarının yanında ürünlerinizi bir kataloğa yükleyip ilgilenen kişilere otomatik göstermek iyi bir tamamlayıcıdır; kurulumunu [[post:katalog|Meta katalog reklamı nasıl yapılır]] rehberimizde adım adım anlattık. Sitenizi ziyaret edip almayan kişilere yeniden ulaşmak için de [[post:yeniden-hedefleme|Meta'da yeniden hedefleme]] yazımıza bakabilirsiniz.</p>
+<h2>Mağaza reklamında en sık yapılan hatalar nelerdir?</h2>
+<ul>
+<li>Konumu tüm şehre ya da tüm ülkeye açık bırakmak; mağazaya gelemeyecek kişilerden beğeni ve ilgisiz mesaj toplamak.</li>
+<li>Reklamda adres, semt ve çalışma saatlerini yazmamak.</li>
+<li>Tüm şubeleri tek reklam setinde toplayıp hangi şubenin işe yaradığını görememek.</li>
+<li>Gerçekte uygulanmamış bir “eski fiyatı” üstü çizili göstermek.</li>
+<li>Gelen stok ve fiyat sorularına saatler sonra dönmek.</li>
+</ul>
+<h2>Mağaza reklamlarınızı birlikte kuralım mı?</h2>
+<p>Şubelerinize göre konum kurgusunu, mesaj akışını ve mağaza satışı ölçümünü sizin için kurmamızı isterseniz [[services|perakende işletmeleri için Meta reklam yönetimi]] hizmetimize göz atın. Reklamları kendiniz yönetmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kurulumu kendi hesabınız üzerinde eğitmenle birlikte yapıyoruz.</p>
+""",
+    "faq": [
+      ("Mağaza reklamında konum ne kadar geniş olmalı?", "Meta'da bir adres çevresine 1 ile 80 kilometre arasında yarıçap verilebiliyor. Mahalle mağazası için birkaç kilometreyle başlamanızı, AVM'deki ya da bölgesel bir mağaza için yarıçapı biraz genişletmenizi öneriyoruz."),
+      ("Birden fazla şubem var, tek reklam yeter mi?", "Her şube için ayrı reklam seti açmanızı öneriyoruz. Böylece metinde şubenin semtini yazabilir ve hangi şubenin reklamının daha çok mesaj ya da ziyaret getirdiğini ayrı ayrı görebilirsiniz."),
+      ("Mağazadaki satışı Meta reklamlarına bağlayabilir miyim?", "Evet. Meta, fiziksel mağaza satışlarını Dönüşüm API ile göndermeyi öneriyor; işlemlerin gerçekleştikten sonraki 62 gün içinde yüklenmesi gerekiyor. Daha basit bir yol olarak reklama özel bir kodu kasada sorabilirsiniz."),
+      ("İndirim reklamında eski fiyat olarak hangi fiyatı yazmalıyım?", "1 Ağustos 2026'dan beri indirimin başlangıcından önceki son on günde uygulanan en düşük fiyat, üzeri çizilerek indirim öncesi fiyat olarak gösterilebiliyor. Çabuk bozulan ürünlerde ve hizmetlerde indirimli fiyattan bir önceki fiyat esas alınıyor."),
+      ("Mağaza için Facebook mu İnstagram mı daha iyi?", "İkisi de Meta Reklam Yöneticisi'nden tek kampanyayla yönetilir. Yerleşimleri otomatik bırakıp hangi platformdan mesaj geldiğini raporlardan izlemek, baştan birini seçmekten daha sağlıklıdır."),
+    ],
+  },
+  "en": {
+    "slug": "facebook-ads-for-retail-stores",
+    "title": "Facebook ads for retail stores: a local guide",
+    "desc": "How to advertise a retail store on Facebook and Instagram: campaign objective, radius targeting, branches, measuring in-store sales and 2026 discount rules.",
+    "answer": "To advertise a physical store on Meta, pick the objective that matches your goal (Awareness to get known locally, messages to get stock and price questions), limit targeting to a radius of a few kilometers around your store's address, and show one product or offer with your address and opening hours. If you sell online too, add catalog ads, and send in-store sales back to Meta through the Conversions API to measure results.",
+    "body": """
+<p>For a clothing shop, shoe store, stationer or homeware store, the most valuable customer is someone who can walk in or get there with a short trip. Yet most stores start advertising by boosting an Instagram post to the whole country: the likes come in, the foot traffic doesn't. Here's how we set up Meta (Facebook and Instagram) ads for physical stores, how we split campaigns across branches, how you can measure in-store sales, and what changed for discount ads in Turkey in 2026.</p>
+<h2>Which campaign objective should a retail store use?</h2>
+<p>The right objective depends on what you want people to do after seeing the ad. These are the three setups we use most for physical stores:</p>
+<table>
+<thead><tr><th>Your goal</th><th>Campaign objective</th><th>What to expect</th></tr></thead>
+<tbody>
+<tr><td>Announce a new store or season locally</td><td>Awareness</td><td>Broad reach around the store; visits follow later</td></tr>
+<tr><td>Get “do you have this, how much is it?” questions</td><td>Engagement (WhatsApp or Instagram messages)</td><td>Stock and price questions; you need to reply fast</td></tr>
+<tr><td>Also sell through your online store</td><td>Sales</td><td>Online purchases; Pixel and tracking must be set up</td></tr>
+</tbody>
+</table>
+<p>Meta's developer documentation also describes a store traffic objective: businesses with multiple stores that have added their store locations to Facebook can use it to drive foot traffic, and the ad is shown for the store closest to the viewer (<a href="https://developers.facebook.com/docs/marketing-api/guides/advantage-catalog-ads/store-traffic/" target="_blank" rel="noopener">Meta for Developers</a>). According to the same documentation, store visits are an estimated metric based on data from people with location services enabled, reported only for stores Meta confirms as measurable (<a href="https://developers.facebook.com/docs/marketing-api/guides/dynamic-ad/store-visits" target="_blank" rel="noopener">Meta for Developers</a>). It may not be available in every account; for single-location stores we stick to the three setups above.</p>
+<h2>How do you set up ads for a physical store, step by step?</h2>
+<ol>
+<li><strong>Pick one message.</strong> A new season, one product line or a time-limited offer: each ad should say one thing. Cramming the whole store into one ad makes none of it memorable.</li>
+<li><strong>Choose the objective.</strong> Using the table above, messages work for most single stores, and Awareness for openings and season launches.</li>
+<li><strong>Limit the location to the area around the store.</strong> In Ads Manager, drop a pin on your address and set a radius. Meta's documentation says the radius around an address can be 1 to 80 kilometers, and location targeting by default covers both people who live in the area and people recently there (<a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/basic-targeting" target="_blank" rel="noopener">Meta for Developers</a>). A few kilometers is usually enough for a neighborhood store; widen it a little for a mall store.</li>
+<li><strong>Split branches.</strong> If you have several stores, create one ad set per branch and name the neighborhood in the copy. Meta also notes that radius targeting across multiple locations can trigger errors and recommends one ad per location (same documentation). You'll also see which branch's ads bring in more messages or visits.</li>
+<li><strong>Show the store.</strong> A short video of your shelves, window, team and how the product looks in hand builds more trust than stock images. Put the price next to the product.</li>
+<li><strong>Add your address and opening hours.</strong> End the copy with the neighborhood, store name and hours, so people can decide without asking “where is this?”.</li>
+<li><strong>Reply to messages quickly.</strong> Prepare saved replies for stock, sizes, colors and directions, and agree upfront when staff on the shop floor will check messages.</li>
+</ol>
+<p>We cover a similar local, radius-based setup for service businesses in our [[post:guzellik|guide to beauty salon Facebook ads]].</p>
+<h2>How do you know an in-store sale came from an ad?</h2>
+<p>Measurement is the hardest part for physical retail: someone sees the ad, walks in two days later and pays in cash. We use three approaches:</p>
+<ul>
+<li><strong>An ad-only code or phrase:</strong> “Mention GLR10 at the till” is the simplest way to count ad-driven customers at checkout. State clearly what the code gives and for how long.</li>
+<li><strong>Message logs:</strong> With message ads, you can keep a simple list of who wrote and who came in.</li>
+<li><strong>Sending store sales to Meta:</strong> Meta describes the Conversions API as its recommended way to send offline and physical store events; these events use “physical_store” as the action source, and store transactions should be uploaded within 62 days of the conversion (<a href="https://developers.facebook.com/docs/marketing-api/conversions-api/offline-events" target="_blank" rel="noopener">Meta for Developers</a>). You'll need a matching key from your till or loyalty system, such as a customer phone number or email collected in line with data protection law. We explain the Conversions API and how it differs from the Pixel in [[post:donusum-api|Meta Conversions API vs Pixel]].</li>
+</ul>
+<h2>What changed for discount ads in Turkey in 2026?</h2>
+<p>Much of retail advertising is about discounts, and the rules changed in 2026. According to Turkey's Ministry of Trade, amendments to the Regulation on Commercial Advertising and Unfair Commercial Practices were published in the Official Gazette No. 33297 on 1 July 2026 and took effect on 1 August 2026 (<a href="https://ticaret.gov.tr/haberler/aldaticici-reklam-ve-haksiz-ticari-uygulamalarla-mucadelede-yeni-donem-basliyor" target="_blank" rel="noopener">Ministry of Trade</a>). The points that matter most for stores:</p>
+<ul>
+<li><strong>Pre-discount price:</strong> The lowest price applied in the ten days before the discount starts can be shown, struck through, as the pre-discount price. For perishables such as fruit and vegetables, and for services, the price just before the discounted price applies.</li>
+<li><strong>Conditional offers:</strong> Ads that tie a discount or benefit to a condition, such as “50% off the second item” or “a gift over 500 TL”, are also subject to the discount advertising rules.</li>
+<li><strong>Influencer collaborations:</strong> Posts made in return for payment, discounted products or event access must carry the word “reklam” (advertisement) or “tanıtım” (promotion) (<a href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-ticari-reklam-ve-haksiz-ticari-uygulamalar-yonetmeliginde-yapilan-degisikliklerle-tuketicilerin-aldatici-reklam-ve-ticari-uygulamalara-karsi-korunmasi-guclendiriliyor" target="_blank" rel="noopener">Ministry of Trade</a>).</li>
+</ul>
+<p>In practice, if your creative shows a struck-through price, keep the price history for the ten days before the offer starts from your till system or shelf-label records. If you're unsure about an offer, get legal advice before the ad goes live.</p>
+<h2>What if you also have an online store?</h2>
+<p>If your products also sell on an e-commerce site, catalog ads are a good complement to store ads: they show your products automatically to people likely to be interested. We walk through the setup in our [[post:katalog|Meta catalog ads setup guide]]. To reach people who visited your site but didn't buy, see our [[post:yeniden-hedefleme|guide to Facebook retargeting ads]].</p>
+<h2>What are the most common retail store ad mistakes?</h2>
+<ul>
+<li>Leaving the location open to the whole city or country and collecting likes and irrelevant messages from people who'll never visit.</li>
+<li>Leaving the address, neighborhood and opening hours out of the ad.</li>
+<li>Putting all branches in one ad set and not seeing which one works.</li>
+<li>Striking through an “old price” that was never actually charged.</li>
+<li>Replying to stock and price questions hours later.</li>
+</ul>
+<h2>Want help with your store ads?</h2>
+<p>If you'd like us to set up location targeting by branch, the message flow and in-store sales measurement, take a look at our [[services|Meta ad management for retail businesses]]. If you'd rather run the ads yourself, we build the setup with you on your own account in our [[training|live Meta ads training]].</p>
+""",
+    "faq": [
+      ("How wide should the location radius be for a store?", "Meta lets you set a radius of 1 to 80 kilometers around an address. We suggest starting with a few kilometers for a neighborhood store and widening it a little for a mall or regional store."),
+      ("I have several branches. Is one ad enough?", "We recommend a separate ad set per branch. That way you can name the neighborhood in the copy and see which branch's ads bring in more messages or visits."),
+      ("Can I connect in-store sales to Meta ads?", "Yes. Meta recommends sending physical store sales through the Conversions API, uploaded within 62 days of the transaction. A simpler option is an ad-only code that staff ask for at checkout."),
+      ("Which price can I show as the old price in a discount ad in Turkey?", "Since 1 August 2026, the lowest price applied in the ten days before the discount starts can be shown, struck through, as the pre-discount price. For perishables and services, the price just before the discounted price applies."),
+    ],
+  },
+},
+{
   "key": "form-reklami",
   "date": "2026-12-08",
   "minutes": 7,
@@ -561,7 +697,7 @@ POSTS = [
 </ul>
 <p>Reklamınız gösterim alıyor ama kimse yazmıyorsa [[post:mesaj-gelmiyor|gösterim alıp mesaj getirmeyen reklamların 5 sebebi]] yazımızdaki kontrolleri sırayla yapın.</p>
 <h2>Bütçeyi nasıl belirlemelisiniz?</h2>
-<p>Güzellik salonları için tek bir doğru bütçe yok; maliyet bölgeye, hizmete ve çevredeki rekabete göre değişir. Biz her hizmet için dar bir konum ve iki üç farklı görselle başlayıp birkaç gün sonra mesaj getiren reklama bütçe kaydırmayı tercih ediyoruz. Bütçeyi aynı anda çok sayıda hizmete bölmek, hiçbirinin yeterli veri toplamamasına yol açar.</p>
+<p>Güzellik salonları için tek bir doğru bütçe yok; maliyet bölgeye, hizmete ve çevredeki rekabete göre değişir. Biz her hizmet için dar bir konum ve iki üç farklı görselle başlayıp birkaç gün sonra mesaj getiren reklama bütçe kaydırmayı tercih ediyoruz. Bütçeyi aynı anda çok sayıda hizmete bölmek, hiçbirinin yeterli veri toplamamasına yol açar. Birden fazla şubesi olan perakende işletmeleri için benzer yerel kurguyu [[post:magaza|mağaza reklamı nasıl yapılır]] rehberimizde anlattık.</p>
 <h2>Nasıl destek alabilirsiniz?</h2>
 <p>Salonunuz için kampanyayı birlikte kurgulamak isterseniz [[services|güzellik ve wellness işletmeleri için Meta reklam yönetimi]] hizmetimize bakabilirsiniz. Reklamları kendiniz yönetmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kurulumu kendi hesabınız üzerinde eğitmenle birlikte yapıyoruz.</p>
 """,
@@ -627,7 +763,7 @@ POSTS = [
 </ul>
 <p>If your ad gets impressions but nobody writes, go through [[post:mesaj-gelmiyor|why an ad gets impressions but no messages]] step by step.</p>
 <h2>How should you set the budget?</h2>
-<p>There's no single right budget for a salon; cost depends on the area, the service and local competition. We start each service with a tight radius and two or three creatives, then move budget to the ad that brings messages after a few days. Spreading budget across many services at once means none of them collects enough data.</p>
+<p>There's no single right budget for a salon; cost depends on the area, the service and local competition. We start each service with a tight radius and two or three creatives, then move budget to the ad that brings messages after a few days. Spreading budget across many services at once means none of them collects enough data. For retailers with one or more branches, we cover a similar local setup in our [[post:magaza|guide to Facebook ads for retail stores]].</p>
 <h2>How can we help?</h2>
 <p>If you'd like to plan campaigns for your salon together, see our [[services|Meta ads management for beauty and wellness businesses]]. If you'd rather run the ads yourself, our [[training|live Meta ads training]] walks you through the setup on your own account with an instructor.</p>
 """,

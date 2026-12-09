@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/magaza-reklami-nasil-yapilir/",
+   "title": "Mağaza reklamı nasıl yapılır? Meta ile yerel müşteri",
+   "excerpt": "Mağaza reklamı nasıl yapılır? Meta'da kampanya hedefi, mağaza çevresine konum hedefleme, şubeler, mağaza satışını ölçme ve 2026 indirim reklamı kuralları.",
+   "tag": "Perakende",
+   "date": "9 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/facebook-ads-for-retail-stores/",
+   "title": "Facebook ads for retail stores: a local guide",
+   "excerpt": "How to advertise a retail store on Facebook and Instagram: campaign objective, radius targeting, branches, measuring in-store sales and 2026 discount rules.",
+   "tag": "Retail",
+   "date": "December 9, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/meta-form-reklami-nasil-yapilir/",
    "title": "Meta form reklamı nasıl yapılır? Adım adım kurulum",
    "excerpt": "Facebook ve İnstagram form reklamı (potansiyel müşteri reklamı) nasıl yapılır? Form türü, sorular, gizlilik metni, formları indirme ve geri dönüş adım adım.",
