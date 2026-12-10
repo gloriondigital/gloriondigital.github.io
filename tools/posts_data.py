@@ -13,6 +13,135 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "whatsapp-reklami",
+  "date": "2026-12-10",
+  "minutes": 7,
+  "cat": ("Meta Reklamları", "Meta Ads"),
+  "related": ["mesaj-gelmiyor", "form-reklami", "guzellik"],
+  "tr": {
+    "slug": "whatsapp-reklami-nasil-yapilir",
+    "title": "WhatsApp reklamı nasıl yapılır? Meta'da adım adım kurulum",
+    "desc": "WhatsApp reklamı nasıl yapılır? Facebook ve İnstagram'da tıklayınca WhatsApp sohbeti açan reklamın kurulumu, hedef seçimi, karşılama mesajı ve sık hatalar.",
+    "answer": "WhatsApp reklamı, Facebook ya da İnstagram'da gösterilen ve tıklayan kişinin işletmenizle WhatsApp sohbetini açan bir Meta reklamıdır. Kurmak için WhatsApp Business numaranızı Facebook sayfanıza bağlayın, Reklam Yöneticisi'nde kampanya açıp dönüşüm yeri olarak mesajlaşma uygulamalarından WhatsApp'ı seçin, ardından hazır karşılama mesajını ve sık sorulan soru butonlarını düzenleyin.",
+    "body": """
+<p>Türkiye'de pek çok müşteri bir işletmeyle ilk konuşmasını WhatsApp'ta yapmayı tercih ediyor: form doldurmak ya da aramak yerine “fiyat nedir?” diye yazmak daha kolay geliyor. Bu yüzden anaokulu, güzellik salonu, emlak ofisi ve mağaza gibi yerel işletmelerde en sık kurduğumuz kampanya, tıklayınca doğrudan WhatsApp sohbeti açan reklamlar. Bu yazıda WhatsApp reklamının ne olduğunu, Reklam Yöneticisi'nde adım adım nasıl kurulduğunu, hangi kampanya hedefinin seçileceğini ve en sık yapılan hataları anlatıyoruz.</p>
+<h2>WhatsApp reklamı nedir, nerede görünür?</h2>
+<p>Meta'nın tanımıyla bu reklamlar, işletmenizle WhatsApp sohbeti açan bir Facebook ya da İnstagram reklamıdır (<a href="https://whatsappbusiness.com/products/create-ads-that-click-to-whatsapp/" target="_blank" rel="noopener">WhatsApp Business</a>). Yani reklam WhatsApp'ın içinde değil, Facebook ve İnstagram akışında, hikâyelerde ve diğer Meta yerleşimlerinde gösterilir; kişi “WhatsApp'tan mesaj gönder” butonuna dokunduğunda telefonunda sizinle sohbet açılır. Meta'nın geliştirici dokümanına göre bu reklamlarda tek görsel, video, carousel (kaydırmalı) ya da slayt gösterisi kullanılabiliyor (<a href="https://developers.facebook.com/docs/marketing-api/ad-creative/messaging-ads/click-to-whatsapp" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>WhatsApp'ın kendi içinde de reklam dönemi başladı: Meta, Haziran 2025'te WhatsApp'ın Güncellemeler sekmesinde Durum (Status) arasında reklam göstereceğini, bu reklamların kişisel sohbetlerden uzakta yalnızca bu sekmede yer alacağını ve özelliği aylar içinde kademeli olarak açacağını duyurdu (<a href="https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/" target="_blank" rel="noopener">Meta</a>). Bu yazıdaki kurulum ise yaygın olarak kullanılan, Facebook ve İnstagram'dan WhatsApp'a yönlendiren reklamlar içindir.</p>
+<h2>WhatsApp reklamı için hangi kampanya hedefi seçilmeli?</h2>
+<p>Meta, WhatsApp'a yönlendiren reklamları Etkileşim, Potansiyel Müşteri, Satışlar ve Trafik hedefleriyle destekliyor (<a href="https://developers.facebook.com/docs/marketing-api/ad-creative/messaging-ads/click-to-whatsapp" target="_blank" rel="noopener">Meta for Developers</a>). Seçim, reklamdan ne beklediğinize göre değişir:</p>
+<table>
+<thead><tr><th>Amacınız</th><th>Kampanya hedefi</th><th>Ne beklemeli?</th></tr></thead>
+<tbody>
+<tr><td>Fiyat, randevu, stok sorusu almak</td><td>Etkileşim (mesaj)</td><td>Sohbet başlatma ihtimali yüksek kişilere gösterim; çoğu yerel işletme için ilk tercih</td></tr>
+<tr><td>Sohbetten nitelikli aday toplamak</td><td>Potansiyel Müşteri</td><td>Sohbetler aday olarak optimize edilir; mesajları takip eden bir ekip gerekir</td></tr>
+<tr><td>Sohbetin sonunda satış yapmak</td><td>Satışlar</td><td>Satış ölçümü kurulu olmalı; e-ticaret ve hazır ürün satan işletmelere uygun</td></tr>
+</tbody>
+</table>
+<p>Biz yeni başlayan çoğu işletmede Etkileşim hedefiyle başlıyoruz. Bilinirlik hedefiyle açılan bir reklamın neden mesaj getirmediğini [[post:mesaj-gelmiyor|reklam gösterim alıyor ama mesaj gelmiyor]] yazımızda anlattık.</p>
+<h2>WhatsApp reklamı adım adım nasıl kurulur?</h2>
+<ol>
+<li><strong>WhatsApp Business numaranızı sayfanıza bağlayın.</strong> Reklamı verdiğiniz Facebook sayfasında, mesajların geleceği WhatsApp Business numarasını bağlı hâle getirin. Ekipte birden fazla kişi mesajlara bakacaksa bu numaranın hangi telefonda açık olacağını baştan belirleyin.</li>
+<li><strong>Kampanyayı açın.</strong> Reklam Yöneticisi'nde “Oluştur”a tıklayın, yukarıdaki tabloya göre hedefi seçin ve kampanyaya bir ad verin.</li>
+<li><strong>Dönüşüm yeri olarak WhatsApp'ı seçin.</strong> Reklam seti düzeyinde dönüşüm bölümünde “Mesajlaşma uygulamaları”nı, ardından WhatsApp'ı işaretleyin (<a href="https://whatsappbusiness.com/products/create-ads-that-click-to-whatsapp/" target="_blank" rel="noopener">WhatsApp Business</a>).</li>
+<li><strong>Bütçe ve süreyi belirleyin.</strong> WhatsApp Business'ın kurulum rehberi, en iyi sonuç için reklamın en az yedi gün yayında kalmasını öneriyor (aynı kaynak). İlk günlerde sonuçlar dalgalanabilir; kararı birkaç günlük veriyle verin.</li>
+<li><strong>Kitleyi hizmet verdiğiniz bölgeyle sınırlayın.</strong> Yerel bir işletmeyseniz konumu adresiniz çevresine daraltın; size hiç gelemeyecek kişilerden gelen mesajlar hem zaman alır hem bütçeyi harcar.</li>
+<li><strong>Reklamı ve karşılama mesajını hazırlayın.</strong> Görseli, metni ve “WhatsApp'tan mesaj gönder” butonunu ekleyin. Ardından kişinin sohbete dokunduğunda göreceği hazır mesajı düzenleyin: Meta'nın geliştirici dokümanında varsayılan metin “Hello! Can I get more info on this?” olarak geçiyor; bunu reklamınıza uygun Türkçe bir cümleyle değiştirin. İsterseniz kişinin tek dokunuşla seçebileceği sık sorulan soru butonları da ekleyebilirsiniz (<a href="https://developers.facebook.com/docs/marketing-api/ad-creative/messaging-ads/click-to-whatsapp" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Yayınlayın ve mesajlara hazır olun.</strong> Reklam yayına girdiğinde fiyat, adres, uygun gün gibi sorular için hazır cevaplarınız ve otomatik karşılama mesajınız olsun.</li>
+</ol>
+<h2>Karşılama mesajı ve hazır sorular nasıl yazılmalı?</h2>
+<p>Kişi reklama dokunduğunda sohbet kutusunda gördüğü ilk cümle, yazıp yazmayacağını belirler. Biz şu üç kuralı uyguluyoruz:</p>
+<ul>
+<li><strong>Reklamla aynı konuyu söyleyin.</strong> Reklamda “Ocak dönemi kayıtları” yazıyorsa hazır mesaj da “Ocak dönemi kayıtları hakkında bilgi almak istiyorum” olsun. Böylece hangi reklamdan geldiğini de anlarsınız.</li>
+<li><strong>Kısa tutun.</strong> Gönder tuşuna basmak tek dokunuş olmalı; kişiden ad, bütçe gibi bilgileri ilk mesajda istemeyin.</li>
+<li><strong>Soru butonlarını gerçek sorulardan seçin.</strong> “Fiyatlar nedir?”, “Hafta sonu açık mısınız?”, “Adresiniz nerede?” gibi, size en sık sorulan soruları buton yapın.</li>
+</ul>
+<h2>WhatsApp reklamı mı, form reklamı mı?</h2>
+<p>WhatsApp reklamı, gün içinde mesajlara hızlı dönebilen işletmeler için uygundur: müşteri sorusunu hemen sorar, siz de anında cevap verirsiniz. Ekibiniz mesaj takibi yerine kişileri telefonla arayarak satış yapıyorsa form reklamı daha uygun olabilir. İki yöntemi ayrıntılı karşılaştırdığımız [[post:form-reklami|Meta form reklamı nasıl yapılır]] yazımıza bakabilirsiniz. Randevu sorusunun yoğun olduğu bir sektör örneği için de [[post:guzellik|güzellik salonu reklamı rehberimizi]] okuyabilirsiniz.</p>
+<h2>WhatsApp Business API kullanıyorsanız neye dikkat etmelisiniz?</h2>
+<p>Mesajlarınızı ücretsiz WhatsApp Business uygulaması yerine bir yazılım üzerinden WhatsApp Business Platformu (API) ile yönetiyorsanız, mesaj ücretleri de hesaba girer. Meta'nın fiyatlandırma sayfasına göre platformda 1 Temmuz 2025'ten beri mesaj başına ücretlendirme uygulanıyor. Kişi size Android ya da iOS uygulamasından WhatsApp'a yönlendiren bir reklam üzerinden yazdığında ve siz 24 saat içinde cevap verdiğinizde, 72 saat açık kalan ücretsiz bir pencere başlıyor ve bu süre içinde gönderdiğiniz tüm mesajlar ücretsiz oluyor (<a href="https://developers.facebook.com/docs/whatsapp/pricing" target="_blank" rel="noopener">Meta for Developers</a>). Bu da reklamdan gelen kişiye ilk gün hızlı dönmeniz için bir neden daha.</p>
+<h2>WhatsApp reklamında en sık yapılan hatalar nelerdir?</h2>
+<ul>
+<li>Bilinirlik hedefiyle WhatsApp butonu eklemek ve mesaj beklemek.</li>
+<li>Hazır mesajı varsayılan genel metinle bırakmak.</li>
+<li>Konumu tüm Türkiye'ye açık bırakıp hizmet veremeyeceğiniz yerlerden mesaj toplamak.</li>
+<li>Mesajlara saatler sonra, hatta ertesi gün dönmek.</li>
+<li>Reklamda ne sunduğunuzu açıkça yazmamak; kişinin neden yazacağını bilmemesi.</li>
+</ul>
+<p>Reklamınız yayında görünüp hiç gösterim almıyorsa sorun kurulumdan önce teslimattadır; o durum için [[post:gosterilmiyor|reklamınız canlı ama gösterilmiyorsa bakılacak sebepleri]] anlattık.</p>
+<h2>WhatsApp reklamlarınızı birlikte kuralım mı?</h2>
+<p>Kampanya hedefini, konum kurgusunu, karşılama mesajını ve mesaj takibini sizin için kurmamızı isterseniz [[services|Meta reklam yönetimi hizmetimize]] göz atın. WhatsApp reklamını kendi hesabınızda kendiniz kurmayı öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] bu kurulumu eğitmenle birlikte adım adım yapıyoruz.</p>
+""",
+    "faq": [
+      ("WhatsApp reklamı nereden verilir?", "WhatsApp'a yönlendiren reklamlar Meta Reklam Yöneticisi'nden verilir. Reklam Facebook ve İnstagram'da gösterilir, tıklayan kişi işletmenizle WhatsApp sohbetini açar. Bunun için WhatsApp Business numaranızın Facebook sayfanıza bağlı olması gerekir."),
+      ("WhatsApp reklamı için hangi hedef seçilmeli?", "Meta bu reklamları Etkileşim, Potansiyel Müşteri, Satışlar ve Trafik hedefleriyle destekliyor. Fiyat ve randevu sorusu almak isteyen çoğu yerel işletme için Etkileşim hedefiyle başlamanızı öneriyoruz."),
+      ("WhatsApp reklamında hazır mesaj değiştirilebilir mi?", "Evet. Reklamı oluştururken kişinin sohbete dokunduğunda göreceği hazır mesajı düzenleyebilir, isterseniz tek dokunuşla seçilebilen sık sorulan soru butonları ekleyebilirsiniz. Varsayılan metin genel olduğu için reklamınıza göre değiştirmenizi öneriyoruz."),
+      ("WhatsApp reklamından gelen mesajlar ücretli mi?", "Ücretsiz WhatsApp Business uygulamasında mesajlaşma için ayrıca ücret ödenmez; reklam bütçesi Meta'ya ödenir. WhatsApp Business Platformu (API) kullanıyorsanız, reklamdan yazan kişiye 24 saat içinde cevap verdiğinizde 72 saatlik ücretsiz mesaj penceresi açılır."),
+    ],
+  },
+  "en": {
+    "slug": "click-to-whatsapp-ads",
+    "title": "How to set up click-to-WhatsApp ads on Meta, step by step",
+    "desc": "How to run click-to-WhatsApp ads: set up Facebook and Instagram ads that open a WhatsApp chat, choose the objective, write the greeting and avoid mistakes.",
+    "answer": "Click-to-WhatsApp ads are Meta ads on Facebook or Instagram that open a WhatsApp chat with your business when someone taps them. To set one up, connect your WhatsApp Business number to your Facebook Page, create a campaign in Ads Manager, choose WhatsApp under messaging apps as the conversion location, then customize the prefilled message and FAQ buttons.",
+    "body": """
+<p>For many customers, the easiest first step with a local business is a WhatsApp message: asking “how much is it?” beats filling in a form or making a call. That's why ads that open a WhatsApp chat are the campaign we set up most often for preschools, beauty salons, real estate offices and shops. This guide explains what click-to-WhatsApp ads are, how to set them up in Ads Manager, which objective to choose and the mistakes we see most.</p>
+<h2>What are click-to-WhatsApp ads and where do they appear?</h2>
+<p>Meta describes them as a Facebook or Instagram ad that opens a WhatsApp chat with your business (<a href="https://whatsappbusiness.com/products/create-ads-that-click-to-whatsapp/" target="_blank" rel="noopener">WhatsApp Business</a>). The ad itself runs in Facebook and Instagram feeds, Stories and other Meta placements; when someone taps “Send WhatsApp message”, a chat with you opens on their phone. According to Meta's developer documentation, these ads can use a single image, a video, a carousel or a slideshow (<a href="https://developers.facebook.com/docs/marketing-api/ad-creative/messaging-ads/click-to-whatsapp" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>WhatsApp itself now carries ads too: in June 2025 Meta announced ads in Status on WhatsApp's Updates tab, shown only there and away from personal chats, with a gradual rollout over several months (<a href="https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/" target="_blank" rel="noopener">Meta</a>). This guide covers the far more common setup: ads on Facebook and Instagram that send people to WhatsApp.</p>
+<h2>Which campaign objective should you choose?</h2>
+<p>Meta supports click-to-WhatsApp ads with the Engagement, Leads, Sales and Traffic objectives (<a href="https://developers.facebook.com/docs/marketing-api/ad-creative/messaging-ads/click-to-whatsapp" target="_blank" rel="noopener">Meta for Developers</a>). Pick based on what you want after the click:</p>
+<table>
+<thead><tr><th>Your goal</th><th>Objective</th><th>What to expect</th></tr></thead>
+<tbody>
+<tr><td>Get price, booking or stock questions</td><td>Engagement (messages)</td><td>Delivery to people likely to start a chat; the first choice for most local businesses</td></tr>
+<tr><td>Collect qualified leads from chats</td><td>Leads</td><td>Chats optimized as leads; you need someone following up</td></tr>
+<tr><td>Close sales in the chat</td><td>Sales</td><td>Sales tracking must be in place; suits e-commerce and ready-to-buy products</td></tr>
+</tbody>
+</table>
+<p>For most businesses starting out, we begin with Engagement. If you've run an Awareness campaign with a WhatsApp button and wondered why nobody wrote, see [[post:mesaj-gelmiyor|why your Meta ad gets impressions but no messages]].</p>
+<h2>How do you set up a click-to-WhatsApp ad step by step?</h2>
+<ol>
+<li><strong>Connect your WhatsApp Business number to your Page.</strong> Link the WhatsApp Business number that should receive messages to the Facebook Page you advertise from. If several people will answer, decide upfront which phone the number lives on.</li>
+<li><strong>Create the campaign.</strong> In Ads Manager, click “Create”, pick the objective from the table above and name the campaign.</li>
+<li><strong>Choose WhatsApp as the conversion location.</strong> At ad set level, under conversion, select “Messaging apps” and then WhatsApp (<a href="https://whatsappbusiness.com/products/create-ads-that-click-to-whatsapp/" target="_blank" rel="noopener">WhatsApp Business</a>).</li>
+<li><strong>Set budget and schedule.</strong> WhatsApp Business's setup guide recommends running the ad for at least seven days for best results (same source). Early results fluctuate, so judge on several days of data.</li>
+<li><strong>Limit the audience to the area you serve.</strong> For a local business, narrow the location to the area around your address; messages from people who can never visit cost both time and budget.</li>
+<li><strong>Build the ad and the greeting.</strong> Add the visual, copy and “Send WhatsApp message” button. Then edit the prefilled message people see when the chat opens: Meta's documentation lists the default as “Hello! Can I get more info on this?”, so tailor it to your offer. You can also add FAQ buttons people can tap to send a question (<a href="https://developers.facebook.com/docs/marketing-api/ad-creative/messaging-ads/click-to-whatsapp" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Publish and be ready to reply.</strong> Have saved replies for price, address and availability, plus an automatic greeting, before the ad goes live.</li>
+</ol>
+<h2>How should you write the greeting and FAQ buttons?</h2>
+<p>The first line someone sees in the chat decides whether they hit send. We follow three rules:</p>
+<ul>
+<li><strong>Match the ad.</strong> If the ad says “January enrollment”, the prefilled message should be “I'd like to know about January enrollment”. You'll also see which ad the chat came from.</li>
+<li><strong>Keep it short.</strong> Sending should take one tap; don't ask for names or budgets in the first message.</li>
+<li><strong>Use real questions for buttons.</strong> Turn the questions you hear most, such as “What are your prices?”, “Are you open on weekends?”, “Where are you?”, into buttons.</li>
+</ul>
+<h2>Click-to-WhatsApp ads or lead ads?</h2>
+<p>WhatsApp ads suit businesses that can reply to messages quickly during the day: the customer asks right away and you answer right away. If your team sells by calling people back rather than chatting, lead ads may fit better. We compare the two in detail in our [[post:form-reklami|guide to Meta lead ads]], and show a booking-heavy example in our [[post:guzellik|beauty salon Facebook ads guide]].</p>
+<h2>What changes if you use the WhatsApp Business API?</h2>
+<p>If you manage messages through the WhatsApp Business Platform (API) via software, rather than the free WhatsApp Business app, message pricing comes into play. According to Meta's pricing page, the platform has charged per message since 1 July 2025. When someone messages you from a click-to-WhatsApp ad using the Android or iOS app and you reply within 24 hours, a free entry point window opens for 72 hours, and every message you send during it is free (<a href="https://developers.facebook.com/docs/whatsapp/pricing" target="_blank" rel="noopener">Meta for Developers</a>). One more reason to reply fast on day one.</p>
+<h2>What are the most common click-to-WhatsApp ad mistakes?</h2>
+<ul>
+<li>Adding a WhatsApp button to an Awareness campaign and expecting messages.</li>
+<li>Leaving the prefilled message on Meta's generic default.</li>
+<li>Targeting a whole country and collecting messages from places you can't serve.</li>
+<li>Replying hours later, or the next day.</li>
+<li>Not stating clearly what you offer, so people don't know why they should write.</li>
+</ul>
+<p>If your ad shows as active but gets no impressions at all, the issue is delivery rather than setup; see [[post:gosterilmiyor|why an active Meta ad isn't delivering]].</p>
+<h2>Want help setting up WhatsApp ads?</h2>
+<p>If you'd like us to set up the objective, location targeting, greeting and message follow-up for you, take a look at our [[services|Meta ad management services]]. If you'd rather learn to run click-to-WhatsApp ads yourself, we build the setup with you on your own account in our [[training|live Meta ads training]].</p>
+""",
+    "faq": [
+      ("Where do you create click-to-WhatsApp ads?", "In Meta Ads Manager. The ad runs on Facebook and Instagram, and tapping it opens a WhatsApp chat with your business. Your WhatsApp Business number needs to be connected to your Facebook Page."),
+      ("Which objective works for WhatsApp ads?", "Meta supports these ads with the Engagement, Leads, Sales and Traffic objectives. For most local businesses that want price and booking questions, we suggest starting with Engagement."),
+      ("Can I change the prefilled message?", "Yes. When creating the ad you can edit the message people see when the chat opens and add FAQ buttons they can tap. The default is generic, so tailor it to your offer."),
+      ("Are messages from WhatsApp ads free?", "The free WhatsApp Business app has no messaging fee; you pay Meta for the ad itself. On the WhatsApp Business Platform (API), replying within 24 hours to someone who came from the ad opens a 72-hour window of free messages."),
+    ],
+  },
+},
+{
   "key": "magaza",
   "date": "2026-12-09",
   "minutes": 7,
@@ -174,7 +303,7 @@ POSTS = [
 <tr><td>Kime uygun?</td><td>Telefonla satış yapan, randevu veren işletmeler</td><td>Gün içinde mesajlara dönebilen işletmeler</td></tr>
 </tbody>
 </table>
-<p>Anaokulu, emlak ve güzellik gibi sektörlerde ikisini de kullanıyoruz; seçimi ekibin nasıl çalıştığı belirliyor. Anaokulları için bu karşılaştırmayı [[post:anaokulu-rehber|anaokulu reklamı nasıl yapılır]] rehberimizde, emlakçılar için [[post:emlak|emlak reklamı rehberimizde]] sektöre göre ayrıca anlattık.</p>
+<p>Anaokulu, emlak ve güzellik gibi sektörlerde ikisini de kullanıyoruz; seçimi ekibin nasıl çalıştığı belirliyor. Anaokulları için bu karşılaştırmayı [[post:anaokulu-rehber|anaokulu reklamı nasıl yapılır]] rehberimizde, emlakçılar için [[post:emlak|emlak reklamı rehberimizde]] sektöre göre ayrıca anlattık. Mesaj tarafını seçerseniz kurulumu [[post:whatsapp-reklami|WhatsApp reklamı nasıl yapılır]] yazımızda adım adım anlattık.</p>
 <h2>Meta form reklamı adım adım nasıl kurulur?</h2>
 <ol>
 <li><strong>Hedefi seçin.</strong> Reklam Yöneticisi'nde yeni kampanya açıp <strong>Potansiyel Müşteri</strong> hedefini seçin. Reklam seti düzeyinde dönüşüm yeri olarak “Anında formlar”ı işaretleyin (<a href="https://www.facebook.com/business/help/761812391313386" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>).</li>
@@ -235,7 +364,7 @@ POSTS = [
 <tr><td>Best for</td><td>Businesses that sell or book by phone</td><td>Teams that can reply during the day</td></tr>
 </tbody>
 </table>
-<p>We use both for preschools, real estate and beauty businesses; the team's way of working decides. We compare them by sector in our [[post:anaokulu-rehber|guide to advertising a preschool to parents]] and in our [[post:emlak|real estate Facebook ads guide]].</p>
+<p>We use both for preschools, real estate and beauty businesses; the team's way of working decides. We compare them by sector in our [[post:anaokulu-rehber|guide to advertising a preschool to parents]] and in our [[post:emlak|real estate Facebook ads guide]]. If you go with messages, our [[post:whatsapp-reklami|click-to-WhatsApp ads setup guide]] walks through it step by step.</p>
 <h2>How do you set up a Meta lead ad step by step?</h2>
 <ol>
 <li><strong>Pick the objective.</strong> In Ads Manager, create a campaign with the <strong>Leads</strong> objective and choose “Instant forms” as the conversion location at ad set level (<a href="https://www.facebook.com/business/help/761812391313386" target="_blank" rel="noopener">Meta Business Help Center</a>).</li>

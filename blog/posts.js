@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/whatsapp-reklami-nasil-yapilir/",
+   "title": "WhatsApp reklamı nasıl yapılır? Meta'da adım adım kurulum",
+   "excerpt": "WhatsApp reklamı nasıl yapılır? Facebook ve İnstagram'da tıklayınca WhatsApp sohbeti açan reklamın kurulumu, hedef seçimi, karşılama mesajı ve sık hatalar.",
+   "tag": "Meta Reklamları",
+   "date": "10 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/click-to-whatsapp-ads/",
+   "title": "How to set up click-to-WhatsApp ads on Meta, step by step",
+   "excerpt": "How to run click-to-WhatsApp ads: set up Facebook and Instagram ads that open a WhatsApp chat, choose the objective, write the greeting and avoid mistakes.",
+   "tag": "Meta Ads",
+   "date": "December 10, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/magaza-reklami-nasil-yapilir/",
    "title": "Mağaza reklamı nasıl yapılır? Meta ile yerel müşteri",
    "excerpt": "Mağaza reklamı nasıl yapılır? Meta'da kampanya hedefi, mağaza çevresine konum hedefleme, şubeler, mağaza satışını ölçme ve 2026 indirim reklamı kuralları.",
