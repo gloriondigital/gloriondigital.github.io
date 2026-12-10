@@ -207,6 +207,8 @@
       setTimeout(() => pf.name.focus(), 50);
     }));
     modal.querySelectorAll("[data-close]").forEach(b => b.addEventListener("click", () => modal.close()));
+    // Instagram vb. dış bağlantıdan /#pdf-form (ya da /ornek-pdf/) ile gelindiyse PDF formunu kendiliğinden aç
+    if (location.hash === "#pdf-form") window.addEventListener("load", () => setTimeout(() => document.querySelector("[data-pdf-gate]")?.click(), 400));
     modal.addEventListener("click", e => { if (e.target === modal) modal.close(); });
 
     pf.addEventListener("submit", async ev => {
