@@ -13,6 +13,125 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "reklam-butcesi",
+  "date": "2026-12-11",
+  "minutes": 7,
+  "cat": ("Başlangıç", "Basics"),
+  "related": ["gosterilmiyor", "one-cikar", "mesaj-gelmiyor"],
+  "tr": {
+    "slug": "meta-reklam-butcesi-ne-kadar-olmali",
+    "title": "Meta reklam bütçesi ne kadar olmalı? Hesaplama rehberi",
+    "desc": "Meta reklam bütçesi ne kadar olmalı? Günlük ve toplam bütçe farkı, bir sonucun değerinden bütçe hesabı, öğrenme aşaması ve bütçeyi artırmanın doğru zamanı.",
+    "answer": "Meta reklamları için herkese uyan tek bir bütçe rakamı yoktur; doğru bütçe, bir mesajın, formun ya da satışın size ne kadar değerli olduğundan geriye doğru hesaplanır. Önce ödeyebileceğiniz en yüksek sonuç maliyetini belirleyin, ardından reklam setinin birkaç gün içinde anlamlı sayıda sonuç üretebileceği bir test bütçesiyle başlayın ve bütçeyi sonuç maliyeti oturduktan sonra kademeli artırın.",
+    "body": """
+<p>Bize gelen işletme sahiplerinin ilk sorusu neredeyse her zaman aynı: “Meta reklamına ne kadar bütçe ayırmalıyım?” Dürüst cevap, herkese uyan tek bir rakam olmadığıdır. Maliyet; sektöre, bölgeye, rekabete, seçtiğiniz kampanya hedefine ve reklamın kalitesine göre değişir. Ama bütçeyi tahminle değil, hesapla belirlemek mümkün. Bu yazıda günlük ve toplam bütçe farkını, bütçeyi bir sonucun değerinden nasıl hesapladığımızı, öğrenme aşamasının bütçeyle ilişkisini ve bütçeyi ne zaman artırmanız gerektiğini anlatıyoruz.</p>
+<h2>Günlük bütçe mi, toplam bütçe mi?</h2>
+<p>Meta'da bütçeyi iki şekilde verebilirsiniz. Meta'nın geliştirici dokümanına göre günlük bütçe, bir reklam seti ya da kampanya için her gün harcamaya razı olduğunuz <strong>ortalama</strong> tutardır; toplam (ömür boyu) bütçe ise reklamın tüm yayın süresi boyunca harcamaya razı olduğunuz tutardır ve bu tutarın üzerinde ücretlendirilmezsiniz (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/overview/budgets.md" target="_blank" rel="noopener">Meta for Developers</a>). “Ortalama” kelimesi önemli: fırsatın daha iyi olduğu günlerde Meta günlük bütçenin üzerinde harcayabilir, daha zayıf günlerde altında kalabilir.</p>
+<table>
+<thead><tr><th>Bütçe türü</th><th>Nasıl çalışır?</th><th>Ne zaman uygun?</th></tr></thead>
+<tbody>
+<tr><td>Günlük bütçe</td><td>Harcama her güne ortalama olarak yayılır</td><td>Sürekli açık kalan mesaj, form ya da satış kampanyaları</td></tr>
+<tr><td>Toplam bütçe</td><td>Harcama reklamın tüm süresine yayılır, toplam tutar aşılmaz</td><td>Kayıt dönemi, açılış, indirim haftası gibi başı ve sonu belli kampanyalar</td></tr>
+</tbody>
+</table>
+<h2>Meta reklam bütçesi nasıl hesaplanır?</h2>
+<p>Biz bütçeyi “ne kadar harcayabilirim?” sorusuyla değil, “bir sonuç için en fazla ne ödeyebilirim?” sorusuyla başlatıyoruz. Adımlar şöyle:</p>
+<ol>
+<li><strong>Tek bir sonuç seçin.</strong> Reklamdan ne bekliyorsunuz: WhatsApp mesajı, form, randevu ya da satış? Kampanya hedefini buna göre seçin; yanlış hedef, bütçe ne olursa olsun yanlış sonuç getirir.</li>
+<li><strong>Bir müşterinin size değerini bulun.</strong> Bir müşteriden ortalama ne kadar kâr ediyorsunuz? Anaokulu için bir kayıt, e-ticaret için bir sipariş, güzellik salonu için tekrar eden bir müşteri farklı değerlerdir.</li>
+<li><strong>Dönüşüm oranınızı tahmin edin.</strong> Gelen mesaj ya da formların kaçta kaçı müşteriye dönüşüyor? Kendi geçmiş verinizi kullanın.</li>
+<li><strong>En yüksek sonuç maliyetini hesaplayın.</strong> Örnek bir hesap: bir müşteriden kârınız 3.000 TL ise ve 10 mesajdan 1'i müşteriye dönüşüyorsa, mesaj başına 300 TL'nin üzerinde ödemek zarar demektir. Bu rakamlar yalnızca hesap yöntemini göstermek içindir; kendi işletmenizin sayılarını koyun.</li>
+<li><strong>Test bütçesini belirleyin.</strong> Reklam setinin birkaç gün içinde karar vermenize yetecek sayıda sonuç üretebileceği bir bütçe seçin. Yalnızca bir iki sonuç getiren bir bütçe, reklamın iyi mi kötü mü olduğunu söylemez.</li>
+<li><strong>Karar için yeterli süre tanıyın.</strong> İlk günlerde sonuçlar dalgalanır. Örneğin WhatsApp Business'ın kurulum rehberi, en iyi sonuç için reklamın en az yedi gün yayında kalmasını öneriyor (<a href="https://whatsappbusiness.com/products/create-ads-that-click-to-whatsapp/" target="_blank" rel="noopener">WhatsApp Business</a>).</li>
+</ol>
+<h2>Öğrenme aşaması bütçeyi nasıl etkiler?</h2>
+<p>Yeni açılan ya da önemli ölçüde değiştirilen bir reklam seti önce öğrenme aşamasından geçer; Meta bu sürede reklamı kime göstereceğini öğrenir. Meta'nın dokümanında reklam setinin öğrenme durumu üç şekilde raporlanır: hâlâ öğreniyor, öğrenme aşamasından çıktı ya da öğrenme aşamasından çıkmaya yetecek sonuç üretemiyor. Aynı dokümana göre önemli düzenlemeler reklam setini yeniden öğrenme aşamasına sokar (<a href="https://developers.facebook.com/docs/marketing-api/reference/ad-campaign-learning-stage-info" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>Bunun bütçeye iki pratik sonucu var. Birincisi, küçük bir bütçeyi çok sayıda reklam setine bölerseniz hiçbiri yeterli sonuç toplayamaz; Reklam Yöneticisi'nde “Öğrenme sınırlı” ya da “Bütçe çok düşük” uyarıları bu yüzden çıkar (<a href="https://www.facebook.com/business/help/1870791083202806" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). İkincisi, bütçeyi ya da kitleyi her gün değiştirmek reklam setini sürekli başa döndürebilir. Reklamınız hiç gösterim almıyorsa bütçe dışındaki sebepleri de [[post:gosterilmiyor|reklamınız canlı ama gösterilmiyorsa bakılacak 7 sebep]] yazımızda anlattık.</p>
+<h2>Bütçe kampanyada mı, reklam setinde mi verilmeli?</h2>
+<p>Bütçeyi her reklam setine ayrı ayrı verebilir ya da kampanya düzeyinde tek bir bütçe belirleyebilirsiniz. Meta, kampanya düzeyindeki bu seçeneğe Advantage kampanya bütçesi diyor: Meta reklam setleriniz arasında sonuç için en iyi fırsatları sürekli arar ve kampanya bütçesini bu sonuçları almak için gerçek zamanlı olarak dağıtır (<a href="https://developers.facebook.com/docs/marketing-api/bidding/guides/advantage-campaign-budget" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>Bizim pratiğimizde, birbirine benzer kitleleri ya da görselleri karşılaştırırken kampanya bütçesi işi kolaylaştırır. Her reklam setine eşit para harcatmanız gereken durumlarda, örneğin iki farklı şubeyi ayrı ayrı tanıtırken, reklam seti bütçesi daha kontrollüdür.</p>
+<h2>Bütçeyi ne zaman artırmalısınız?</h2>
+<ul>
+<li><strong>Sonuç maliyeti hedefin altındaysa ve birkaç gündür istikrarlıysa.</strong> Tek bir iyi güne bakarak bütçeyi katlamayın.</li>
+<li><strong>Artışı kademeli yapın.</strong> Büyük ve ani değişiklikler reklam setini yeniden öğrenme aşamasına sokabilir; artırdıktan sonra sonucu birkaç gün izleyin.</li>
+<li><strong>Ölçüm doğruysa.</strong> Satış ya da form ölçümü eksikse hangi reklamın para kazandırdığını göremezsiniz; bütçeyi artırmak tahmine para harcamak olur.</li>
+<li><strong>Gelen talebi karşılayabiliyorsanız.</strong> Mesajlara geç dönülüyorsa daha fazla bütçe daha fazla kaçan müşteri demektir.</li>
+</ul>
+<h2>Bütçe konusunda en sık yapılan hatalar nelerdir?</h2>
+<ul>
+<li>Bütçeyi “Öne Çıkar” butonuyla birkaç gönderiye dağıtıp sonucu ölçmemek. Farkı [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</li>
+<li>Küçük bütçeyi çok sayıda reklam setine bölmek.</li>
+<li>İlk iki günün sonucuna bakıp reklamı kapatmak ya da bütçeyi değiştirmek.</li>
+<li>Sorunu bütçede aramak; oysa reklam gösterim alıp mesaj getirmiyorsa sebep çoğu zaman kurgudadır. Bu durumu [[post:mesaj-gelmiyor|gösterim alıp mesaj getirmeyen reklamlar]] yazımızda ele aldık.</li>
+</ul>
+<h2>Bütçenizi birlikte planlayalım mı?</h2>
+<p>Sektörünüze ve hedefinize göre test bütçesini, kampanya yapısını ve ölçümü sizin için kurmamızı isterseniz [[services|Meta reklam yönetimi hizmetimize]] göz atın. Bütçe kararlarını kendi hesabınızda kendiniz vermeyi öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] bu hesabı eğitmenle birlikte adım adım yapıyoruz.</p>
+""",
+    "faq": [
+      ("Meta reklamı için minimum bütçe ne kadar?", "Meta'da tüm işletmeler için geçerli tek bir anlamlı minimum yoktur; asıl soru bütçenin seçtiğiniz sonuç için yeterli olup olmadığıdır. Bütçe yetersizse Reklam Yöneticisi'nde “Bütçe çok düşük” uyarısı görebilirsiniz."),
+      ("Günlük bütçe mi, toplam bütçe mi seçmeliyim?", "Sürekli açık kalan kampanyalar için günlük bütçe, başı ve sonu belli kampanyalar için toplam bütçe genellikle daha uygundur. Günlük bütçe bir ortalamadır; bazı günler biraz daha fazla, bazı günler daha az harcanabilir."),
+      ("Meta reklam bütçesi nasıl hesaplanır?", "Bir müşterinin size kazandırdığı kârı ve gelen mesaj ya da formların kaçta kaçının müşteriye dönüştüğünü kullanarak ödeyebileceğiniz en yüksek sonuç maliyetini hesaplayın. Test bütçesini, birkaç gün içinde karar verecek kadar sonuç getirecek şekilde belirleyin."),
+      ("Bütçeyi değiştirmek reklamı olumsuz etkiler mi?", "Önemli düzenlemeler reklam setini yeniden öğrenme aşamasına sokabilir. Bu yüzden bütçeyi her gün değiştirmek yerine, sonuç maliyeti istikrarlı olduğunda kademeli artırmanızı öneriyoruz."),
+    ],
+  },
+  "en": {
+    "slug": "how-much-to-spend-on-meta-ads",
+    "title": "How much should you spend on Meta ads? Budget guide",
+    "desc": "How much should you spend on Facebook and Instagram ads? Daily vs lifetime budgets, sizing a budget from customer value, the learning phase and when to scale.",
+    "answer": "There's no single right budget for Meta ads; the right number is worked out backwards from what a message, lead or sale is worth to you. Set the highest cost per result you can afford, start with a test budget that lets the ad set produce enough results within a few days, and scale gradually once your cost per result settles.",
+    "body": """
+<p>The first question most business owners ask us is: “How much should I spend on Facebook and Instagram ads?” The honest answer is that no single number fits everyone. Costs depend on your industry, location, competition, campaign objective and creative. But you can set a budget by calculation rather than by gut feeling. Below we cover daily vs lifetime budgets, how we work out a budget from the value of a result, how the learning phase ties in, and when to scale.</p>
+<h2>Daily budget or lifetime budget?</h2>
+<p>Meta gives you two ways to set a budget. According to Meta's developer documentation, a daily budget is the <strong>average</strong> amount you're willing to spend on an ad set or campaign each day, while a lifetime budget is what you're willing to spend over the entire run, and you won't be charged more than it (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/overview/budgets.md" target="_blank" rel="noopener">Meta for Developers</a>). “Average” matters: on days with better opportunities Meta may spend above your daily budget, and less on weaker days.</p>
+<table>
+<thead><tr><th>Budget type</th><th>How it works</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Daily budget</td><td>Spend is paced as an average per day</td><td>Always-on message, lead or sales campaigns</td></tr>
+<tr><td>Lifetime budget</td><td>Spend is paced over the whole run; the total is never exceeded</td><td>Campaigns with a fixed start and end, such as enrollment periods, openings or sale weeks</td></tr>
+</tbody>
+</table>
+<h2>How do you work out a Meta ads budget?</h2>
+<p>We don't start with “how much can I spend?” but with “what's the most I can pay for one result?” Here's the process:</p>
+<ol>
+<li><strong>Pick one result.</strong> What do you want from the ad: a WhatsApp message, a lead form, a booking or a sale? Choose the campaign objective to match; the wrong objective brings the wrong result at any budget.</li>
+<li><strong>Know what a customer is worth.</strong> What's your average profit per customer? A preschool enrollment, an online order and a repeat salon client are worth very different amounts.</li>
+<li><strong>Estimate your conversion rate.</strong> What share of messages or leads become customers? Use your own past numbers.</li>
+<li><strong>Calculate your maximum cost per result.</strong> A worked example: if a customer brings you 3,000 TL in profit and 1 in 10 messages becomes a customer, paying more than 300 TL per message loses money. These figures only illustrate the method; plug in your own.</li>
+<li><strong>Set a test budget.</strong> Choose a budget that lets the ad set produce enough results within a few days to make a decision. A budget that brings one or two results tells you nothing about whether the ad works.</li>
+<li><strong>Give it enough time.</strong> Results swing in the first days. WhatsApp Business's setup guide, for example, recommends running ads for at least seven days for best results (<a href="https://whatsappbusiness.com/products/create-ads-that-click-to-whatsapp/" target="_blank" rel="noopener">WhatsApp Business</a>).</li>
+</ol>
+<h2>How does the learning phase affect your budget?</h2>
+<p>A new or significantly edited ad set first goes through a learning phase while Meta works out who to show it to. Meta's documentation reports learning status in three ways: still learning, exited the learning phase, or not generating enough results to exit it. The same documentation notes that significant edits send an ad set back into learning (<a href="https://developers.facebook.com/docs/marketing-api/reference/ad-campaign-learning-stage-info" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>That has two practical consequences. First, if you split a small budget across many ad sets, none of them gathers enough results, which is why Ads Manager shows “Learning limited” or “Budget too low” warnings (<a href="https://www.facebook.com/business/help/1870791083202806" target="_blank" rel="noopener">Meta Business Help Center</a>). Second, changing the budget or audience every day can keep resetting the ad set. If your ad gets no impressions at all, we cover the non-budget causes in [[post:gosterilmiyor|7 reasons an active Meta ad isn't delivering]].</p>
+<h2>Should you set the budget at campaign or ad set level?</h2>
+<p>You can give each ad set its own budget or set a single budget at campaign level. Meta calls the campaign-level option Advantage campaign budget: Meta continuously looks for the best opportunities for results across your ad sets and distributes the campaign budget in real time to get them (<a href="https://developers.facebook.com/docs/marketing-api/bidding/guides/advantage-campaign-budget" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>In our practice, a campaign budget makes life easier when you're comparing similar audiences or creatives. When each ad set must get a fixed share, for example promoting two separate branches, ad set budgets give you more control.</p>
+<h2>When should you increase your budget?</h2>
+<ul>
+<li><strong>When cost per result is below target and steady for several days.</strong> Don't double the budget on the strength of one good day.</li>
+<li><strong>Gradually.</strong> Large, sudden changes can push the ad set back into learning; watch results for a few days after each increase.</li>
+<li><strong>When tracking is reliable.</strong> Without proper sales or lead tracking you can't see which ad makes money, so scaling is guesswork.</li>
+<li><strong>When you can handle the demand.</strong> If replies are already slow, more budget just means more lost customers.</li>
+</ul>
+<h2>What are the most common budget mistakes?</h2>
+<ul>
+<li>Spreading the budget across a few boosted posts and never measuring results. We explain the difference in our [[post:one-cikar|Boost vs Ads Manager comparison]].</li>
+<li>Splitting a small budget across too many ad sets.</li>
+<li>Switching off the ad or changing the budget after two days of data.</li>
+<li>Blaming the budget when the setup is the problem: if the ad gets impressions but no messages, see [[post:mesaj-gelmiyor|why your Meta ad gets impressions but no messages]].</li>
+</ul>
+<h2>Want help planning your budget?</h2>
+<p>If you'd like us to set up the test budget, campaign structure and tracking for your industry and goal, take a look at our [[services|Meta ad management services]]. If you'd rather learn to make these budget calls yourself, we work through them with you on your own account in our [[training|live Meta ads training]].</p>
+""",
+    "faq": [
+      ("What's the minimum budget for Meta ads?", "There's no single meaningful minimum that fits every business; the real question is whether the budget is enough for the result you chose. If it isn't, Ads Manager may show a “Budget too low” warning."),
+      ("Should I use a daily or lifetime budget?", "A daily budget usually suits always-on campaigns, and a lifetime budget suits campaigns with a fixed start and end. A daily budget is an average, so some days spend a little more and some a little less."),
+      ("How do I calculate a Facebook ads budget?", "Use your profit per customer and the share of messages or leads that become customers to work out the highest cost per result you can afford. Then set a test budget that brings enough results within a few days to make a decision."),
+      ("Does changing the budget hurt performance?", "Significant edits can send an ad set back into the learning phase. So rather than changing the budget daily, we suggest increasing it gradually once cost per result is stable."),
+    ],
+  },
+},
+{
   "key": "whatsapp-reklami",
   "date": "2026-12-10",
   "minutes": 7,
@@ -1322,7 +1441,7 @@ POSTS = [
 <h3>3. Ödeme yönteminde sorun var</h3>
 <p>Kart reddedildiyse ya da hesapta ödenmemiş bakiye varsa reklamlar durur. Faturalandırma ekranında uyarı olup olmadığına bakın; kartın internet alışverişine ve yurt dışı işlemlere açık olduğunu bankanızla teyit edin.</p>
 <h3>4. Bütçe, hedeflenen sonuç için çok düşük</h3>
-<p>Meta, bütçe seçtiğiniz optimizasyon hedefi için yetersiz kaldığında “Bütçe çok düşük” uyarısı gösterir (<a href="https://www.facebook.com/business/help/1870791083202806" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Küçük bir bütçeyi birçok reklam setine bölmek bu sorunu büyütür; önce setleri birleştirmeyi deneyin.</p>
+<p>Meta, bütçe seçtiğiniz optimizasyon hedefi için yetersiz kaldığında “Bütçe çok düşük” uyarısı gösterir (<a href="https://www.facebook.com/business/help/1870791083202806" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Küçük bir bütçeyi birçok reklam setine bölmek bu sorunu büyütür; önce setleri birleştirmeyi deneyin. Bütçeyi baştan doğru belirlemek için [[post:reklam-butcesi|Meta reklam bütçesi ne kadar olmalı]] rehberimize bakabilirsiniz.</p>
 <h3>5. Kitle gereğinden dar</h3>
 <p>Çok küçük bir lokasyon, üst üste eklenmiş ilgi alanları ve geniş hariç tutma listeleri birleşince gösterilecek kimse kalmayabilir. Meta, düşük teslimat yaşayan kampanyalar için kitleyi genişletmeyi öneriyor (<a href="https://www.facebook.com/business/help/1726703664294651" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Yerel işletmelerde dengeyi nasıl kurduğumuzu [[post:anaokulu-rehber|anaokulu reklamı nasıl yapılır rehberimizde]] okul çevresi örneğiyle anlattık.</p>
 <h3>6. Teklif sınırı ya da maliyet hedefi çok düşük</h3>
@@ -1382,7 +1501,7 @@ POSTS = [
 <h3>3. There's a payment problem</h3>
 <p>If the card was declined or there's an unpaid balance, ads stop. Check Billing for warnings and confirm with your bank that the card allows online and international payments.</p>
 <h3>4. The budget is too low for the result you chose</h3>
-<p>Meta shows a “Budget too low” warning when the budget isn't enough for the optimization goal (<a href="https://www.facebook.com/business/help/1870791083202806" target="_blank" rel="noopener">Meta Business Help Center</a>). Splitting a small budget across many ad sets makes this worse, so try merging them first.</p>
+<p>Meta shows a “Budget too low” warning when the budget isn't enough for the optimization goal (<a href="https://www.facebook.com/business/help/1870791083202806" target="_blank" rel="noopener">Meta Business Help Center</a>). Splitting a small budget across many ad sets makes this worse, so try merging them first. To set the right budget from the start, see our guide on [[post:reklam-butcesi|how much to spend on Meta ads]].</p>
 <h3>5. The audience is too narrow</h3>
 <p>A tiny location, stacked interests and long exclusion lists can leave almost no one to show the ad to. For under-delivering campaigns, Meta suggests broadening the audience (<a href="https://www.facebook.com/business/help/1726703664294651" target="_blank" rel="noopener">Meta Business Help Center</a>). We show how to balance this for a local business in our [[post:anaokulu-rehber|guide to advertising a preschool to parents]].</p>
 <h3>6. The bid cap or cost goal is too low</h3>
@@ -1628,7 +1747,7 @@ POSTS = [
 <li>Bir etkinliği, açılışı ya da kısa süreli bir duyuruyu hızlıca yaymak istiyorsanız,</li>
 <li>Reklam hesabınız yeni ve küçük bir bütçeyle platformu tanımak istiyorsanız.</li>
 </ul>
-<p>Ama düzenli mesaj, kayıt ya da satış bekliyorsanız, sonucu ölçmeden ve test etmeden bütçe artırmak çoğu zaman parayı tahmine harcamak demektir.</p>
+<p>Ama düzenli mesaj, kayıt ya da satış bekliyorsanız, sonucu ölçmeden ve test etmeden bütçe artırmak çoğu zaman parayı tahmine harcamak demektir. Test bütçesini nasıl hesapladığımızı [[post:reklam-butcesi|Meta reklam bütçesi rehberimizde]] anlattık.</p>
 <h2>Reklam Yöneticisi'ne geçince sonuçlar neden düşer?</h2>
 <p>Reklam Yöneticisi güçlüdür ama yanlış kurulursa Öne Çıkar'dan bile kötü sonuç verebilir. Yanlış hedef, gereksiz geniş kitle ya da çok küçük parçalara bölünmüş bütçe en yaygın sebeplerdir. Ayrıntıları [[post:mesaj-gelmiyor|mesaj gelmeyen reklamların 5 sebebi]] yazısında anlattık.</p>
 <h2>Öne Çıkar'dan Reklam Yöneticisi'ne nasıl geçilir?</h2>
@@ -1689,7 +1808,7 @@ POSTS = [
 <li>you're promoting an event, an opening or a short-lived announcement,</li>
 <li>your ad account is new and you want to get familiar with paid reach on a small budget.</li>
 </ul>
-<p>If you expect steady messages, sign-ups or sales, though, raising the budget without measuring or testing usually means spending on guesswork.</p>
+<p>If you expect steady messages, sign-ups or sales, though, raising the budget without measuring or testing usually means spending on guesswork. We show how we size a test budget in our [[post:reklam-butcesi|Meta ads budget guide]].</p>
 <h2>Why do results drop after switching to Ads Manager?</h2>
 <p>Ads Manager is powerful, but set up wrong it can perform worse than Boost. A wrong objective, an oversized audience or budgets split too thin are the usual causes. We cover them in [[post:mesaj-gelmiyor|5 reasons your ad gets no messages]].</p>
 <h2>How do you move from Boost to Ads Manager?</h2>

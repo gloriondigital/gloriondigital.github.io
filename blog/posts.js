@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/meta-reklam-butcesi-ne-kadar-olmali/",
+   "title": "Meta reklam bütçesi ne kadar olmalı? Hesaplama rehberi",
+   "excerpt": "Meta reklam bütçesi ne kadar olmalı? Günlük ve toplam bütçe farkı, bir sonucun değerinden bütçe hesabı, öğrenme aşaması ve bütçeyi artırmanın doğru zamanı.",
+   "tag": "Başlangıç",
+   "date": "11 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/how-much-to-spend-on-meta-ads/",
+   "title": "How much should you spend on Meta ads? Budget guide",
+   "excerpt": "How much should you spend on Facebook and Instagram ads? Daily vs lifetime budgets, sizing a budget from customer value, the learning phase and when to scale.",
+   "tag": "Basics",
+   "date": "December 11, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/whatsapp-reklami-nasil-yapilir/",
    "title": "WhatsApp reklamı nasıl yapılır? Meta'da adım adım kurulum",
    "excerpt": "WhatsApp reklamı nasıl yapılır? Facebook ve İnstagram'da tıklayınca WhatsApp sohbeti açan reklamın kurulumu, hedef seçimi, karşılama mesajı ve sık hatalar.",
