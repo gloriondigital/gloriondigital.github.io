@@ -9,6 +9,10 @@ import html, json, pathlib, re, shutil, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from posts_data import POSTS  # noqa: E402
+from services_data import SERVICES as _SVC  # noqa: E402
+
+# In-text [[services|...]] and [[training|...]] links go to the matching service detail page.
+SVC_LINK = {x["key"]: {"tr": f"/hizmetler/{x['tr']['slug']}/", "en": f"/en/services/{x['en']['slug']}/"} for x in _SVC}
 
 SITE = "https://gloriondigital.com"   # change here when the custom domain is connected
 BRAND = "Glorion Digital"
@@ -58,8 +62,8 @@ E = html.escape
 def resolve_links(body, lang):
     def rep(m):
         target, text = m.group(1), m.group(2)
-        if target == "services": href = anchor(lang, "hizmetler")
-        elif target == "training": href = anchor(lang, "egitim")
+        if target == "services": href = SVC_LINK["yonetim"][lang]
+        elif target == "training": href = SVC_LINK["egitim"][lang]
         elif target == "contact": href = anchor(lang, "basvuru")
         elif target.startswith("post:"): href = post_url(BY_KEY[target[5:]], lang)
         else: raise ValueError(target)
@@ -450,7 +454,7 @@ print("Built KVKK pages")
 # Hizmet detay sayfalari (tools/services_data.py)
 # ---------------------------------------------------------------------------
 from services_data import SERVICES
-SVC_UPDATED = "2026-11-01"
+SVC_UPDATED = "2026-12-11"
 SVC_DIR = {"tr": "/hizmetler/", "en": "/en/services/"}
 if (ROOT / "hizmetler").exists():
     shutil.rmtree(ROOT / "hizmetler")

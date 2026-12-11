@@ -112,8 +112,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/facebook-retargeting-ads/",
-   "title": "Facebook retargeting ads: how to set them up on Meta",
-   "excerpt": "How to set up retargeting on Facebook and Instagram: website, engagement and customer list Custom Audiences, retention windows and a step-by-step setup.",
+   "title": "Facebook retargeting ads: how to set up retargeting on Meta, step by step",
+   "excerpt": "What Facebook retargeting is and how to set up retargeting ads on Meta step by step: website (Pixel), Instagram and Facebook engagement and customer list audiences.",
    "tag": "E-Commerce",
    "date": "December 5, 2026"
   },
@@ -180,8 +180,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/google-ads-for-preschools/",
-   "title": "Google Ads for preschools: setup and Meta comparison",
-   "excerpt": "How to set up Google Ads for preschools: location targeting around your school, parent search keywords, negative keywords, call assets and when Meta ads fit.",
+   "title": "Google Ads for preschools and childcare centers: setup and Meta comparison",
+   "excerpt": "How to set up Google Ads for preschools and childcare centers: location targeting around your school, parent search keywords, negative keywords, call assets and when Meta ads fit.",
    "tag": "Preschools",
    "date": "November 29, 2026"
   },
@@ -197,8 +197,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/facebook-ad-active-but-not-delivering/",
-   "title": "Facebook ad active but not delivering? 7 causes and fixes",
-   "excerpt": "Meta ad says active but gets no impressions? Check ad review, rejection, payment, low budget, narrow audience, bid cap and schedule with this step-by-step list.",
+   "title": "Facebook ad active but not delivering? What it means + 7 fixes",
+   "excerpt": "Facebook ad says active but not delivering, or shows Not delivering or Preparing? What each status means, plus 7 causes and fixes: review, payment, budget, audience, bid cap.",
    "tag": "Meta Ads",
    "date": "November 28, 2026"
   },
@@ -214,7 +214,7 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/how-to-advertise-to-parents/",
-   "title": "How to advertise to parents: a preschool Meta ads guide",
+   "title": "How to advertise to parents: Facebook & Instagram ads guide for preschools",
    "excerpt": "How to advertise to parents with Meta ads: choose the right objective, target the area around your school, build a parent audience and track enrollments.",
    "tag": "Preschools",
    "date": "November 27, 2026"
@@ -231,12 +231,12 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/ad-gets-impressions-but-no-messages/",
-   "title": "Meta ad gets impressions but no messages? 5 fixes",
-   "excerpt": "Facebook or Instagram ad getting impressions but no messages or clicks? Check these 5 causes in order: objective, audience, offer, creative and reply speed.",
+   "title": "Facebook ad getting impressions but no messages or clicks? 8 fixes",
+   "excerpt": "Facebook or Instagram ad getting impressions but no messages or clicks? Check 8 causes in order: objective, audience, placements, offer, creative, message setup, reply speed and the numbers.",
    "tag": "Meta Ads",
    "date": "October 28, 2026"
   },
-  "minutes": 4
+  "minutes": 5
  },
  {
   "tr": {
@@ -248,7 +248,7 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/boost-or-ads-manager/",
-   "title": "Boost post vs Ads Manager: differences and which to use",
+   "title": "Facebook Boost vs Ads Manager: differences and which gets better results",
    "excerpt": "Boost post or Meta Ads Manager? See the key differences in objectives, targeting, testing and tracking, when boosting is enough, and how to move a boost over.",
    "tag": "Basics",
    "date": "October 21, 2026"
@@ -265,8 +265,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/preschool-ads-reaching-the-right-parents/",
-   "title": "Targeting parents with ads: 4 rules for preschools",
-   "excerpt": "How to target parents with Meta ads for your preschool: location, age, your own parent list and lookalikes, plus 4 rules that turn ad views into enrollments.",
+   "title": "Preschool enrollment ads: how to target the right parents (4 rules)",
+   "excerpt": "How to target parents with Meta ads for preschool enrollment: location, age, your own parent list and lookalikes, plus 4 rules that turn ad views into enrollments.",
    "tag": "Preschools",
    "date": "October 14, 2026"
   },

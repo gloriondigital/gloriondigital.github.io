@@ -772,6 +772,7 @@ POSTS = [
 {
   "key": "yeniden-hedefleme",
   "date": "2026-12-05",
+  "updated": "2026-12-11",
   "minutes": 7,
   "cat": ("E-Ticaret", "E-Commerce"),
   "related": ["donusum-api", "one-cikar", "mesaj-gelmiyor"],
@@ -831,8 +832,8 @@ POSTS = [
   },
   "en": {
     "slug": "facebook-retargeting-ads",
-    "title": "Facebook retargeting ads: how to set them up on Meta",
-    "desc": "How to set up retargeting on Facebook and Instagram: website, engagement and customer list Custom Audiences, retention windows and a step-by-step setup.",
+    "title": "Facebook retargeting ads: how to set up retargeting on Meta, step by step",
+    "desc": "What Facebook retargeting is and how to set up retargeting ads on Meta step by step: website (Pixel), Instagram and Facebook engagement and customer list audiences.",
     "answer": "Retargeting on Meta means building a Custom Audience from people who visited your website, engaged with your Instagram or Facebook account, or are on your customer list, and showing them a dedicated ad. You create Custom Audiences under Audiences in Ads Manager; website audiences need the Meta Pixel installed on your site.",
     "body": """
 <p>Most people who land on your site or browse your Instagram profile don't buy or message on the first visit. They add something to the cart, check the price, think “I'll come back later” and leave. Retargeting is how you reach them a second time with a message that fits where they are. Here's how we set up retargeting on Meta (Facebook and Instagram), which audiences you can use and the rules worth knowing.</p>
@@ -881,6 +882,7 @@ POSTS = [
       ("How far back can I retarget website visitors?", "According to Meta's documentation, website Custom Audiences take a retention window between 1 and 180 days. Instagram business profile and Facebook Page engagement audiences go up to 730 days."),
       ("Should I retarget people who already bought?", "We recommend excluding recent buyers of the same product. For add-ons or repeat-purchase products, use a separate ad set with a different offer."),
       ("Can I retarget with the Boost button?", "No. Choosing a Custom Audience, excluding buyers and setting a separate budget all require Meta Ads Manager."),
+      ("What is retargeting in Meta ads?", "Retargeting means showing ads to people who already know you: website visitors, people who engaged with your Instagram or Facebook account, or customers on your own list. On Meta you do it by building a Custom Audience from them and using it in an Ads Manager campaign."),
     ],
   },
 },
@@ -1138,7 +1140,7 @@ POSTS = [
 <li><strong>Mind freshness:</strong> send events in real time or close to it; batches that sit for hours weaken optimization.</li>
 </ul>
 <h2>Does the Conversions API fix everything?</h2>
-<p>No. It strengthens measurement, but it won't fix a weak offer or the wrong campaign objective. If your ad gets impressions but no results, first work through [[post:mesaj-gelmiyor|5 reasons an ad gets impressions but no messages]]. Once tracking is solid, [[post:katalog|Meta catalog ads]], [[post:yeniden-hedefleme|retargeting on Facebook and Instagram]] and ROAS tracking start to pay off.</p>
+<p>No. It strengthens measurement, but it won't fix a weak offer or the wrong campaign objective. If your ad gets impressions but no results, first work through [[post:mesaj-gelmiyor|8 reasons an ad gets impressions but no messages]]. Once tracking is solid, [[post:katalog|Meta catalog ads]], [[post:yeniden-hedefleme|retargeting on Facebook and Instagram]] and ROAS tracking start to pay off.</p>
 <h2>How can we help?</h2>
 <p>Our [[services|e-commerce growth service]] covers Pixel, Conversions API and catalog setup together with ad management. If you'd rather learn to read Events Manager yourself, our [[training|live Meta ads training]] works through it on your own account.</p>
 """,
@@ -1347,8 +1349,8 @@ POSTS = [
   },
   "en": {
     "slug": "google-ads-for-preschools",
-    "title": "Google Ads for preschools: setup and Meta comparison",
-    "desc": "How to set up Google Ads for preschools: location targeting around your school, parent search keywords, negative keywords, call assets and when Meta ads fit.",
+    "title": "Google Ads for preschools and childcare centers: setup and Meta comparison",
+    "desc": "How to set up Google Ads for preschools and childcare centers: location targeting around your school, parent search keywords, negative keywords, call assets and when Meta ads fit.",
     "answer": "To run Google Ads for a preschool, set up a Search campaign, limit the location to the area around your school and to people who are actually there, target parent searches like “preschool near me” or “[neighborhood] preschool” with phrase or exact match, and add negative keywords such as “teacher jobs”. Google catches parents who are already searching; Meta ads introduce your school to parents who haven't started yet, so the two work best together.",
     "body": """
 <p>When preschools think about advertising, they usually think about Instagram first. But during enrollment season many parents start on Google with a search like “preschool near me”. We covered the Meta side step by step in [[post:anaokulu-rehber|our guide to advertising a preschool to parents]]; this post shows how we set up Google Ads for the same school and how the two channels work together.</p>
@@ -1409,6 +1411,7 @@ POSTS = [
 {
   "key": "gosterilmiyor",
   "date": "2026-11-28",
+  "updated": "2026-12-11",
   "minutes": 6,
   "cat": ("Meta Reklamları", "Meta Ads"),
   "related": ["mesaj-gelmiyor", "reddedildi", "one-cikar"],
@@ -1474,13 +1477,23 @@ POSTS = [
   },
   "en": {
     "slug": "facebook-ad-active-but-not-delivering",
-    "title": "Facebook ad active but not delivering? 7 causes and fixes",
-    "desc": "Meta ad says active but gets no impressions? Check ad review, rejection, payment, low budget, narrow audience, bid cap and schedule with this step-by-step list.",
+    "title": "Facebook ad active but not delivering? What it means + 7 fixes",
+    "desc": "Facebook ad says active but not delivering, or shows Not delivering or Preparing? What each status means, plus 7 causes and fixes: review, payment, budget, audience, bid cap.",
     "answer": "If your Meta ad shows as active but gets no impressions, start with the Delivery column: the ad may be in review, rejected or restricted. If not, check in order your payment method, whether the budget is enough, whether the audience is too narrow, your bid cap, and the schedule and on/off status at campaign, ad set and ad level.",
     "body": """
 <p>“The ad is live, it says active, but it hasn't had a single impression all day.” We get this message several times a week. An ad that gets impressions but no messages is a different problem, covered in our guide on [[post:mesaj-gelmiyor|why ads get impressions but no messages]]. This one is about the step before that: an ad that isn't delivering at all, or barely.</p>
 <h2>How can you tell whether your ad is really running?</h2>
 <p>In Ads Manager, the campaign, ad set and ad each have their own on/off switch, and all three must be on for the ad to run. Then read the <strong>Delivery</strong> column at each level: labels such as “In review”, “Rejected”, “Learning limited” or “Budget too low” usually point straight at the problem. Meta also has a dedicated troubleshooting guide for campaigns that slow down or stop (<a href="https://www.facebook.com/business/help/388669258876309" target="_blank" rel="noopener">Meta Business Help Center</a>).</p>
+<h2>What does each delivery status mean?</h2>
+<p>Before you change anything, read the exact status. Each one points to a different fix:</p>
+<ul>
+<li><strong>Active:</strong> the ad is approved and switched on. If it still gets no impressions, work through the 7 causes below.</li>
+<li><strong>In review:</strong> Meta is still checking the ad. Wait, and avoid editing it.</li>
+<li><strong>Preparing:</strong> the ad has passed review and Meta's delivery system is matching it to the right bid and audience. This is normal right after launch; it usually moves on once the ad gets its first impressions. If Ads Manager says it's still working on your ad's delivery for many hours, check the budget, audience and bid cap below.</li>
+<li><strong>Not delivering:</strong> something is stopping the ad. Hover over the status to see the reason. If it says there are no active ads or ad sets underneath, every ad below that level is switched off, deleted, rejected or still in review.</li>
+<li><strong>Rejected:</strong> the ad doesn't meet Meta's advertising standards. See cause 2 below.</li>
+<li><strong>Learning limited:</strong> the ad is running, but the ad set isn't getting enough results to stabilize. More on this further down.</li>
+</ul>
 <h2>Why is my ad not delivering? The 7 most common causes</h2>
 <table>
 <thead><tr><th>Cause</th><th>Where you see it</th><th>What to do</th></tr></thead>
@@ -1519,7 +1532,7 @@ POSTS = [
 <li>Check the bid strategy and the dates.</li>
 </ol>
 <h2>What if the ad is running but gets very few impressions?</h2>
-<p>If the ad set says “Learning limited”, Meta is telling you it isn't getting enough results to stabilize delivery (<a href="https://www.facebook.com/business/help/269269737396981" target="_blank" rel="noopener">Meta Business Help Center</a>). The usual fixes are merging ad sets, broadening the audience or optimizing for a result that happens more often. Frequent small edits can also restart learning.</p>
+<p>If the ad set says “Learning limited”, Meta is telling you it isn't getting enough results to stabilize delivery (<a href="https://www.facebook.com/business/help/269269737396981" target="_blank" rel="noopener">Meta Business Help Center</a>). The usual fixes are merging ad sets, broadening the audience or optimizing for a result that happens more often. Frequent small edits can also restart learning. Retargeting ad sets are a common case: a list of last week's website visitors can simply be too small to deliver much. We cover audience sizes and retention windows in our guide to [[post:yeniden-hedefleme|Facebook retargeting ads]].</p>
 <h2>Why isn't my boosted post delivering?</h2>
 <p>Boosted posts follow the same review, payment and budget rules, but you get fewer tools to see what's wrong. If it keeps happening, read our comparison of [[post:one-cikar|Boost vs Ads Manager]].</p>
 <h2>When should you get help?</h2>
@@ -1530,6 +1543,8 @@ POSTS = [
       ("How long does Meta ad review take?", "It varies by ad and by volume. Editing an ad while it's in review can send it back into review, so waiting is usually the better choice."),
       ("What can I do if my Meta ad is rejected?", "Read the reason next to the ad and in Account Quality. Bring the ad in line with the policy, or request another review if you think the decision was wrong."),
       ("Does “Learning limited” mean my ad isn't delivering?", "No. The ad is running, but the ad set isn't getting enough results to stabilize delivery. Merging ad sets or broadening the audience usually helps."),
+      ("What does “Not delivering” mean on Facebook ads?", "It means something is stopping the ad from being shown. Hover over the status in Ads Manager to see the reason: a switched-off campaign or ad set, no active ads underneath, a rejection, a payment problem or an ended schedule."),
+      ("Why does my ad say Preparing?", "Preparing means the ad passed review and Meta is matching it to the right bid and audience. It's normal right after launch. If it stays that way for many hours, check the budget, the audience size and any bid cap."),
     ],
   },
 },
@@ -1594,7 +1609,7 @@ POSTS = [
   },
   "en": {
     "slug": "how-to-advertise-to-parents",
-    "title": "How to advertise to parents: a preschool Meta ads guide",
+    "title": "How to advertise to parents: Facebook & Instagram ads guide for preschools",
     "desc": "How to advertise to parents with Meta ads: choose the right objective, target the area around your school, build a parent audience and track enrollments.",
     "answer": "To advertise to parents, set up a Meta Ads Manager campaign optimized for messages or leads, limit the location to a radius around your school, build an adult audience by age and area rather than relying on “parent” interests, and run two or three ads with real school photos and video. Make sure someone answers messages quickly, then shift budget to the ad that brings visits.",
     "body": """
@@ -1649,10 +1664,10 @@ POSTS = [
 {
   "key": "mesaj-gelmiyor",
   "date": "2026-10-28",
-  "updated": "2026-11-28",
-  "minutes": 4,
+  "updated": "2026-12-11",
+  "minutes": 5,
   "cat": ("Meta Reklamları", "Meta Ads"),
-  "related": ["gosterilmiyor", "one-cikar", "anaokulu"],
+  "related": ["gosterilmiyor", "one-cikar", "yeniden-hedefleme"],
   "tr": {
     "slug": "reklam-gosterim-aliyor-mesaj-gelmiyor",
     "title": "Reklamınız gösterim alıyor ama mesaj gelmiyor mu? 5 olası sebep",
@@ -1680,34 +1695,50 @@ POSTS = [
   },
   "en": {
     "slug": "ad-gets-impressions-but-no-messages",
-    "title": "Meta ad gets impressions but no messages? 5 fixes",
-    "desc": "Facebook or Instagram ad getting impressions but no messages or clicks? Check these 5 causes in order: objective, audience, offer, creative and reply speed.",
-    "answer": "If your Meta ad gets lots of impressions but no messages, the problem is usually the setup, not the budget. The 5 most common causes: choosing awareness or engagement instead of the Messages objective, an oversized audience, an unclear offer, visuals and copy saying different things, and replying to messages too slowly.",
+    "title": "Facebook ad getting impressions but no messages or clicks? 8 fixes",
+    "desc": "Facebook or Instagram ad getting impressions but no messages or clicks? Check 8 causes in order: objective, audience, placements, offer, creative, message setup, reply speed and the numbers.",
+    "answer": "If your Meta ad gets lots of impressions but no messages, the problem is usually the setup, not the budget. Check the campaign objective first (Messages or Leads, not Awareness), then the audience and placements, then whether the offer is clear and the visual and copy match. Finally make sure the message button actually reaches you and that you reply quickly.",
     "body": """
-<p>You see thousands of impressions in Ads Manager, yet the phone stays quiet and your DMs are empty. We see this in almost every new account. The good news: the problem is usually not the budget, but one link in your [[services|Meta ads]] setup.</p>
+<p>You see thousands of impressions in Ads Manager, yet the phone stays quiet and your DMs are empty. We see this in almost every new account. The good news: the problem is usually not the budget, but one link in your [[services|Meta ads]] setup. Below are the 8 places we check, in the order we check them.</p>
+<h2>Which numbers should you look at first?</h2>
+<p>Impressions alone don't tell you much. In Ads Manager, add these columns next to them:</p>
+<ul>
+<li><strong>Link clicks and CTR:</strong> are people interested enough to tap? A very low click-through rate points to the audience, the offer or the creative.</li>
+<li><strong>Messaging conversations started:</strong> for message ads, this is the result that matters. Clicks with no conversations usually point to the message setup or the offer.</li>
+<li><strong>Frequency:</strong> how many times the same person saw the ad. If it keeps climbing while results stay flat, the same small group is seeing it again and again.</li>
+</ul>
+<p>Where the numbers drop off tells you which of the checks below to start with.</p>
 <h2>1. Is the campaign objective right?</h2>
 <p>An ad running on “Awareness” or “Engagement” tells Meta “show me to lots of people”. If you want messages, choose <strong>Engagement → Messages</strong> or <strong>Leads</strong>. Meta then looks for people likely to take that action. This is also the core of the difference between [[post:one-cikar|Boost and Ads Manager]].</p>
-<h2>2. Is the audience too broad?</h2>
-<p>If you're a local business, advertise to the area you actually serve, not the whole city. An oversized location means cheap but irrelevant impressions. Nowhere is this clearer than in [[post:anaokulu|preschool ads]].</p>
-<h2>3. Is your offer clear?</h2>
+<h2>2. Is the audience too broad, or in the wrong place?</h2>
+<p>If you're a local business, advertise to the area you actually serve, not the whole city. An oversized location means cheap but irrelevant impressions. Nowhere is this clearer than in [[post:anaokulu|preschool ads]]. Also check the location option: people living in or recently in your area is usually a better fit for a local business than anyone who shows interest in it.</p>
+<h2>3. Are your placements eating the budget?</h2>
+<p>Open the breakdown by placement. If most impressions come from a placement where almost nobody clicks or writes, such as some in-app or partner placements, the ad looks busy without reaching real prospects. Compare the cost per result for each placement before you change anything, and only remove placements that clearly don't perform.</p>
+<h2>4. Is your offer clear?</h2>
 <p>“Quality service” is not an offer. Within three seconds people should know what they get and why they should message now. A [[contact|free consultation]], limited spots or a clear price range answers that.</p>
-<h2>4. Do the visual and the copy say the same thing?</h2>
-<p>If the visual promises one thing and the text says another, people scroll past. Image, headline and copy should tell one single idea.</p>
-<h2>5. How fast do you reply?</h2>
+<h2>5. Do the visual and the copy say the same thing?</h2>
+<p>If the visual promises one thing and the text says another, people scroll past. Image, headline and copy should tell one single idea. Real photos of your place and your team usually earn more trust than stock images.</p>
+<h2>6. Does the message button actually reach you?</h2>
+<p>Tap your own ad and send a test message. Check that it opens the right destination (WhatsApp, Instagram or Messenger), that the WhatsApp number connected to the ad is the one you actually use, and that the greeting and quick questions make sense. A broken or confusing first step loses people who were ready to write.</p>
+<h2>7. How fast do you reply?</h2>
 <p>Once the ad has done its job, the ball is in your court. A message answered hours later is often a lost customer. An automatic greeting and saved replies close that gap.</p>
+<h2>8. Are you following up with people who showed interest?</h2>
+<p>Many people see the ad, visit your profile or website, and leave without writing. A small retargeting campaign aimed at them is often cheaper than finding new people. We explain how to set one up in our guide to [[post:yeniden-hedefleme|Facebook retargeting ads]].</p>
 <h2>What should you check first?</h2>
-<p>Check the objective, then the audience, then the offer. If your ad gets no impressions at all, the problem lies elsewhere; see [[post:gosterilmiyor|7 reasons an active Meta ad isn't delivering]]. Not sure which one is off? We can look at your account together — or learn it on your own account in our [[training|live Meta ads training]], built around exactly these questions.</p>
+<p>Check the objective, then the audience and placements, then the offer and the message setup. If your ad gets no impressions at all, the problem lies elsewhere; see [[post:gosterilmiyor|7 reasons an active Meta ad isn't delivering]]. Not sure which one is off? We can look at your account together, or you can learn it on your own account in our [[training|live Meta ads training]], built around exactly these questions.</p>
 """,
     "faq": [
       ("Which campaign objective should I use to get messages from Meta ads?", "Use Engagement with the Messages option to get messages, or the Leads objective to collect forms. The Awareness objective does not optimize for messages."),
       ("My ad gets impressions but no clicks — what should I do?", "First check that the audience matches the area and profile you serve, then make sure the offer and visual are clear within the first three seconds."),
+      ("My ad gets clicks but no messages — why?", "Usually the step after the click is the problem: the message button opens the wrong place, the greeting is confusing, or the offer isn't strong enough to make people write. Send yourself a test message from the ad to check."),
+      ("Should I increase the budget if my ad gets no messages?", "Not yet. More budget on a setup that doesn't bring messages usually means more impressions without more results. Fix the objective, audience, offer and message flow first, then scale."),
     ],
   },
 },
 {
   "key": "one-cikar",
   "date": "2026-10-21",
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "minutes": 6,
   "cat": ("Başlangıç", "Basics"),
   "related": ["mesaj-gelmiyor", "gosterilmiyor", "donusum-api"],
@@ -1774,7 +1805,7 @@ POSTS = [
   },
   "en": {
     "slug": "boost-or-ads-manager",
-    "title": "Boost post vs Ads Manager: differences and which to use",
+    "title": "Facebook Boost vs Ads Manager: differences and which gets better results",
     "desc": "Boost post or Meta Ads Manager? See the key differences in objectives, targeting, testing and tracking, when boosting is enough, and how to move a boost over.",
     "answer": "Boost turns an existing post into an ad in a few taps — fast but limited. Meta Ads Manager gives full control over the campaign objective, audience, placements, testing and conversion tracking. Boost can be enough to quickly spread one post; if you want steady messages, sign-ups or sales, a well-built Ads Manager campaign is usually more efficient.",
     "body": """
@@ -1797,7 +1828,7 @@ POSTS = [
 <h2>What does Ads Manager do differently?</h2>
 <ul>
 <li><strong>The right objective:</strong> optimize for a clear result like messages, leads or sales.</li>
-<li><strong>Audience control:</strong> use location, interests, lookalikes and retargeting.</li>
+<li><strong>Audience control:</strong> use location, interests, lookalikes and [[post:yeniden-hedefleme|retargeting]].</li>
 <li><strong>Testing:</strong> try different images and copy at once and find the winner.</li>
 <li><strong>Measurement:</strong> with the pixel and conversion tracking you see what the ad really brings in; for online stores we recommend pairing it with the [[post:donusum-api|Meta Conversions API]].</li>
 </ul>
@@ -1809,8 +1840,18 @@ POSTS = [
 <li>your ad account is new and you want to get familiar with paid reach on a small budget.</li>
 </ul>
 <p>If you expect steady messages, sign-ups or sales, though, raising the budget without measuring or testing usually means spending on guesswork. We show how we size a test budget in our [[post:reklam-butcesi|Meta ads budget guide]].</p>
+<h2>How can you improve boosted post performance?</h2>
+<p>If you stay with Boost for now, a few choices make a real difference:</p>
+<ul>
+<li><strong>Boost the right post:</strong> pick one that already gets comments and saves organically, not the newest one by default.</li>
+<li><strong>Choose a goal that matches what you want:</strong> if you want messages, pick the messages goal rather than more engagement.</li>
+<li><strong>Set the audience yourself:</strong> limit the location to the area you serve and a sensible age range instead of accepting the suggested audience.</li>
+<li><strong>Add a clear button:</strong> “Send message” or “Learn more” tells people what to do next.</li>
+<li><strong>Give it enough time:</strong> a few days with a steady budget tells you more than one day with a large one.</li>
+</ul>
+<p>If results are still flat after that, it's usually time to rebuild the same post as an Ads Manager campaign.</p>
 <h2>Why do results drop after switching to Ads Manager?</h2>
-<p>Ads Manager is powerful, but set up wrong it can perform worse than Boost. A wrong objective, an oversized audience or budgets split too thin are the usual causes. We cover them in [[post:mesaj-gelmiyor|5 reasons your ad gets no messages]].</p>
+<p>Ads Manager is powerful, but set up wrong it can perform worse than Boost. A wrong objective, an oversized audience or budgets split too thin are the usual causes. We cover them in [[post:mesaj-gelmiyor|8 reasons your ad gets impressions but no messages]].</p>
 <h2>How do you move from Boost to Ads Manager?</h2>
 <p>You can take a post that works into Ads Manager without losing it — Meta supports creating ads from Page posts there (<a href="https://www.facebook.com/business/help/286603491434313" target="_blank" rel="noopener">Meta Business Help Center</a>). This is the order we follow:</p>
 <ol>
@@ -1831,6 +1872,7 @@ POSTS = [
       ("Should a small business use Ads Manager?", "Yes, if it wants steady customers. Even on a small budget, the right objective and a focused audience usually make Ads Manager more efficient."),
       ("Can I use a boosted post in Ads Manager?", "Yes. When creating an ad in Ads Manager you can select an existing post, so its likes and comments stay visible on the ad."),
       ("Why can't I boost my post?", "Boost may be unavailable for certain post types, content that conflicts with ad policies, or restricted accounts. Meta's help page lists the possible reasons."),
+      ("How do I make a boosted post perform better?", "Boost a post that already does well organically, pick the goal that matches what you want (for example messages), set the location and age yourself, add a clear button and give it a few days before judging."),
     ],
   },
 },
@@ -1889,8 +1931,8 @@ POSTS = [
   },
   "en": {
     "slug": "preschool-ads-reaching-the-right-parents",
-    "title": "Targeting parents with ads: 4 rules for preschools",
-    "desc": "How to target parents with Meta ads for your preschool: location, age, your own parent list and lookalikes, plus 4 rules that turn ad views into enrollments.",
+    "title": "Preschool enrollment ads: how to target the right parents (4 rules)",
+    "desc": "How to target parents with Meta ads for preschool enrollment: location, age, your own parent list and lookalikes, plus 4 rules that turn ad views into enrollments.",
     "answer": "Meta has no exact “parents of preschoolers” audience, so build one in layers: a tight radius around your school, an age range based on your own enrollment data, a customer list of parents who agreed to it, and lookalikes of that list. Then earn trust with real classroom content, answer price questions with a visit invitation and time your budget around enrollment.",
     "body": """
 <p>In preschool advertising, high views don't always mean high enrollment. When choosing a school for their child, parents don't just look at activities or price; first they look for trust. Reaching those parents starts with targeting. In our [[services|Meta ads management]] for preschools, these are the four rules we focus on most, but first, the question we hear most: how do you actually target parents with ads on Meta?</p>
