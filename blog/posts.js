@@ -214,8 +214,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/how-to-advertise-to-parents/",
-   "title": "How to advertise to parents: Facebook & Instagram ads guide for preschools",
-   "excerpt": "How to advertise to parents with Meta ads: choose the right objective, target the area around your school, build a parent audience and track enrollments.",
+   "title": "Ads for parents: how to advertise to parents on Facebook",
+   "excerpt": "Ads for parents that bring messages, not just likes: the right Meta objective, school-area targeting, a parent audience, creatives and a step-by-step setup.",
    "tag": "Preschools",
    "date": "November 27, 2026"
   },
