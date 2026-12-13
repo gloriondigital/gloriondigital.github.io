@@ -889,18 +889,19 @@ POSTS = [
 {
   "key": "guzellik",
   "date": "2026-12-04",
-  "minutes": 7,
+  "updated": "2026-12-13",
+  "minutes": 8,
   "cat": ("Güzellik & Wellness", "Beauty & Wellness"),
-  "related": ["mesaj-gelmiyor", "one-cikar", "emlak"],
+  "related": ["mesaj-gelmiyor", "whatsapp-reklami", "yeniden-hedefleme"],
   "tr": {
     "slug": "guzellik-salonu-reklami-nasil-yapilir",
-    "title": "Güzellik salonu reklamı nasıl yapılır? Meta rehberi",
-    "desc": "Güzellik salonu reklamı nasıl yapılır? Meta'da kampanya hedefi, salon çevresine konum hedefleme, 18 yaş kuralı, öncesi-sonrası görseller ve indirim reklamları.",
-    "answer": "Güzellik salonu reklamını Meta Reklam Yöneticisi'nde mesaj hedefiyle kurun, konumu salonunuzun çevresindeki birkaç kilometreyle sınırlayın ve reklamda tek bir hizmeti fiyatıyla gösterin. Estetik işlem ve kilo verme hizmetlerinde reklamı 18 yaş ve üzerine hedefleyin; kişinin görünüşünü kötüleyen ya da öncesi-sonrası kıyaslayan görsellerden kaçının, çünkü Meta bunları reddedebilir.",
+    "title": "Güzellik salonu reklamları: Meta'da adım adım rehber",
+    "desc": "Güzellik salonu reklamları nasıl yapılır? Meta'da kampanya hedefi, salon çevresine konum, hizmete göre reklam fikirleri, 18 yaş kuralı ve indirim reklamları.",
+    "answer": "Güzellik salonu reklamlarını Meta Reklam Yöneticisi'nde mesaj hedefiyle kurun, konumu salonunuzun çevresindeki birkaç kilometreyle sınırlayın ve reklamda tek bir hizmeti fiyatıyla gösterin. Estetik işlem ve kilo verme hizmetlerinde reklamı 18 yaş ve üzerine hedefleyin; kişinin görünüşünü kötüleyen ya da öncesi-sonrası kıyaslayan görsellerden kaçının, çünkü Meta bunları reddedebilir.",
     "body": """
-<p>Güzellik salonları, cilt bakım merkezleri ve wellness stüdyoları için müşteri genellikle salonun yakınında yaşayan ya da çalışan kişilerdir. Buna rağmen çoğu salon reklama İnstagram'daki bir gönderiyi “Öne Çıkar” ile tüm şehre yayarak başlar; beğeni gelir, randevu gelmez. Bu yazıda Meta'da (Facebook ve İnstagram) güzellik salonu reklamını nasıl kurduğumuzu, reklam politikalarında en sık takılınan noktaları ve Türkiye'de dikkat etmeniz gereken kuralları anlatıyoruz.</p>
+<p>Güzellik salonları, cilt bakım merkezleri ve wellness stüdyoları için müşteri genellikle salonun yakınında yaşayan ya da çalışan kişilerdir. Buna rağmen çoğu salon reklama İnstagram'daki bir gönderiyi “Öne Çıkar” ile tüm şehre yayarak başlar; beğeni gelir, randevu gelmez. Bu yazıda Meta'da (Facebook ve İnstagram) güzellik salonu reklamlarını nasıl kurduğumuzu, kuaför, tırnak, cilt bakımı ve spa hizmetleri için hangi reklam fikirlerini kullandığımızı, reklam politikalarında en sık takılınan noktaları ve Türkiye'de dikkat etmeniz gereken kuralları anlatıyoruz.</p>
 <h2>Güzellik salonu reklamı için hangi kampanya hedefi seçilmeli?</h2>
-<p>Salonlarda randevu çoğunlukla bir soruyla başlar: “Fiyat nedir?”, “Cumartesi boşluk var mı?” Bu yüzden biz çoğu salon için <strong>Etkileşim</strong> hedefinde WhatsApp ya da İnstagram mesajını öneriyoruz. Online randevu sisteminiz varsa <strong>Trafik</strong> ya da <strong>Satış</strong> hedefiyle randevu sayfasına yönlendirebilirsiniz; ancak bunun için sitenizde ölçüm kurulu olmalı. Yeni açılan bir salonu çevrede tanıtmak için Bilinirlik hedefi işe yarar, ama tek başına randevu getirmesini beklemeyin. “Öne Çıkar” butonunun neden sınırlı kaldığını [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</p>
+<p>Salonlarda randevu çoğunlukla bir soruyla başlar: “Fiyat nedir?”, “Cumartesi boşluk var mı?” Bu yüzden biz çoğu salon için <strong>Etkileşim</strong> hedefinde WhatsApp ya da İnstagram mesajını öneriyoruz. Mesaj reklamının kurulumunu [[post:whatsapp-reklami|WhatsApp reklamı nasıl yapılır]] rehberimizde adım adım anlattık. Online randevu sisteminiz varsa <strong>Trafik</strong> ya da <strong>Satış</strong> hedefiyle randevu sayfasına yönlendirebilirsiniz; ancak bunun için sitenizde ölçüm kurulu olmalı. Yeni açılan bir salonu çevrede tanıtmak için Bilinirlik hedefi işe yarar, ama tek başına randevu getirmesini beklemeyin. “Öne Çıkar” butonunun neden sınırlı kaldığını [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] anlattık.</p>
 <table>
 <thead><tr><th>Amacınız</th><th>Kampanya hedefi</th><th>Ne beklemeli?</th></tr></thead>
 <tbody>
@@ -919,6 +920,19 @@ POSTS = [
 <li><strong>Metne hizmeti, süresini ve fiyatı ya da başlangıç fiyatını yazın.</strong> Fiyatı gizlemek, “fiyat nedir?” diye yazıp bir daha dönmeyen kişilerle mesaj kutunuzu doldurur.</li>
 <li><strong>Hazır cevapları ayarlayın ve hızlı dönün.</strong> Fiyat, adres ve uygun günler için hazır mesajlar, ilk cevabı hızlandırır; randevuya dönüşen konuşmalar genellikle hızlı cevap verilenlerdir.</li>
 </ol>
+<h2>Güzellik salonu reklamları için hangi reklam fikirleri işe yarar?</h2>
+<p>Aynı salonda bile kuaför, tırnak, cilt bakımı ve spa hizmetleri farklı şekilde satın alınır: Saç kesimi için çoğu kişi fiyatı ve ekibi görmek ister, tırnak tasarımında model seçer, cilt bakımında ise uygulamanın nasıl yapıldığını merak eder. Biz reklam fikrini bu karara göre seçiyoruz:</p>
+<table>
+<thead><tr><th>Hizmet</th><th>Reklamda ne gösterilir?</th><th>Önerdiğimiz biçim</th></tr></thead>
+<tbody>
+<tr><td>Kuaför (kesim, boya, fön)</td><td>Ekip, salon ve işlem sırasında çekilmiş kısa video; fiyat ya da başlangıç fiyatı</td><td>Dikey kısa video + WhatsApp/İnstagram mesajı</td></tr>
+<tr><td>Tırnak ve manikür</td><td>Farklı tasarımlar, paket içerikleri, hijyen düzeni</td><td>Carousel: her kartta bir tasarım ya da paket</td></tr>
+<tr><td>Cilt bakımı</td><td>Uygulamanın adımları, süresi ve kimler için uygun olduğu</td><td>Video + mesaj hedefi</td></tr>
+<tr><td>Spa ve masaj</td><td>Ortam, paket içeriği, hediye çeki seçenekleri</td><td>Görsel ya da carousel; özel günlerden önce</td></tr>
+</tbody>
+</table>
+<p>Birden fazla hizmeti ya da paketi tanıtacaksanız carousel biçimi işinizi kolaylaştırır: Her kart kendi görseli veya videosuyla gösterilir. Meta'nın dokümanına göre carousel reklamda çoğu hedef için en az iki kart gerekir (<a href="https://developers.facebook.com/documentation/ads-commerce/instagram/ads-api/guides/carousel-ads" target="_blank" rel="noopener">Meta for Developers</a>). Yine de her kartı ayrı bir hizmete ayırın; aynı kartta beş hizmet saymak, tek hizmet kuralını bozar.</p>
+<p>Salon reklamlarında en verimli kitlelerden biri, sizi zaten tanıyan kişilerdir: İnstagram hesabınızla etkileşime girenler, daha önce mesaj atıp randevu almayanlar ya da sitenizdeki fiyat sayfasını ziyaret edenler. Bu kişilere yeni dönem fiyatını veya boş saatleri hatırlatan ayrı bir reklam açmak, soğuk kitleye göre genellikle daha kısa bir karar süreci demektir. Kurulumu [[post:yeniden-hedefleme|Meta'da yeniden hedefleme nasıl yapılır]] yazımızda anlattık.</p>
 <h2>Meta güzellik ve estetik reklamlarında nelere izin vermiyor?</h2>
 <p>Meta'nın reklam standartlarına göre estetik cerrahi ve estetik işlemleri, kilo verme ürün ve hizmetlerini ve takviyeleri tanıtan reklamlar yalnızca 18 yaş ve üzerindeki kişilere hedeflenebilir (<a href="https://transparency.meta.com/policies/ad-standards/content-specific-restrictions/cosmetic-procedures-and-wellness" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Reklam kurarken yaş alt sınırını 18'in altına bırakırsanız reklam reddedilebilir.</p>
 <p>İkinci önemli kural görsellerle ilgili. Meta, sağlık ve görünümle ilgili ürünlerin reklamlarının kişide olumsuz bir öz algı yaratmaya çalışmamasını istiyor. Politika sayfasında uygun olmayan örnekler arasında kilo verme öncesi ve sonrası görselleri, cilt beyazlatma görselleri, kırışıklığa yakından odaklanan görseller ve yakın çekim karın kası fotoğrafı yer alıyor (<a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/personal-health-and-appearance" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Aynı sayfaya göre makyaj ürünleri, saç kaynağı gibi kalıcı olmayan güzellik ürünleri bu politikanın kapsamında değil.</p>
@@ -947,7 +961,7 @@ POSTS = [
 </ul>
 <p>Reklamınız gösterim alıyor ama kimse yazmıyorsa [[post:mesaj-gelmiyor|gösterim alıp mesaj getirmeyen reklamların 5 sebebi]] yazımızdaki kontrolleri sırayla yapın.</p>
 <h2>Bütçeyi nasıl belirlemelisiniz?</h2>
-<p>Güzellik salonları için tek bir doğru bütçe yok; maliyet bölgeye, hizmete ve çevredeki rekabete göre değişir. Biz her hizmet için dar bir konum ve iki üç farklı görselle başlayıp birkaç gün sonra mesaj getiren reklama bütçe kaydırmayı tercih ediyoruz. Bütçeyi aynı anda çok sayıda hizmete bölmek, hiçbirinin yeterli veri toplamamasına yol açar. Birden fazla şubesi olan perakende işletmeleri için benzer yerel kurguyu [[post:magaza|mağaza reklamı nasıl yapılır]] rehberimizde anlattık.</p>
+<p>Güzellik salonları için tek bir doğru bütçe yok; maliyet bölgeye, hizmete ve çevredeki rekabete göre değişir. Biz her hizmet için dar bir konum ve iki üç farklı görselle başlayıp birkaç gün sonra mesaj getiren reklama bütçe kaydırmayı tercih ediyoruz. Bütçeyi aynı anda çok sayıda hizmete bölmek, hiçbirinin yeterli veri toplamamasına yol açar. Bir mesajın size değerinden geriye doğru bütçe hesabını [[post:reklam-butcesi|Meta reklam bütçesi ne kadar olmalı]] rehberimizde örnekle gösterdik. Birden fazla şubesi olan perakende işletmeleri için benzer yerel kurguyu [[post:magaza|mağaza reklamı nasıl yapılır]] rehberimizde anlattık.</p>
 <h2>Nasıl destek alabilirsiniz?</h2>
 <p>Salonunuz için kampanyayı birlikte kurgulamak isterseniz [[services|güzellik ve wellness işletmeleri için Meta reklam yönetimi]] hizmetimize bakabilirsiniz. Reklamları kendiniz yönetmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kurulumu kendi hesabınız üzerinde eğitmenle birlikte yapıyoruz.</p>
 """,
@@ -956,17 +970,19 @@ POSTS = [
       ("Güzellik salonu reklamında öncesi-sonrası fotoğraf kullanılabilir mi?", "Meta, kilo verme öncesi ve sonrası, kırışıklık ya da cilt beyazlatma gibi görünüme odaklanan görselleri uygun olmayan örnekler arasında sayıyor. Reddedilme riskini azaltmak için uygulamanın kendisini ve salonu gösteren görselleri tercih edin."),
       ("Estetik işlem reklamı 18 yaş altına gösterilebilir mi?", "Hayır. Meta'nın reklam standartlarına göre estetik işlem ve kilo verme ürün ya da hizmetlerini tanıtan reklamlar yalnızca 18 yaş ve üzerindeki kişilere hedeflenebilir."),
       ("Güzellik salonu reklamında konum ne kadar geniş olmalı?", "Müşterilerin çoğu salona yakın yaşayan ya da çalışan kişilerdir. Meta'da adres çevresine 1 ile 80 kilometre arasında yarıçap verilebiliyor; şehir içindeki bir salon için birkaç kilometreyle başlamanızı öneriyoruz."),
+      ("Kuaför ve tırnak salonu reklamları da aynı şekilde mi kurulur?", "Kurulum adımları aynıdır: mesaj hedefi, salon çevresine dar bir konum ve her reklamda tek hizmet. Değişen, reklamda gösterdiğiniz içeriktir; kuaförde ekip ve işlem videosu, tırnakta tasarımları gösteren carousel, cilt bakımında uygulamanın adımları daha açıklayıcı olur."),
+      ("Güzellik salonu reklamında kimleri yeniden hedeflemeliyim?", "İnstagram hesabınızla etkileşime girenler, mesaj atıp randevu almayanlar ve sitenizi ziyaret edenler en sıcak kitlelerdir. Bu kişilere boş saatleri ya da yeni dönem fiyatını hatırlatan ayrı bir reklam açabilirsiniz."),
     ],
   },
   "en": {
     "slug": "beauty-salon-facebook-ads",
-    "title": "Beauty salon Facebook ads: a step-by-step Meta guide",
-    "desc": "How to run beauty salon ads on Facebook and Instagram: the right objective, radius targeting, Meta's 18+ rule, before-and-after images and discount rules.",
+    "title": "Facebook ads for beauty salons: a step-by-step Meta guide",
+    "desc": "Facebook ads for beauty salons, hair salons and spas: the right objective, radius targeting, ad ideas by service, Meta's 18+ rule and before-and-after images.",
     "answer": "Set up beauty salon ads in Meta Ads Manager with a messages objective, keep the location to a few kilometres around your salon and show one service with its price in each ad. Target cosmetic procedure and weight loss ads to people 18 and over, and avoid images that compare before and after or focus on flaws, because Meta can reject them.",
     "body": """
-<p>For beauty salons, skin clinics and wellness studios, most clients live or work nearby. Yet many salons start advertising by boosting an Instagram post to the whole city: likes come in, bookings don't. Here's how we set up beauty salon ads on Facebook and Instagram, the ad policies salons most often run into, and the rules that apply when you advertise in Turkey.</p>
+<p>For beauty salons, skin clinics and wellness studios, most clients live or work nearby. Yet many salons start advertising by boosting an Instagram post to the whole city: likes come in, bookings don't. Here's how we set up Facebook ads for beauty salons (and Instagram ads too), which ad ideas we use for hair, nails, skin care and spa services, the ad policies salons most often run into, and the rules that apply when you advertise in Turkey.</p>
 <h2>Which campaign objective should a beauty salon use?</h2>
-<p>Salon bookings usually start with a question: “How much is it?”, “Any slots on Saturday?” So for most salons we recommend the <strong>Engagement</strong> objective with WhatsApp or Instagram messages. If you have online booking, you can send people to your booking page with a <strong>Traffic</strong> or <strong>Sales</strong> objective, as long as measurement is set up on your site. Awareness helps introduce a new salon to the neighbourhood, but don't expect it to bring bookings on its own. We explain why the Boost button falls short in [[post:one-cikar|Boost post vs Ads Manager]].</p>
+<p>Salon bookings usually start with a question: “How much is it?”, “Any slots on Saturday?” So for most salons we recommend the <strong>Engagement</strong> objective with WhatsApp or Instagram messages. We walk through the messaging setup in [[post:whatsapp-reklami|how to set up click-to-WhatsApp ads]]. If you have online booking, you can send people to your booking page with a <strong>Traffic</strong> or <strong>Sales</strong> objective, as long as measurement is set up on your site. Awareness helps introduce a new salon to the neighbourhood, but don't expect it to bring bookings on its own. We explain why the Boost button falls short in [[post:one-cikar|Boost post vs Ads Manager]].</p>
 <table>
 <thead><tr><th>Your goal</th><th>Objective</th><th>What to expect</th></tr></thead>
 <tbody>
@@ -985,6 +1001,19 @@ POSTS = [
 <li><strong>Put the service, duration and price (or a starting price) in the copy.</strong> Hiding the price fills your inbox with “how much?” messages that never reply again.</li>
 <li><strong>Set up saved replies and answer fast.</strong> Ready answers for price, address and availability speed up the first reply, and conversations that become bookings are usually the ones answered quickly.</li>
 </ol>
+<h2>What Facebook ad ideas work for beauty salons, hair salons and spas?</h2>
+<p>Even inside one salon, hair, nails, skin care and spa treatments are bought differently. People choosing a haircut want to see the price and the team, nail clients pick a design, and skin care clients want to know how the treatment works. We match the ad idea to that decision:</p>
+<table>
+<thead><tr><th>Service</th><th>What the ad shows</th><th>Format we suggest</th></tr></thead>
+<tbody>
+<tr><td>Hair salon (cuts, colour, blow-dry)</td><td>The team, the salon and a short clip of the work; the price or a starting price</td><td>Vertical short video + WhatsApp/Instagram messages</td></tr>
+<tr><td>Nails and manicures</td><td>Different designs, what each package includes, hygiene routine</td><td>Carousel: one design or package per card</td></tr>
+<tr><td>Skin care</td><td>The treatment steps, how long it takes and who it suits</td><td>Video + messages objective</td></tr>
+<tr><td>Spa and massage</td><td>The space, package contents, gift voucher options</td><td>Image or carousel, ahead of special occasions</td></tr>
+</tbody>
+</table>
+<p>If you promote several services or packages, the carousel format helps: each card shows its own image or video. Meta's documentation says a carousel needs at least two cards for most objectives (<a href="https://developers.facebook.com/documentation/ads-commerce/instagram/ads-api/guides/carousel-ads" target="_blank" rel="noopener">Meta for Developers</a>). Still, give each card one service; listing five treatments on one card breaks the one-service rule.</p>
+<p>One of the most efficient audiences for a salon is people who already know you: those who engaged with your Instagram account, messaged without booking, or visited your price page. A separate ad reminding them of open slots or new prices usually means a shorter decision than a cold audience. We cover the setup in [[post:yeniden-hedefleme|how to set up retargeting on Meta]].</p>
 <h2>What doesn't Meta allow in beauty and cosmetic ads?</h2>
 <p>Under Meta's Advertising Standards, ads for cosmetic surgery and procedures, weight loss products and services, and supplements must be targeted to people 18 or older (<a href="https://transparency.meta.com/policies/ad-standards/content-specific-restrictions/cosmetic-procedures-and-wellness" target="_blank" rel="noopener">Meta Advertising Standards</a>). Leave the minimum age below 18 and the ad can be rejected.</p>
 <p>The second rule is about images. Meta says ads for health or appearance-related products must not imply or try to generate negative self-perception. Its non-compliant examples include before-and-after weight loss images, skin lightening, close-ups of wrinkles and a zoomed-in shot of abs (<a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/personal-health-and-appearance" target="_blank" rel="noopener">Meta Advertising Standards</a>). The same page says cosmetics and non-permanent beauty products such as hair extensions are outside this policy's scope.</p>
@@ -1013,7 +1042,7 @@ POSTS = [
 </ul>
 <p>If your ad gets impressions but nobody writes, go through [[post:mesaj-gelmiyor|why an ad gets impressions but no messages]] step by step.</p>
 <h2>How should you set the budget?</h2>
-<p>There's no single right budget for a salon; cost depends on the area, the service and local competition. We start each service with a tight radius and two or three creatives, then move budget to the ad that brings messages after a few days. Spreading budget across many services at once means none of them collects enough data. For retailers with one or more branches, we cover a similar local setup in our [[post:magaza|guide to Facebook ads for retail stores]].</p>
+<p>There's no single right budget for a salon; cost depends on the area, the service and local competition. We start each service with a tight radius and two or three creatives, then move budget to the ad that brings messages after a few days. Spreading budget across many services at once means none of them collects enough data. We show how to work a budget back from what an enquiry is worth in [[post:reklam-butcesi|how much to spend on Meta ads]]. For retailers with one or more branches, we cover a similar local setup in our [[post:magaza|guide to Facebook ads for retail stores]].</p>
 <h2>How can we help?</h2>
 <p>If you'd like to plan campaigns for your salon together, see our [[services|Meta ads management for beauty and wellness businesses]]. If you'd rather run the ads yourself, our [[training|live Meta ads training]] walks you through the setup on your own account with an instructor.</p>
 """,
@@ -1022,6 +1051,8 @@ POSTS = [
       ("Can beauty salon ads use before-and-after photos?", "Meta lists before-and-after weight loss images, close-ups of wrinkles and skin lightening among non-compliant examples. To lower the risk of rejection, show the treatment and the salon instead."),
       ("Can cosmetic procedure ads be shown to people under 18?", "No. Meta's Advertising Standards say ads for cosmetic procedures and weight loss products or services must be targeted to people 18 or older."),
       ("How wide should the location be for a salon ad?", "Most clients live or work near the salon. Meta allows a radius of 1 to 80 kilometres around an address; for a city salon we suggest starting with a few kilometres."),
+      ("Do hair salon and nail salon Facebook ads work the same way?", "The setup is the same: a messages objective, a tight radius around the salon and one service per ad. What changes is the content; a team and process video suits a hair salon, a carousel of designs suits nails, and the treatment steps suit skin care."),
+      ("Who should a beauty salon retarget on Facebook and Instagram?", "People who engaged with your Instagram account, messaged without booking, or visited your website are your warmest audiences. A separate ad reminding them of open slots or new prices is a good place to start."),
     ],
   },
 },
