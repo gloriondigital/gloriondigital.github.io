@@ -528,20 +528,31 @@ POSTS = [
 {
   "key": "reddedildi",
   "date": "2026-12-07",
+  "updated": "2026-12-14",
   "minutes": 7,
   "cat": ("Meta Reklamları", "Meta Ads"),
-  "related": ["gosterilmiyor", "guzellik", "one-cikar"],
+  "related": ["gosterilmiyor", "guzellik", "magaza"],
   "tr": {
     "slug": "meta-reklam-reddedildi",
     "title": "Meta reklamınız reddedildi mi? Sebepler ve ne yapmalı",
     "desc": "Facebook ve İnstagram reklamınız neden reddedildi? Ret gerekçesini nerede görürsünüz, reklamı nasıl düzeltirsiniz, ne zaman yeniden inceleme istemelisiniz?",
-    "answer": "Meta reklamınız reddedildiyse önce Reklam Yöneticisi'nde reklamın yanındaki ve Hesap Kalitesi ekranındaki ret gerekçesini okuyun. Gerekçe haklıysa görseli, metni, hedeflemeyi ya da açılış sayfasını politikaya uygun hâle getirip reklamı düzenleyin; kararın hatalı olduğunu düşünüyorsanız aynı ekrandan yeniden inceleme isteyin. Reddedilen reklamı aynen kopyalayıp yeniden yayınlamaya çalışmayın.",
+    "answer": "Meta reklamınız reddedildiyse önce Reklam Yöneticisi'nde reklamın yanındaki ve Hesap Kalitesi ekranındaki ret gerekçesini okuyun. Gerekçe haklıysa görseli, metni, hedeflemeyi ya da açılış sayfasını politikaya uygun hâle getirip reklamı düzenleyin; kararın hatalı olduğunu düşünüyorsanız aynı ekrandan yeniden inceleme isteyin. Reklam sebepsiz yere reddedilmiş gibi görünüyorsa sorun çoğu zaman gözden kaçan bir yerdedir: görselin üzerindeki yazı, açılış sayfası ya da hedefleme. Reddedilen reklamı aynen kopyalayıp yeniden yayınlamaya çalışmayın.",
     "body": """
 <p>“Reklamınız reddedildi” bildirimi, özellikle kampanyayı tam açmak üzereyken geldiğinde moral bozar. Çoğu zaman sebep, metindeki tek bir cümle, görseldeki bir detay ya da açılış sayfasındaki bir eksikliktir ve düzeltilebilir. Bu yazıda ret gerekçesini nasıl okuduğumuzu, en sık karşılaştığımız ret sebeplerini ve yeniden inceleme isteğini ne zaman gönderdiğimizi anlatıyoruz. Reklamınız reddedilmemiş ama yine de gösterim almıyorsa [[post:gosterilmiyor|reklamın aktif ama gösterilmemesinin 7 sebebine]] bakın.</p>
 <h2>Meta reklamları neden reddeder?</h2>
 <p>Her reklam yayına girmeden önce Meta'nın inceleme sisteminden geçer. İnceleme yalnızca görseli kapsamaz; reklam metni, hedefleme ve reklamın yönlendirdiği açılış sayfası da değerlendirilir (<a href="https://www.facebook.com/business/help/204798856225114" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Bunlardan biri <a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Meta Reklam Standartları</a>'na uymuyorsa reklam reddedilir ve hiç gösterilmez. Yani “görselim masum, neden reddedildi?” sorusunun cevabı çoğu zaman metinde ya da sitede saklıdır.</p>
 <h2>Ret gerekçesini nerede görürsünüz?</h2>
 <p>Reklam Yöneticisi'nde reddedilen reklamın Teslimat sütununda “Reddedildi” yazar; üzerine geldiğinizde ya da reklamı açtığınızda hangi politikaya takıldığı görünür. Aynı bilgiyi ve hesabınızdaki diğer kısıtlamaları Hesap Kalitesi ekranında topluca görebilirsiniz. Meta politika kararlarını nasıl uyguladığını ve itiraz yollarını ayrı bir sayfada açıklıyor (<a href="https://www.facebook.com/business/help/505720160452817" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>).</p>
+<h2>Reklamım sebepsiz yere neden reddedildi?</h2>
+<p>Bize gelen soruların önemli bir kısmı “Reklamımda hiçbir sorun yok, neden reddedildi?” sorusu. Deneyimimize göre bu durumda sebep neredeyse her zaman reklamın gözden kaçan bir parçasında çıkıyor. Meta yalnızca gördüğünüz görseli değil; metni, başlığı, hedeflemeyi ve açılış sayfasını da inceliyor. Sorunu bulmak için şu yerlere tek tek bakıyoruz:</p>
+<ul>
+<li><strong>Görselin üzerindeki yazı ve videonun içi:</strong> Görsel üzerine yazılmış bir slogan ya da videonun ortasındaki tek bir kare, ana metin kadar dikkate alınır.</li>
+<li><strong>Başlık ve açıklama alanları:</strong> Ana metni düzelttiğiniz hâlde başlıkta ya da açıklamada aynı ifade kalmış olabilir. Birden fazla metin seçeneği girdiyseniz hepsini kontrol edin.</li>
+<li><strong>Açılış sayfası:</strong> Reklam masum olsa bile yönlendirdiği sayfadaki bir ürün, iddia ya da çalışmayan bir link reddi tetikleyebilir.</li>
+<li><strong>Hedefleme:</strong> Sektörünüzde yaş ya da özel reklam kategorisi kuralı varsa sorun reklamın içeriğinde değil, kitle ayarındadır.</li>
+<li><strong>İndirim ve fiyat ifadeleri:</strong> “Garantili”, “en ucuz” ya da gerçekte uygulanmamış bir eski fiyat hem Meta'da hem mevzuat karşısında risklidir.</li>
+</ul>
+<p>Bunların hepsini kontrol ettiğiniz hâlde reklamın politikaya uyduğundan eminseniz karar hatalı olabilir; bu durumda reklamı değiştirmeden yeniden inceleme isteyin. Aşağıdaki tablo, en sık karşılaştığımız ret sebeplerini özetliyor.</p>
 <h2>En sık gördüğümüz ret sebepleri nelerdir?</h2>
 <table>
 <thead><tr><th>Sebep</th><th>Örnek</th><th>Ne yapmalı?</th></tr></thead>
@@ -562,8 +573,8 @@ POSTS = [
 <h3>4. Açılış sayfası</h3>
 <p>Link çalışmıyorsa, sayfa reklamda anlatılan ürünü içermiyorsa ya da sayfada politikaya aykırı bir içerik varsa reklam reddedilebilir. Reklamı göndermeden önce linki telefonda açıp sayfanın hızlı yüklendiğini ve reklamdaki teklifi gösterdiğini kontrol edin.</p>
 <h3>5. Türkiye'deki reklam mevzuatı</h3>
-<p>Meta'nın onayı, reklamın Türk mevzuatına uygun olduğu anlamına gelmez. Ticaret Bakanlığı, Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği'nde aldatıcı reklamlara karşı yapılan değişiklikleri duyurdu (<a href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-ticari-reklam-ve-haksiz-ticari-uygulamalar-yonetmeliginde-yapilan-degisikliklerle-tuketicilerin-aldatici-reklam-ve-ticari-uygulamalara-karsi-korunmasi-guclendiriliyor" target="_blank" rel="noopener">T.C. Ticaret Bakanlığı</a>). Kesin sonuç vaadi, gerçekte uygulanmamış bir “eski fiyat” ya da doğrulanamayan müşteri yorumu hem Meta'da hem mevzuat karşısında risk taşır.</p>
-<h2>Reddedilen reklam adım adım nasıl düzeltilir?</h2>
+<p>Meta'nın onayı, reklamın Türk mevzuatına uygun olduğu anlamına gelmez. Ticaret Bakanlığı, Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği'nde aldatıcı reklamlara karşı yapılan değişiklikleri duyurdu (<a href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-ticari-reklam-ve-haksiz-ticari-uygulamalar-yonetmeliginde-yapilan-degisikliklerle-tuketicilerin-aldatici-reklam-ve-ticari-uygulamalara-karsi-korunmasi-guclendiriliyor" target="_blank" rel="noopener">T.C. Ticaret Bakanlığı</a>). Kesin sonuç vaadi, gerçekte uygulanmamış bir “eski fiyat” ya da doğrulanamayan müşteri yorumu hem Meta'da hem mevzuat karşısında risk taşır. İndirim öncesi fiyatın nasıl gösterilmesi gerektiğini [[post:magaza|mağaza reklamlarında 2026 indirim kuralları]] başlığında anlattık.</p>
+<h2>Reddedilen reklamda sorun adım adım nasıl giderilir?</h2>
 <ol>
 <li><strong>Gerekçeyi okuyun.</strong> Reklam Yöneticisi'nde reklamı açın ya da Hesap Kalitesi ekranına gidin; hangi politikaya takıldığını not edin.</li>
 <li><strong>Politika sayfasını açın.</strong> Gerekçedeki politikayı Meta Reklam Standartları'nda bulun ve uygun ile uygun olmayan örneklere bakın.</li>
@@ -583,20 +594,31 @@ POSTS = [
       ("Meta reklamım neden reddedildi?", "En sık sebepler metnin kişisel bir özelliği ima etmesi, sağlık ve görünümle ilgili öncesi ve sonrası görseller, sektöre özel yaş kısıtlamalarına uyulmaması, çalışmayan ya da reklamla ilgisiz açılış sayfası ve abartılı vaatlerdir. Kesin gerekçe reklamın yanında ve Hesap Kalitesi ekranında yazar."),
       ("Reddedilen Facebook reklamı için nasıl itiraz edilir?", "Hesap Kalitesi ekranında reddedilen reklamı bulup yeniden inceleme isteyebilirsiniz. Bunu, reklamın politikaya uyduğundan ve kararın hatalı olduğundan eminseniz yapın; gerekçe haklıysa reklamı düzenlemek daha hızlıdır."),
       ("Reddedilen reklamı düzenlersem tekrar incelenir mi?", "Evet. Görsel, metin, hedefleme ya da link gibi bir değişiklik kaydedildiğinde reklam yeniden incelemeye girer. İnceleme sürerken reklamı tekrar tekrar düzenlemeyin."),
+      ("Reklamım sebepsiz yere reddedildi, ne yapmalıyım?", "Önce görselin üzerindeki yazıyı, başlık ve açıklama alanlarını, açılış sayfasını ve hedeflemeyi ret gerekçesindeki politikaya göre tek tek kontrol edin; sorun çoğu zaman bu gözden kaçan parçalardadır. Hepsi politikaya uygunsa reklamı değiştirmeden yeniden inceleme isteyin."),
       ("Reklam reddi hesabımı etkiler mi?", "Tek bir ret genellikle yalnızca o reklamı etkiler. Ancak politika ihlalleri tekrar ettiğinde Meta hesap düzeyinde kısıtlama uygulayabilir; bu yüzden reddedilen reklamı aynen kopyalayıp yeniden yüklemek yerine sorunu düzeltin."),
     ],
   },
   "en": {
     "slug": "facebook-ad-rejected",
-    "title": "Facebook ad rejected? Why it happens and how to fix it",
-    "desc": "Why was your Facebook or Instagram ad rejected? Where to find the reason, how to fix the ad, and when to request another review instead of editing it.",
-    "answer": "If your Meta ad was rejected, first read the reason shown next to the ad in Ads Manager and in Account Quality. If the reason is fair, bring the image, copy, targeting or landing page in line with the policy and edit the ad; if you believe the decision is wrong, request another review from the same screen. Don't duplicate the rejected ad and try again unchanged.",
+    "title": "Facebook ad rejected for no reason? Causes and fixes",
+    "desc": "Facebook ad rejected for no reason? Find the real cause in Ads Manager, troubleshoot copy, image, targeting and landing page, and know when to request a review.",
+    "answer": "If your Meta ad was rejected, first read the reason shown next to the ad in Ads Manager and in Account Quality. If the reason is fair, bring the image, copy, targeting or landing page in line with the policy and edit the ad; if you believe the decision is wrong, request another review from the same screen. When an ad seems rejected for no reason, the cause is usually a part you overlooked: text on the image, the landing page or the targeting. Don't duplicate the rejected ad and try again unchanged.",
     "body": """
 <p>An “Ad rejected” notification is frustrating, especially right before a launch. Most of the time the cause is one line of copy, one detail in the image or a gap on the landing page, and it can be fixed. Here's how we read a rejection, the reasons we see most often and when we request another review. If your ad wasn't rejected but still isn't getting impressions, see [[post:gosterilmiyor|7 reasons an active Meta ad isn't delivering]].</p>
 <h2>Why does Meta reject ads?</h2>
 <p>Every ad goes through Meta's review system before it runs. Review isn't limited to the image: the copy, the targeting and the landing page the ad sends people to are checked too (<a href="https://www.facebook.com/business/help/204798856225114" target="_blank" rel="noopener">Meta Business Help Center</a>). If any of them breaks the <a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Meta Advertising Standards</a>, the ad is rejected and won't run. So when the image looks harmless, the answer is often in the copy or on the website.</p>
 <h2>Where can you see the rejection reason?</h2>
 <p>In Ads Manager, a rejected ad shows “Rejected” in the Delivery column; hover over it or open the ad to see which policy it hit. Account Quality shows the same information, along with any other restrictions on your account. Meta explains how it enforces ad policies and how appeals work on a separate page (<a href="https://www.facebook.com/business/help/505720160452817" target="_blank" rel="noopener">Meta Business Help Center</a>).</p>
+<h2>Why was my Facebook ad rejected for no reason?</h2>
+<p>“There's nothing wrong with my ad, so why was it rejected?” is one of the questions we hear most. In our experience, the cause almost always turns up in a part of the ad that's easy to overlook. Meta doesn't only review the image you see; it also checks the copy, headline, targeting and landing page. To troubleshoot rejected ads, we go through these one by one:</p>
+<ul>
+<li><strong>Text on the image and inside the video:</strong> a slogan written on the image, or a single frame in the middle of a video, counts as much as the primary text.</li>
+<li><strong>Headline and description fields:</strong> you may have fixed the primary text while the same phrase is still in the headline or description. If you added several text options, check every one.</li>
+<li><strong>The landing page:</strong> even if the ad itself is fine, a product, claim or broken link on the page it sends people to can trigger a rejection.</li>
+<li><strong>Targeting:</strong> if your industry has age rules or a special ad category, the problem is in the audience settings, not the creative.</li>
+<li><strong>Price and discount wording:</strong> “guaranteed”, “cheapest” or an “original price” you never charged is a risk with Meta and with regulators.</li>
+</ul>
+<p>If you've checked all of these and you're confident the ad complies, the decision may simply be wrong; in that case, request another review without changing the ad. The table below sums up the rejection reasons we see most often.</p>
 <h2>What are the most common rejection reasons?</h2>
 <table>
 <thead><tr><th>Reason</th><th>Example</th><th>What to do</th></tr></thead>
@@ -617,8 +639,8 @@ POSTS = [
 <h3>4. The landing page</h3>
 <p>An ad can be rejected if the link is broken, the page doesn't feature what the ad promotes, or the page itself contains content that breaks policy. Before submitting, open the link on your phone and check that it loads quickly and shows the offer from the ad.</p>
 <h3>5. Local advertising law</h3>
-<p>Approval by Meta doesn't mean an ad complies with local law. In Turkey, for example, the Ministry of Trade has announced amendments to the Commercial Advertising and Unfair Commercial Practices Regulation aimed at misleading ads (<a href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-ticari-reklam-ve-haksiz-ticari-uygulamalar-yonetmeliginde-yapilan-degisikliklerle-tuketicilerin-aldatici-reklam-ve-ticari-uygulamalara-karsi-korunmasi-guclendiriliyor" target="_blank" rel="noopener">Turkish Ministry of Trade</a>). Guaranteed results, an “original price” that was never charged or unverifiable reviews are a risk both with Meta and with regulators.</p>
-<h2>How do you fix a rejected ad, step by step?</h2>
+<p>Approval by Meta doesn't mean an ad complies with local law. In Turkey, for example, the Ministry of Trade has announced amendments to the Commercial Advertising and Unfair Commercial Practices Regulation aimed at misleading ads (<a href="https://ticaret.gov.tr/haberler/ticaret-bakanligi-tarafindan-ticari-reklam-ve-haksiz-ticari-uygulamalar-yonetmeliginde-yapilan-degisikliklerle-tuketicilerin-aldatici-reklam-ve-ticari-uygulamalara-karsi-korunmasi-guclendiriliyor" target="_blank" rel="noopener">Turkish Ministry of Trade</a>). Guaranteed results, an “original price” that was never charged or unverifiable reviews are a risk both with Meta and with regulators. We explain how reference prices must be shown in Turkey since August 2026 in our [[post:magaza|guide to Facebook ads for retail stores]].</p>
+<h2>How do you troubleshoot and fix a rejected ad, step by step?</h2>
 <ol>
 <li><strong>Read the reason.</strong> Open the ad in Ads Manager or go to Account Quality and note which policy it hit.</li>
 <li><strong>Open the policy page.</strong> Find that policy in the Meta Advertising Standards and look at the compliant and non-compliant examples.</li>
@@ -638,6 +660,7 @@ POSTS = [
       ("Why was my Meta ad rejected?", "The most common reasons are copy that implies a personal attribute, before-and-after images for health or appearance, ignoring industry age restrictions, a broken or unrelated landing page and exaggerated claims. The exact reason is shown next to the ad and in Account Quality."),
       ("How do I appeal a rejected Facebook ad?", "Find the rejected ad in Account Quality and request another review. Do this when you're confident the ad complies and the decision was wrong; if the reason is fair, editing the ad is faster."),
       ("If I edit a rejected ad, is it reviewed again?", "Yes. Saving a change to the image, copy, targeting or link sends the ad back into review. Avoid editing it repeatedly while it's in review."),
+      ("Why was my Facebook ad rejected for no reason?", "Usually the reason is in a part that's easy to miss: text on the image, the headline or description fields, the landing page or the targeting. Check each against the policy named in the rejection; if everything complies, request another review without changing the ad."),
       ("Can an ad rejection affect my account?", "A single rejection usually affects only that ad. But Meta can restrict an account when policy violations repeat, so fix the problem instead of re-uploading the same ad."),
     ],
   },

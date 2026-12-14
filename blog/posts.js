@@ -78,8 +78,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/facebook-ad-rejected/",
-   "title": "Facebook ad rejected? Why it happens and how to fix it",
-   "excerpt": "Why was your Facebook or Instagram ad rejected? Where to find the reason, how to fix the ad, and when to request another review instead of editing it.",
+   "title": "Facebook ad rejected for no reason? Causes and fixes",
+   "excerpt": "Facebook ad rejected for no reason? Find the real cause in Ads Manager, troubleshoot copy, image, targeting and landing page, and know when to request a review.",
    "tag": "Meta Ads",
    "date": "December 7, 2026"
   },
