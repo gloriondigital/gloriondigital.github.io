@@ -156,19 +156,19 @@ const POSTS = [
  {
   "tr": {
    "url": "/blog/emlak-reklami-nasil-yapilir/",
-   "title": "Emlak reklamı nasıl yapılır? Meta'da adım adım rehber",
-   "excerpt": "Emlak reklamı nasıl yapılır? Meta'da gayrimenkul reklamı için kampanya hedefi, konum, Özel Reklam Kategorisi, yetki belgesi numarası ve form kurulumu.",
+   "title": "Emlak reklamları nasıl yapılır? Örneklerle Meta rehberi",
+   "excerpt": "Emlak reklamları nasıl yapılır? Facebook ve İnstagram'da hedef kitle, kampanya kurulumu, örnek reklam metinleri ve 2026 EİDS sosyal medya ilan kuralları.",
    "tag": "Gayrimenkul",
    "date": "30 Kasım 2026"
   },
   "en": {
    "url": "/en/blog/real-estate-facebook-ads/",
-   "title": "Real estate Facebook ads: a step-by-step Meta guide",
-   "excerpt": "How to run real estate ads on Facebook and Instagram: the right objective, location, the Housing special ad category, lead forms and listing rules in Turkey.",
+   "title": "Facebook ads for real estate: targeting, setup, examples",
+   "excerpt": "How to run Facebook ads for real estate: targeting by property type, campaign setup, ad copy examples, the Housing ad category and Turkey's 2026 rules.",
    "tag": "Real Estate",
    "date": "November 30, 2026"
   },
-  "minutes": 6
+  "minutes": 8
  },
  {
   "tr": {
