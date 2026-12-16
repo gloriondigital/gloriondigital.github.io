@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/meta-reklam-ajansi-nasil-secilir/",
+   "title": "Meta reklam ajansı nasıl seçilir? Sormanız gereken 9 soru",
+   "excerpt": "Meta reklam ajansı nasıl seçilir? Hesap sahipliği, erişim, ölçüm, raporlama ve ücret için sormanız gereken 9 soru, uyarı işaretleri ve ajans-eğitim farkı.",
+   "tag": "Başlangıç",
+   "date": "16 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/how-to-choose-a-facebook-ads-agency/",
+   "title": "How to choose a Facebook ads agency: 9 questions to ask",
+   "excerpt": "How to choose a Facebook ads agency: 9 questions on account ownership, access, tracking, reports and fees, plus what retargeting services should include.",
+   "tag": "Basics",
+   "date": "December 16, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/meta-reklam-butcesi-ne-kadar-olmali/",
    "title": "Meta reklam bütçesi ne kadar olmalı? Hesaplama rehberi",
    "excerpt": "Meta reklam bütçesi ne kadar olmalı? Günlük ve toplam bütçe farkı, bir sonucun değerinden bütçe hesabı, öğrenme aşaması ve bütçeyi artırmanın doğru zamanı.",

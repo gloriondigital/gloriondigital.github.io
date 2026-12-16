@@ -13,11 +13,143 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "ajans-secimi",
+  "date": "2026-12-16",
+  "minutes": 7,
+  "cat": ("Başlangıç", "Basics"),
+  "related": ["reklam-butcesi", "one-cikar", "yeniden-hedefleme"],
+  "tr": {
+    "slug": "meta-reklam-ajansi-nasil-secilir",
+    "title": "Meta reklam ajansı nasıl seçilir? Sormanız gereken 9 soru",
+    "desc": "Meta reklam ajansı nasıl seçilir? Hesap sahipliği, erişim, ölçüm, raporlama ve ücret için sormanız gereken 9 soru, uyarı işaretleri ve ajans-eğitim farkı.",
+    "answer": "Meta reklam ajansı seçerken önce reklam hesabının ve pikselin kimin adına olacağını, hangi sonucun nasıl ölçüleceğini ve ücretin reklam bütçesinden ayrı gösterilip gösterilmediğini sorun. İyi bir ajans şifrenizi istemeden iş ortağı erişimiyle çalışır, harcamayı ve sonuç maliyetini açıkça raporlar ve kesin satış garantisi vermez.",
+    "body": """
+<p>Facebook ve İnstagram reklamlarını bir ajansa bırakmak istiyorsunuz ama teklifler birbirine benziyor: herkes “uzman ekip” ve “yüksek dönüşüm” diyor. Baştan söyleyelim: biz de bir Meta reklam ajansıyız, yani bu konuda tarafsız değiliz. Bu yüzden aşağıda “bizi seçin” demek yerine, bize de başka bir ajansa da sorabileceğiniz soruları ve doğru cevabın nasıl görünmesi gerektiğini yazdık.</p>
+<h2>Meta reklam ajansı ne iş yapar?</h2>
+<p>Bir Meta reklam ajansı; kampanya hedefini ve kitleyi belirler, reklam metni ile görsellerin yönünü çizer, piksel ve dönüşüm ölçümünü kurar, kampanyaları yayına alır, sonuçlara göre düzenler ve raporlar. Teklifleri karşılaştırırken bu işlerden hangilerinin dahil olduğuna tek tek bakın. Bazı teklifler yalnızca reklamı yayına almayı kapsar; görsel üretimi, ölçüm kurulumu ya da açılış sayfası ayrı ücretlendirilebilir.</p>
+<h2>Ajansa sormanız gereken 9 soru nedir?</h2>
+<ol>
+<li><strong>Reklam hesabı kimin adına olacak?</strong> Doğru cevap: sizin. Reklam hesabı, piksel ve kitleler sizin işletme portföyünüzde durmalı; ajans bunlara erişmeli.</li>
+<li><strong>Hesabıma nasıl erişeceksiniz?</strong> Şifre istenmesi bir uyarı işaretidir. Meta'nın bunun için iş ortağı erişimi var; ayrıntısı aşağıda.</li>
+<li><strong>Hangi sonuç için çalışacağız?</strong> Cevap “daha çok görünürlük” değil; mesaj, form, randevu ya da satış gibi sayılabilir bir sonuç olmalı.</li>
+<li><strong>Bu sonucu nasıl ölçeceksiniz?</strong> İnternet sitesinden satış yapıyorsanız cevapta pikselin ve [[post:donusum-api|Meta Dönüşüm API kurulumunun]] geçmesini bekleyin.</li>
+<li><strong>Raporda neleri göreceğim?</strong> En azından harcama, sonuç sayısı ve sonuç başına maliyet. Yalnızca gösterim ve beğeni içeren bir rapor, reklamın işe yarayıp yaramadığını söylemez.</li>
+<li><strong>Hizmet ücreti ile reklam bütçesi ayrı mı?</strong> Teklifte ikisi ayrı satırlarda olmalı. Meta'ya giden tutarı kendi hesabınızda görebilmelisiniz.</li>
+<li><strong>Reklam metnini ve görselleri kim hazırlayacak?</strong> Sizden ne bekleneceğini ve yayından önce onayınızın alınıp alınmayacağını netleştirin.</li>
+<li><strong>Hesabımla kim ilgilenecek?</strong> Satış görüşmesini yapan kişiyle hesabı yöneten kişi farklı olabilir. Sorularınıza kimin, ne kadar sürede döneceğini öğrenin.</li>
+<li><strong>Ayrılırsak ne olur?</strong> Sözleşme süresini, fesih koşulunu ve reklamların, kitlelerin, verilerin sizde kalıp kalmayacağını yazılı görün.</li>
+</ol>
+<h2>Reklam hesabına ajans erişimi nasıl verilir?</h2>
+<p>Meta'nın geliştirici dokümanı iki durumu ayırır: bir işletme bir varlığın ya sahibidir ya da ona ajans olarak erişir; ajans, başka bir işletmeye ait varlıkları yönetebilen işletmedir (<a href="https://developers.facebook.com/docs/business-management-apis/business-asset-management/" target="_blank" rel="noopener">Meta for Developers</a>). Yani ajansın reklamlarınızı yönetebilmesi için hesabın sahibi olması gerekmez.</p>
+<p>Uygulamada ajansı işletme portföyünüze iş ortağı olarak ekler ve yalnızca gereken varlıkları paylaşırsınız: reklam hesabı, sayfa, piksel ve varsa katalog (<a href="https://www.facebook.com/business/help/1717412048538897" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Erişim görev bazında verilir; örneğin reklam verme ve sonuçları inceleme yetkileri ayrı ayrı tanımlanabilir. Aynı dokümantasyona göre yalnızca ajans olarak erişen bir işletme, o varlığı başkasına açamaz ve ajans erişimi sonradan kaldırılabilir (<a href="https://developers.facebook.com/docs/business-management-apis/business-asset-management/guides/business-to-business" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>Hesap ajansın portföyünde açılırsa ilişki bittiğinde geçmiş veriler, kitleler ve piksel için ajansa bağlı kalırsınız. Bu yüzden sahiplik konusunu ilk gün netleştirin.</p>
+<h2>Ajans teklifinde hangi maliyetler olmalı?</h2>
+<p>Teklifleri yalnızca aylık ücrete göre karşılaştırmayın. Şu kalemleri ayrı ayrı isteyin:</p>
+<table>
+<thead><tr><th>Kalem</th><th>Kime ödenir?</th><th>Ne sormalısınız?</th></tr></thead>
+<tbody>
+<tr><td>Reklam bütçesi</td><td>Meta'ya</td><td>Harcamayı kendi hesabımda görebilecek miyim?</td></tr>
+<tr><td>Konum ücreti</td><td>Meta'ya</td><td>Teklifteki bütçeye dahil mi, üzerine mi eklenecek?</td></tr>
+<tr><td>Yönetim ücreti</td><td>Ajansa</td><td>Sabit mi, bütçenin yüzdesi mi? Neleri kapsıyor?</td></tr>
+<tr><td>Kurulum ve kreatif</td><td>Ajansa</td><td>Tek seferlik mi, her ay mı? Kaç görsel ya da video dahil?</td></tr>
+</tbody>
+</table>
+<p>Konum ücreti 2026'nın yeni kalemi: Meta, bazı ülkelerdeki kişilere gösterilen reklamlar için kampanya bütçesinden ayrı bir ücret yansıtıyor (<a href="https://www.facebook.com/business/help/1238737454289085" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi: konum ücretleri</a>). Habere göre Meta, reklamverenlere gönderdiği e-postada Türkiye'de gösterilen reklamlar için bu oranın 1 Ocak 2027'den itibaren %5'ten %2,5'e ineceğini bildirdi (<a href="https://n24.com.tr/sektorel/meta-turkiyede-reklam-konum-ucretini-yariya-indiriyor" target="_blank" rel="noopener">N24</a>). Ocak ve sonrası için teklif alıyorsanız hesabın yeni orana göre yapıldığını kontrol edin. Bütçenin kendisini nasıl belirleyeceğinizi [[post:reklam-butcesi|Meta reklam bütçesi hesaplama rehberimizde]] anlattık.</p>
+<h2>Meta Business Partner rozeti şart mı?</h2>
+<p>Meta, Business Partner programındaki şirketleri işletmelerin büyümesine yardımcı olan firmalar olarak tanıtıyor ve koşulları sağlayanlara rozet veriyor; uygunluk kriterleri çözüm türüne göre değişiyor (<a href="https://www.facebook.com/business/marketing-partners" target="_blank" rel="noopener">Meta for Business</a>). Rozet olumlu bir işarettir ama tek başına sizin sektörünüzde iyi iş çıkarılacağı anlamına gelmez; olmaması da ajansın yetersiz olduğunu göstermez. Yukarıdaki dokuz sorunun cevabı daha belirleyicidir.</p>
+<h2>Hangi vaatler uyarı işaretidir?</h2>
+<ul>
+<li><strong>Kesin satış ya da getiri garantisi:</strong> Sonuç; teklifinize, fiyatınıza, rekabete ve mesajlara dönüş hızınıza da bağlıdır. Bunu kimse önceden garanti edemez.</li>
+<li><strong>Hesabınızı görmeden verilen reçete:</strong> Mevcut kampanyalara bakmadan “bütçeyi ikiye katlayın” diyen bir teklif tahmine dayanır.</li>
+<li><strong>Bağlamı olmayan ekran görüntüleri:</strong> Hangi dönem, hangi bütçe ve hangi sektör olduğu bilinmeyen sonuçlar karşılaştırma için yeterli değildir.</li>
+<li><strong>Yalnızca gönderi öne çıkarma:</strong> Aylık yönetim ücreti ödüyorsanız işin ne kadarının Reklam Yöneticisi'nde yapıldığını sorun. Aradaki farkı [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi karşılaştırmamızda]] bulabilirsiniz.</li>
+</ul>
+<h2>Ajansla mı çalışmalı, reklamı kendiniz mi yönetmelisiniz?</h2>
+<p>Reklama her hafta düzenli zaman ayıramıyorsanız, ölçüm kurulumu gözünüzü korkutuyorsa ya da birden fazla kampanyayı birlikte yürütmeniz gerekiyorsa ajans mantıklıdır. Bütçeniz küçükse, tek bir hizmeti tanıtıyorsanız ve öğrenmeye vaktiniz varsa yönetim ücretini öğrenmeye ayırmak daha doğru olabilir. [[training|Canlı Meta reklam eğitimimizde]] 10 kişilik sınıfta kendi reklam hesabınız üzerinde çalışıyorsunuz; temel bilgiye sahip olmak, ileride bir ajansla çalışırken raporu okumanızı da kolaylaştırır.</p>
+<h2>Karar vermeden önce ne yapmalısınız?</h2>
+<p>İki ya da üç ajansa aynı dokuz soruyu sorun, cevapları yan yana yazın ve teklifin kapsamını yazılı isteyin. Bize de sorabilirsiniz: [[services|Meta reklam yönetimi hizmetimizin]] kapsamı açık, ilk ön görüşme ücretsiz. Görüşmede hesabınızı inceleyip ajansa mı eğitime mi ihtiyacınız olduğunu birlikte konuşuruz.</p>
+""",
+    "faq": [
+      ("Reklam ajansına Facebook şifremi vermeli miyim?", "Hayır. Ajansı Meta işletme portföyünüze iş ortağı olarak ekleyip yalnızca gereken varlıkları paylaşabilirsiniz. Böylece şifreniz sizde kalır ve erişimi istediğinizde kaldırabilirsiniz."),
+      ("Reklam hesabı ajansın mı, benim mi olmalı?", "Sizin olmalı. Ajansın reklamlarınızı yönetmesi için hesabın sahibi olması gerekmez; iş ortağı erişimi yeterlidir. Böylece ajans değişse bile geçmiş veriler, kitleler ve piksel sizde kalır."),
+      ("Meta reklam ajansı ücreti nasıl belirlenir?", "Ajanslar genellikle sabit aylık ücret, reklam bütçesinin yüzdesi ya da ikisinin birleşimiyle çalışır. Karşılaştırırken yönetim ücretini, reklam bütçesini, Meta'nın konum ücretini ve kreatif maliyetini ayrı satırlarda isteyin."),
+      ("Ajans satış garantisi verebilir mi?", "Kesin satış garantisi gerçekçi değildir; sonuç teklifinize, fiyatınıza, rekabete ve taleplere dönüş hızınıza da bağlıdır. Ajans size sonucu değil, yapılacak işi, ölçüm yöntemini ve raporlamayı taahhüt edebilir."),
+    ],
+  },
+  "en": {
+    "slug": "how-to-choose-a-facebook-ads-agency",
+    "title": "How to choose a Facebook ads agency: 9 questions to ask",
+    "desc": "How to choose a Facebook ads agency: 9 questions on account ownership, access, tracking, reports and fees, plus what retargeting services should include.",
+    "answer": "To choose a Facebook ads agency, start with three questions: who owns the ad account and pixel, which result will be measured and how, and whether the fee is shown separately from ad spend. A good agency works through partner access instead of your password, reports spend and cost per result openly, and never guarantees sales.",
+    "body": """
+<p>Most Facebook ads agencies sound the same on a sales call: expert team, data-driven, great results. Full disclosure: we're a Meta ads agency too, so we aren't neutral here. Instead of telling you to pick us, we've listed the questions you can put to any agency, ours included, and what a good answer sounds like.</p>
+<h2>What does a Facebook ads agency actually do?</h2>
+<p>A Facebook ads agency (or Meta ads agency, since the same campaigns run on Instagram) sets the campaign objective and audience, directs copy and creative, sets up the pixel and conversion tracking, launches and adjusts campaigns, and reports on results. Check which of these each quote includes. Some cover only launching ads, with creative, tracking or landing pages billed on top.</p>
+<h2>Which 9 questions should you ask before hiring one?</h2>
+<ol>
+<li><strong>Who will own the ad account?</strong> You should. The ad account, pixel and audiences belong in your business portfolio, with the agency given access.</li>
+<li><strong>How will you access my account?</strong> Being asked for your password is a red flag. Meta has partner access for this, covered below.</li>
+<li><strong>Which result are we working toward?</strong> Not “more visibility” but something you can count: messages, leads, bookings or sales.</li>
+<li><strong>How will you measure it?</strong> If you sell online, expect to hear about the pixel and the [[post:donusum-api|Meta Conversions API]].</li>
+<li><strong>What will I see in the report?</strong> At minimum spend, number of results and cost per result. Impressions and likes alone don't tell you whether the ads work.</li>
+<li><strong>Is your fee separate from ad spend?</strong> They should be separate lines, and you should be able to see what goes to Meta in your own account.</li>
+<li><strong>Who makes the ads?</strong> Agree on what you need to supply and whether you approve ads before they go live.</li>
+<li><strong>Who will run my account day to day?</strong> It may not be the person on the sales call. Ask who answers your questions and how quickly.</li>
+<li><strong>What happens if we part ways?</strong> Get the contract length, notice terms and what you keep in writing.</li>
+</ol>
+<h2>How do you give an agency access to your Facebook ad account?</h2>
+<p>Meta's developer documentation separates two relationships: a business either owns an asset or accesses it as an agency, meaning a business that can manage assets owned by another business (<a href="https://developers.facebook.com/docs/business-management-apis/business-asset-management/" target="_blank" rel="noopener">Meta for Developers</a>). So an agency doesn't need to own your account to run your ads.</p>
+<p>In practice you add the agency to your business portfolio as a partner and share only what it needs: the ad account, Page, pixel and, for a store, the catalog (<a href="https://www.facebook.com/business/help/1717412048538897" target="_blank" rel="noopener">Meta Business Help Center</a>). Access is granted by task, so advertising and analyzing can be assigned separately. The same documentation says a business with agency access only can't pass that asset on to others, and that agency access can be removed (<a href="https://developers.facebook.com/docs/business-management-apis/business-asset-management/guides/business-to-business" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>If the account is opened inside the agency's portfolio instead, you depend on them for your history, audiences and pixel once the relationship ends. Settle this on day one.</p>
+<h2>What should Facebook retargeting services include?</h2>
+<p>Some agencies sell retargeting as a separate service. Whether it's separate or part of full management, ask for these four things:</p>
+<ul>
+<li><strong>Working events:</strong> product views, add-to-carts and purchases reaching Meta correctly. Without them the audiences won't build.</li>
+<li><strong>Audiences in your account:</strong> website visitors, people who engaged with your profile, and past customers, with clear time windows.</li>
+<li><strong>Exclusions:</strong> recent buyers shouldn't keep seeing an ad for what they just bought.</li>
+<li><strong>Different creative:</strong> a second ad needs a new reason to act, not a repeat of the first.</li>
+</ul>
+<p>If your site gets little traffic, be wary of a retargeting-only package: the audience may be too small to deliver. Our guide to [[post:yeniden-hedefleme|setting up Facebook retargeting ads]] shows the setup step by step, so you can judge what you're being quoted for.</p>
+<h2>Which costs should the quote show?</h2>
+<table>
+<thead><tr><th>Cost</th><th>Paid to</th><th>What to ask</th></tr></thead>
+<tbody>
+<tr><td>Ad spend</td><td>Meta</td><td>Can I see it in my own account?</td></tr>
+<tr><td>Location fee</td><td>Meta</td><td>Is it inside the quoted budget or added on top?</td></tr>
+<tr><td>Management fee</td><td>Agency</td><td>Flat or a percentage of spend? What does it cover?</td></tr>
+<tr><td>Setup and creative</td><td>Agency</td><td>One-off or monthly? How many images or videos?</td></tr>
+</tbody>
+</table>
+<p>Location fees are new in 2026: Meta adds a charge, separate from the campaign budget, for ads shown to people in certain countries (<a href="https://www.facebook.com/business/help/1238737454289085" target="_blank" rel="noopener">Meta Business Help Center: location fees</a>). If you advertise in Türkiye, Meta has reportedly emailed advertisers to say the rate there drops from 5% to 2.5% on January 1, 2027 (<a href="https://n24.com.tr/sektorel/meta-turkiyede-reklam-konum-ucretini-yariya-indiriyor" target="_blank" rel="noopener">N24, in Turkish</a>). For the spend itself, see [[post:reklam-butcesi|how much to spend on Meta ads]].</p>
+<h2>Does the agency need a Meta Business Partner badge?</h2>
+<p>Meta gives a Business Partner badge to companies that qualify, with criteria that vary by solution type (<a href="https://www.facebook.com/business/marketing-partners" target="_blank" rel="noopener">Meta for Business</a>). It's a good sign, but it doesn't prove fit for your industry, and not having one doesn't make an agency weak. The answers to the nine questions tell you more.</p>
+<h2>What are the red flags?</h2>
+<ul>
+<li><strong>Guaranteed sales or returns:</strong> results also depend on your offer, price, competition and how fast you reply.</li>
+<li><strong>Advice before looking at your account:</strong> “double the budget” without seeing your campaigns is a guess.</li>
+<li><strong>Screenshots without context:</strong> a result means little without the period, budget and industry.</li>
+<li><strong>A monthly fee for boosted posts:</strong> ask how much of the work happens in Ads Manager. Here's [[post:one-cikar|how Boost and Ads Manager differ]].</li>
+</ul>
+<h2>Should you hire an agency or run the ads yourself?</h2>
+<p>An agency makes sense if you can't give ads regular time each week, if tracking setup is holding you back, or if you need several campaigns running together. If your budget is small, you promote one service and you have time to learn, that fee may be better spent on learning. In our [[training|live Meta ads training]] you work on your own ad account in a class of 10, and knowing the basics also helps you read an agency's report later.</p>
+<h2>What should you do before you decide?</h2>
+<p>Put the same nine questions to two or three agencies, compare the answers side by side and get the scope in writing. You're welcome to ask us too: see what our [[services|Meta ads management service]] covers. The first consultation is free, and we'll talk through whether you need an agency or training.</p>
+""",
+    "faq": [
+      ("Should I give a Facebook ads agency my password?", "No. Add the agency to your Meta business portfolio as a partner and share only the assets it needs. Your password stays with you and you can remove access later."),
+      ("Who should own the Facebook ad account, me or the agency?", "You. An agency only needs partner access to run your ads. If you own the account, your history, audiences and pixel stay with you when you change agencies."),
+      ("How do Facebook ads agencies charge?", "Usually a flat monthly fee, a percentage of ad spend, or a mix of both. Ask for the management fee, ad spend, Meta's location fee and creative costs as separate lines."),
+      ("Do I need a separate Facebook retargeting agency?", "Usually not. Retargeting relies on the same pixel, audiences and ad account as your other campaigns, so it tends to work best when one team manages both."),
+      ("Can an agency guarantee sales from Facebook ads?", "Not realistically. Results also depend on your offer, price, competition and reply speed. An agency can commit to the work, the tracking and the reporting."),
+    ],
+  },
+},
+{
   "key": "reklam-butcesi",
   "date": "2026-12-11",
   "minutes": 7,
   "cat": ("Başlangıç", "Basics"),
-  "related": ["gosterilmiyor", "one-cikar", "mesaj-gelmiyor"],
+  "related": ["ajans-secimi", "gosterilmiyor", "one-cikar"],
   "tr": {
     "slug": "meta-reklam-butcesi-ne-kadar-olmali",
     "title": "Meta reklam bütçesi ne kadar olmalı? Hesaplama rehberi",
@@ -65,7 +197,7 @@ POSTS = [
 <li>Sorunu bütçede aramak; oysa reklam gösterim alıp mesaj getirmiyorsa sebep çoğu zaman kurgudadır. Bu durumu [[post:mesaj-gelmiyor|gösterim alıp mesaj getirmeyen reklamlar]] yazımızda ele aldık.</li>
 </ul>
 <h2>Bütçenizi birlikte planlayalım mı?</h2>
-<p>Sektörünüze ve hedefinize göre test bütçesini, kampanya yapısını ve ölçümü sizin için kurmamızı isterseniz [[services|Meta reklam yönetimi hizmetimize]] göz atın. Bütçe kararlarını kendi hesabınızda kendiniz vermeyi öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] bu hesabı eğitmenle birlikte adım adım yapıyoruz.</p>
+<p>Sektörünüze ve hedefinize göre test bütçesini, kampanya yapısını ve ölçümü sizin için kurmamızı isterseniz [[services|Meta reklam yönetimi hizmetimize]] göz atın. Yönetim ücreti ile reklam bütçesini ayırmak gibi konuları [[post:ajans-secimi|Meta reklam ajansı nasıl seçilir rehberimizde]] anlattık. Bütçe kararlarını kendi hesabınızda kendiniz vermeyi öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] bu hesabı eğitmenle birlikte adım adım yapıyoruz.</p>
 """,
     "faq": [
       ("Meta reklamı için minimum bütçe ne kadar?", "Meta'da tüm işletmeler için geçerli tek bir anlamlı minimum yoktur; asıl soru bütçenin seçtiğiniz sonuç için yeterli olup olmadığıdır. Bütçe yetersizse Reklam Yöneticisi'nde “Bütçe çok düşük” uyarısı görebilirsiniz."),
@@ -121,7 +253,7 @@ POSTS = [
 <li>Blaming the budget when the setup is the problem: if the ad gets impressions but no messages, see [[post:mesaj-gelmiyor|why your Meta ad gets impressions but no messages]].</li>
 </ul>
 <h2>Want help planning your budget?</h2>
-<p>If you'd like us to set up the test budget, campaign structure and tracking for your industry and goal, take a look at our [[services|Meta ad management services]]. If you'd rather learn to make these budget calls yourself, we work through them with you on your own account in our [[training|live Meta ads training]].</p>
+<p>If you'd like us to set up the test budget, campaign structure and tracking for your industry and goal, take a look at our [[services|Meta ad management services]]. To compare agency fees and scope, read [[post:ajans-secimi|how to choose a Facebook ads agency]]. If you'd rather learn to make these budget calls yourself, we work through them with you on your own account in our [[training|live Meta ads training]].</p>
 """,
     "faq": [
       ("What's the minimum budget for Meta ads?", "There's no single meaningful minimum that fits every business; the real question is whether the budget is enough for the result you chose. If it isn't, Ads Manager may show a “Budget too low” warning."),
@@ -844,7 +976,7 @@ POSTS = [
 <li><strong>Sorun teklifte ya da sitede:</strong> Gösterim olduğu hâlde mesaj ya da satış gelmiyorsa [[post:mesaj-gelmiyor|gösterim alıp sonuç getirmeyen reklamların sebeplerine]] bakın.</li>
 </ul>
 <h2>Nasıl destek alabilirsiniz?</h2>
-<p>Piksel, Dönüşüm API, katalog ve yeniden hedefleme kurulumunu reklam yönetimiyle birlikte ele aldığımız [[services|e-ticaret büyüme hizmetimize]] bakabilirsiniz. Kitleleri kendiniz kurmayı öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kendi reklam hesabınız üzerinde birlikte çalışıyoruz.</p>
+<p>Piksel, Dönüşüm API, katalog ve yeniden hedefleme kurulumunu reklam yönetimiyle birlikte ele aldığımız [[services|e-ticaret büyüme hizmetimize]] bakabilirsiniz. Teklifleri karşılaştırıyorsanız [[post:ajans-secimi|Meta reklam ajansı seçerken sorulacak 9 soru]] işinizi kolaylaştırır. Kitleleri kendiniz kurmayı öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kendi reklam hesabınız üzerinde birlikte çalışıyoruz.</p>
 """,
     "faq": [
       ("Yeniden hedefleme için piksel şart mı?", "Site ziyaretçilerine yeniden reklam göstermek için evet, sitenizde Meta Pikseli kurulu olmalıdır. İnstagram, Facebook sayfası, form ve müşteri listesi kitleleri için piksel gerekmez."),
@@ -898,7 +1030,7 @@ POSTS = [
 <li><strong>The problem is the offer or the site:</strong> if you get impressions but no messages or sales, work through [[post:mesaj-gelmiyor|why an ad gets impressions but no results]].</li>
 </ul>
 <h2>How can we help?</h2>
-<p>Our [[services|e-commerce growth service]] covers Pixel, Conversions API, catalog and retargeting setup together with ad management. If you'd rather build audiences yourself, our [[training|live Meta ads training]] works through it on your own ad account.</p>
+<p>Our [[services|e-commerce growth service]] covers Pixel, Conversions API, catalog and retargeting setup together with ad management. Comparing providers? See [[post:ajans-secimi|what a Facebook retargeting agency should include]]. If you'd rather build audiences yourself, our [[training|live Meta ads training]] works through it on your own ad account.</p>
 """,
     "faq": [
       ("Do I need the Pixel for retargeting?", "To retarget website visitors, yes: the Meta Pixel must be installed on your site. Instagram, Facebook Page, lead form and customer list audiences don't need the Pixel."),
