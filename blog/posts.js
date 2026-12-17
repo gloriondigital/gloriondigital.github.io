@@ -202,7 +202,7 @@ const POSTS = [
    "tag": "Preschools",
    "date": "November 29, 2026"
   },
-  "minutes": 6
+  "minutes": 8
  },
  {
   "tr": {
