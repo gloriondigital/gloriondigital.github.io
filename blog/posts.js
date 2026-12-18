@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/meta-reklam-hesabi-kisitlandi/",
+   "title": "Meta reklam hesabı kısıtlandı mı? Sebepler ve itiraz",
+   "excerpt": "Meta reklam hesabınız kısıtlandı ya da devre dışı mı kaldı? Kısıtlamanın sebebini nerede görürsünüz, nasıl itiraz edersiniz, beklerken neleri yapmamalısınız?",
+   "tag": "Meta Reklamları",
+   "date": "18 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/facebook-ad-account-restricted/",
+   "title": "Facebook ad account restricted or disabled? What to do",
+   "excerpt": "Facebook ad account restricted or disabled? Where to find the reason, how to request a review in Account Quality, and what not to do while you wait for Meta.",
+   "tag": "Meta Ads",
+   "date": "December 18, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/meta-reklam-ajansi-nasil-secilir/",
    "title": "Meta reklam ajansı nasıl seçilir? Sormanız gereken 9 soru",
    "excerpt": "Meta reklam ajansı nasıl seçilir? Hesap sahipliği, erişim, ölçüm, raporlama ve ücret için sormanız gereken 9 soru, uyarı işaretleri ve ajans-eğitim farkı.",
