@@ -55,6 +55,8 @@ const EN = {
   "s2.l4": "ROAS-focused scaling",
   "s3.title": "Live Meta Ads Training",
   "s3.text": "Not recorded videos — live, interactive lessons with an instructor. In classes of 10, you learn on your own ad account.",
+  "s4.title": "Glorion Panel — Sales Tracking CRM",
+  "s4.text": "Leads from Meta forms, Instagram messages and your website in one panel. Your team calls and logs the result; your Meta ads learn which leads turned into sales.",
   "s3.l1": "Live lessons with an instructor",
   "s3.l2": "Hands-on in your own account",
   "s3.l3": "Classes of only 10 people",

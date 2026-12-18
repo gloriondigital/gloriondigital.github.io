@@ -107,7 +107,7 @@ def head(lang, title, desc, canonical, alt_tr, alt_en, ld, og_type="website"):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261110c">
+<link rel="stylesheet" href="/styles.css?v=20261218a">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
@@ -312,6 +312,7 @@ llms = f"""# {BRAND}
 - Canlı Meta Reklam Eğitimi — eğitmenle canlı, kendi reklam hesabında, 10 kişilik sınıflar: {SITE}/#egitim
 - Meta Reklam Yönetimi — strateji, kreatif yönlendirme, kurulum, optimizasyon, raporlama: {SITE}/#hizmetler
 - E-Ticaret Büyüme — katalog reklamları, piksel/CAPI, yeniden hedefleme, ROAS odaklı ölçekleme: {SITE}/#hizmetler
+- Glorion Panel (Satış Takip CRM'i) — Meta formları, Instagram/Messenger mesajları ve web formu başvurularını toplayan, görüşme sonuçlarını Meta'ya bildiren satış takip paneli: {SITE}/hizmetler/satis-takip-paneli/
 - Sektörler: anaokulları, e-ticaret, gayrimenkul, güzellik & wellness, perakende
 
 ## İletişim / Contact
@@ -538,6 +539,21 @@ def svc_page(s, lang):
       <ol class="steps">{lv}</ol>
     </div>
   </section>'''
+    shots_html = ""
+    if s.get("shots"):
+        figs = "".join(
+            f'<figure class="svc-shot svc-shot-{f.split("-")[0]} svc-shot-{f.split("-")[1]}"><img src="/assets/panel/{f}.webp" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{E(tr_alt if lang == "tr" else en_alt)}"><figcaption>{E(tr_alt if lang == "tr" else en_alt)}</figcaption></figure>'
+            for f, w, h, tr_alt, en_alt in s["shots"])
+        shots_t = "Panelden görüntüler" if lang == "tr" else "Screens from the panel"
+        shots_n = "Örnek verilerle çekilmiştir; gerçek müşteri verisi değildir." if lang == "tr" else "Captured with sample data; not real customer data."
+        shots_html = f'''
+  <section class="section">
+    <div class="wrap">
+      <h2>{shots_t}</h2>
+      <div class="svc-shots">{figs}</div>
+      <p class="note">{shots_n}</p>
+    </div>
+  </section>'''
     others = "".join(f'<a class="card svc-other" href="{svc_url(x, lang)}"><span class="icon">{x["icon"]}</span><h3>{E(x[lang]["title"])}</h3><p>{E(x[lang]["desc"])}</p><span class="link">{st["detail"]}</span></a>' for x in SERVICES if x is not s)
     pay_anchor = anchor(lang, "odeme")
     page = head(lang, f"{d['seo_title']} | {BRAND}", d["desc"], url, alt_tr, alt_en, ld) \
@@ -552,7 +568,7 @@ def svc_page(s, lang):
           <h1 class="svc-title">{E(d['title'])}</h1>
           <p class="lead">{E(d['lead'])}</p>
           <div class="hero-cta">
-            <a href="#basvuru" class="btn btn-gold">{st['cta']}</a>
+            <a href="#basvuru" class="btn btn-gold">{E(d.get('cta_btn', st['cta']))}</a>
             <a href="{wa}" target="_blank" rel="noopener" class="btn btn-ghost">{st['wa']}</a>
           </div>
           <p class="note pay-inline">{CARD_SVG}<span>{st['pay_t']}</span> <a href="#odeme-bilgi" class="link">{st['pay_more']}</a></p>
@@ -564,7 +580,7 @@ def svc_page(s, lang):
       </div>
     </div>
   </section>
-
+{shots_html}
   <section class="section section-alt">
     <div class="wrap">
       <p class="eyebrow">{E(d['title'])}</p>

@@ -567,3 +567,18 @@ summary::after { color: var(--gold-text); }
 @media (max-width: 600px) { .prose table { font-size: 14.5px; } .prose th, .prose td { padding: 8px; } }
 .prose thead th { background: var(--bg-alt); }
 .prose a:not(.kw) { color: var(--gold-text, var(--gold-2)); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Hizmet sayfası: ekran görüntüleri (Glorion Panel) */
+.svc-shots { display: grid; grid-template-columns: 1fr 1fr 0.5fr; grid-template-areas: "pano pano tel" "kart bugun tel"; gap: 20px; align-items: start; margin-top: 24px; }
+.svc-shot { margin: 0; }
+.svc-shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(32,37,43,.1); box-shadow: 0 14px 40px rgba(32,37,43,.12); }
+.svc-shot figcaption { margin-top: 10px; font-size: 14px; color: #585e66; }
+.svc-shot-masaustu.svc-shot-pano { grid-area: pano; }
+.svc-shot-masaustu.svc-shot-kart { grid-area: kart; }
+.svc-shot-masaustu.svc-shot-bugun { grid-area: bugun; }
+.svc-shot-telefon { grid-area: tel; }
+@media (max-width: 860px) {
+  .svc-shots { grid-template-columns: 1fr; grid-template-areas: none; }
+  .svc-shots .svc-shot { grid-area: auto; }
+  .svc-shot-telefon { max-width: 300px; justify-self: center; }
+}
