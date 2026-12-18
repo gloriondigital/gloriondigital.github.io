@@ -306,10 +306,10 @@ SERVICES = [
     "form_value": "Glorion Panel (Satış Takip CRM)",
     "icon": "▦",
     "shots": [
-      ("masaustu-pano", 1600, 1000, "Satış panosu: adaylar aşama sütunlarında kart olarak", "Sales board: leads as cards in stage columns"),
-      ("masaustu-kart", 1600, 1000, "Kişi kartı: görüşme sonucu, hazır notlar ve sıradaki iş", "Lead card: call result, quick notes and next task"),
-      ("masaustu-bugun", 1600, 1000, "Bugün ekranı: önce aranacaklar, sonra tekrar aranacaklar", "Today screen: who to call first, then follow-ups"),
-      ("telefon-pano", 600, 1298, "Telefonda pano: Ara, WhatsApp ve Taşı tek dokunuş", "Board on phone: Call, WhatsApp and Move in one tap"),
+      ("masaustu-pano-ornek", 1600, 1000, "Satış panosu: adaylar aşama sütunlarında kart olarak", "Sales board: leads as cards in stage columns"),
+      ("masaustu-kart-ornek", 1600, 1000, "Kişi kartı: görüşme sonucu, hazır notlar ve sıradaki iş", "Lead card: call result, quick notes and next task"),
+      ("masaustu-bugun-ornek", 1600, 1000, "Bugün ekranı: önce aranacaklar, sonra tekrar aranacaklar", "Today screen: who to call first, then follow-ups"),
+      ("telefon-pano-ornek", 600, 1298, "Telefonda pano: Ara, WhatsApp ve Taşı tek dokunuş", "Board on phone: Call, WhatsApp and Move in one tap"),
     ],
     "tr": {
       "slug": "satis-takip-paneli",
