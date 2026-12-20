@@ -2338,10 +2338,10 @@ POSTS = [
 {
   "key": "anaokulu",
   "date": "2026-10-14",
-  "updated": "2026-12-03",
-  "minutes": 6,
+  "updated": "2026-12-20",
+  "minutes": 8,
   "cat": ("Anaokulları", "Preschools"),
-  "related": ["anaokulu-rehber", "anaokulu-google", "mesaj-gelmiyor"],
+  "related": ["anaokulu-rehber", "anaokulu-google", "yeniden-hedefleme"],
   "tr": {
     "slug": "anaokulu-reklamlari-dogru-veliye-ulasmak",
     "title": "Anaokulu reklamında veli hedefleme: doğru veliye ulaşmak",
@@ -2356,7 +2356,7 @@ POSTS = [
 <li><strong>Yaş:</strong> Kayıtlı velilerinizin yaş aralığına bakın ve reklamı bu aralığa göre kurun. Tahmin yerine kendi verinizi kullanmak, gösterimleri gerçek velilere yaklaştırır.</li>
 <li><strong>Kendi veli listeniz:</strong> Mevcut ya da önceki dönem velilerinizin iletişim bilgileriyle bir özel hedef kitle oluşturabilirsiniz; Meta bu bilgileri hash'leyerek kullanıcılarla eşleştirir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/custom-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Listeyi yalnızca KVKK kapsamında gerekli aydınlatmayı yaptığınız ve izin aldığınız kişilerle kullanın.</li>
 <li><strong>Benzer hedef kitle:</strong> Veli listenizi ya da okul sayfanızla etkileşime geçenleri kaynak olarak kullanıp onlara benzeyen kişilere ulaşabilirsiniz (<a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Okul çevresiyle sınırlandırıldığında yeni veli bulmak için iyi bir başlangıçtır.</li>
-<li><strong>Etkileşim ve site ziyaretçisi kitleleri:</strong> İnstagram hesabınızla, Facebook sayfanızla ya da web sitenizle etkileşime geçen veliler, okulu zaten tanıyan sıcak bir kitledir. Bu kişilere tanışma ziyareti veya açık kapı daveti gösterebilirsiniz. Site ziyaretçilerini doğru yakalamak için ölçüm altyapısını [[post:donusum-api|Meta Pikseli ve Dönüşüm API]] ile kurmanız gerekir.</li>
+<li><strong>Etkileşim ve site ziyaretçisi kitleleri:</strong> İnstagram hesabınızla, Facebook sayfanızla ya da web sitenizle etkileşime geçen veliler, okulu zaten tanıyan sıcak bir kitledir. Bu kişilere tanışma ziyareti veya açık kapı daveti gösterebilirsiniz; kurulumunu [[post:yeniden-hedefleme|Meta'da yeniden hedefleme rehberimizde]] anlattık. Site ziyaretçilerini doğru yakalamak için ölçüm altyapısını [[post:donusum-api|Meta Pikseli ve Dönüşüm API]] ile kurmanız gerekir.</li>
 </ol>
 <p>Son bir not: Advantage+ kitle açıkken Meta, daha iyi sonuç öngördüğünde yaş önerilerinizin dışına çıkabilir (<a href="https://www.facebook.com/business/help/273363992030035" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Bu kötü bir şey değildir; ama lokasyonu dar tutmak, bütçenin şehrin öbür ucuna gitmesini önler.</p>
 <table>
@@ -2369,6 +2369,18 @@ POSTS = [
 <tr><td>Etkileşim kitlesi</td><td>Okulu tanıyanlara ziyaret daveti gösterir</td><td>Kitle küçükse sık gösterime dikkat</td></tr>
 </tbody>
 </table>
+<h2>Reklam Yöneticisi'nde veli hedeflemesi adım adım nasıl kurulur?</h2>
+<p>Yukarıdaki katmanları Meta Reklam Yöneticisi'nde şu sırayla kuruyoruz:</p>
+<ol>
+<li><strong>Kampanya amacını seçin:</strong> Velilerden WhatsApp ya da Messenger mesajı bekliyorsanız etkileşim, form bekliyorsanız potansiyel müşteri amacı uygundur. Bilinirlik dönemi için erişim amacı kullanılabilir.</li>
+<li><strong>Lokasyonu girin:</strong> Reklam seti düzeyinde okul adresine iğne bırakıp yarıçapı belirleyin. Meta'nın Advantage+ kitle dokümanına göre lokasyon, minimum yaş, dil ve özel hedef kitle hariç tutmaları “pazarlığa kapalı” sınırlardır; Advantage+ kitle açıkken bile bu sınırların dışına çıkılmaz (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/reference/targeting-expansion/advantage-audience" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Minimum yaşı belirleyin:</strong> Aynı dokümana göre Advantage+ kitle açıkken minimum yaşı 18 ile 25 arasında seçebilirsiniz, üst yaş ise 65 olarak sabit kalır. Daha dar bir yaş aralığı istiyorsanız bunu öneri olarak girin; Meta bunu bir yön sinyali olarak kullanır.</li>
+<li><strong>Kitle önerilerini ekleyin:</strong> Veli listenizden oluşturduğunuz özel hedef kitleyi ve benzer hedef kitleyi öneri olarak ekleyin.</li>
+<li><strong>Mevcut velileri hariç tutun:</strong> Kayıt reklamında zaten kayıtlı velileri hariç tutmak, bütçeyi yeni ailelere ayırır.</li>
+<li><strong>Eski reklam setlerini kontrol edin:</strong> Meta, bazı ayrıntılı hedefleme seçeneklerini birleştirdi ve kaldırılan seçenekleri kullanan reklam setlerinin 15 Ocak 2026'dan itibaren yayını durdurduğunu duyurdu (<a href="https://www.socialmediatoday.com/news/meta-removes-more-detailed-ad-targeting-options-facebook-instagram/757856/" target="_blank" rel="noopener">Social Media Today</a>). Geçen dönemden kopyaladığınız bir reklam seti yayın almıyorsa önce hedeflemesine bakın; diğer sebepler için [[post:gosterilmiyor|reklam aktif ama gösterilmiyor rehberimize]] göz atın.</li>
+</ol>
+<h2>Google Ads'te veliler nasıl hedeflenir?</h2>
+<p>Google Ads'te Meta'dan farklı olarak “ebeveyn durumu” (Ebeveyn, Ebeveyn değil, Bilinmiyor) adlı bir demografik hedefleme seçeneği vardır. Google Ads Yardım sayfasına göre bu seçenek Görüntülü Reklam Ağı, Video ve Demand Gen kampanyalarında listelenir; Arama kampanyalarında listelenen demografik seçenekler ise yaş, cinsiyet ve hane geliridir (<a href="https://support.google.com/google-ads/answer/2580383" target="_blank" rel="noopener">Google Ads Yardım</a>). Yani “yakınımdaki anaokulu” diye arama yapan veliyi ebeveyn durumuyla değil, anahtar kelime ve lokasyonla yakalarsınız. Arama kampanyasının kurulumunu [[post:anaokulu-google|anaokulu Google Ads rehberimizde]] adım adım anlattık.</p>
 <p>Hedefleme doğru kurulsa bile reklamın kayıt getirmesi için aşağıdaki dört kural belirleyicidir.</p>
 <h2>1. Lokasyonu neden daraltmalısınız?</h2>
 <p>Veliler çoğunlukla evlerine ya da iş yerlerine yakın okul tercih eder. Okulunuzun çevresinde makul bir yarıçap seçin; şehrin öbür ucundaki gösterimler bütçenizi boşa harcar. Bu, [[post:mesaj-gelmiyor|mesaj gelmeyen reklamların]] en yaygın sebeplerinden biridir. Servis güzergâhınız varsa yarıçapı ona göre genişletin.</p>
@@ -2377,7 +2389,7 @@ POSTS = [
 <h2>3. “Fiyatınız nedir?” sorusuna nasıl cevap vermeli?</h2>
 <p>Fiyat soran veli bir daha yazmıyorsa sorun her zaman fiyatın yüksekliği değildir. Cevabınızda okulunuzun farkını, bir ziyaret davetini ve net bir sonraki adımı verin. Sadece rakam yazmak konuşmayı bitirir.</p>
 <h2>4. Bütçeyi ne zaman harcamalı?</h2>
-<p>Kayıt döneminden önce bilinirliği artırın, kayıt döneminde mesaj ve form kampanyalarına ağırlık verin. Tüm bütçeyi son haftaya bırakmak hem pahalıdır hem de güven oluşturmaya zaman bırakmaz. Bunun için “Öne Çıkar” yerine [[post:one-cikar|Reklam Yöneticisi]] kullanmak gerekir. Okul arayan velileri arama anında yakalamak istiyorsanız Meta'yı [[post:anaokulu-google|anaokulu Google Ads kampanyası]] ile tamamlayabilirsiniz.</p>
+<p>Kayıt döneminden önce bilinirliği artırın, kayıt döneminde mesaj ve form kampanyalarına ağırlık verin. Tüm bütçeyi son haftaya bırakmak hem pahalıdır hem de güven oluşturmaya zaman bırakmaz. Bunun için “Öne Çıkar” yerine [[post:one-cikar|Reklam Yöneticisi]] kullanmak gerekir.</p>
 <h2>Sonuç</h2>
 <p>Doğru veli hedeflemesi, güven veren içerik ve iyi yönetilen mesaj akışı bir araya geldiğinde reklam bütçeniz görüntülenme değil kayıt getirmeye başlar. Kurulumu adım adım görmek isterseniz [[post:anaokulu-rehber|anaokulu reklamı nasıl yapılır rehberimize]] bakabilir, okulunuz için [[contact|ücretsiz ön görüşme]] talep edebilirsiniz.</p>
 """,
@@ -2385,12 +2397,14 @@ POSTS = [
       ("Meta'da sadece velileri hedeflemek mümkün mü?", "Kesin bir “veli” kitlesi seçilemez. Okul çevresiyle sınırlı lokasyon, kayıt verinize dayalı yaş aralığı, kendi veli listenizden özel hedef kitle ve benzer hedef kitle birlikte kullanıldığında gösterimler büyük ölçüde velilere yönelir."),
       ("Anaokulu reklamı için lokasyon yarıçapı ne kadar olmalı?", "Okulun bulunduğu semte ve ulaşıma göre değişir; genelde velilerin günlük olarak ulaşabileceği birkaç kilometrelik bir alan yeterlidir. Meta 1 ile 80 kilometre arasında yarıçap tanımlamaya izin verir."),
       ("Veli telefon listemi reklamda kullanabilir miyim?", "Meta'da müşteri listesiyle özel hedef kitle oluşturulabilir; ancak listeyi yalnızca KVKK kapsamında aydınlatma yaptığınız ve izin aldığınız kişilerle kullanmalısınız."),
+      ("Advantage+ kitle açıkken veli hedeflemem bozulur mu?", "Lokasyon, minimum yaş, dil ve hariç tutulan özel hedef kitleler Advantage+ kitle açıkken de sınır olarak korunur. Yaş aralığı ve ilgi alanları gibi diğer seçimler ise öneri gibi çalışır; bu yüzden veli hedeflemesinin asıl sınırını dar bir lokasyonla çizin."),
+      ("Google Ads'te velileri hedefleyebilir miyim?", "Evet, Google Ads'te ebeveyn durumu demografik seçeneği vardır; Görüntülü Reklam Ağı, Video ve Demand Gen kampanyalarında listelenir. Arama kampanyalarında ise velileri anahtar kelime ve lokasyonla yakalarsınız."),
       ("Anaokulu reklamlarında hangi içerik daha çok mesaj getirir?", "Gerçek sınıf fotoğrafları, öğretmen tanıtımları, güvenlik önlemleri ve veli yorumları stok görsellerden daha fazla güven ve mesaj getirir."),
     ],
   },
   "en": {
     "slug": "preschool-ads-reaching-the-right-parents",
-    "title": "Preschool enrollment ads: how to target the right parents (4 rules)",
+    "title": "How to target parents with Facebook ads: preschool guide",
     "desc": "How to target parents with Meta ads for preschool enrollment: location, age, your own parent list and lookalikes, plus 4 rules that turn ad views into enrollments.",
     "answer": "Meta has no exact “parents of preschoolers” audience, so build one in layers: a tight radius around your school, an age range based on your own enrollment data, a customer list of parents who agreed to it, and lookalikes of that list. Then earn trust with real classroom content, answer price questions with a visit invitation and time your budget around enrollment.",
     "body": """
@@ -2402,7 +2416,7 @@ POSTS = [
 <li><strong>Age:</strong> Look at the age range of your enrolled parents and set the ad to match. Your own data beats guesswork.</li>
 <li><strong>Your own parent list:</strong> You can create a custom audience from the contact details of current or past parents; Meta hashes the data and matches it to people on its platforms (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/custom-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Only use contacts who have agreed to it under your local privacy law.</li>
 <li><strong>Lookalike audiences:</strong> Use that list, or people who engaged with your school's profile, as a source to reach people similar to them (<a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Combined with your radius, it's a solid way to find new families.</li>
-<li><strong>Engagement and website audiences:</strong> Parents who engaged with your Instagram, Facebook Page or website already know your school. Show them a tour or open-house invitation. Capturing website visitors reliably needs tracking set up with the [[post:donusum-api|Meta Pixel and Conversions API]].</li>
+<li><strong>Engagement and website audiences:</strong> Parents who engaged with your Instagram, Facebook Page or website already know your school. Show them a tour or open-house invitation; our [[post:yeniden-hedefleme|Facebook retargeting guide]] covers the setup. Capturing website visitors reliably needs tracking set up with the [[post:donusum-api|Meta Pixel and Conversions API]].</li>
 </ol>
 <p>One caveat: with Advantage+ audience on, Meta may go beyond your age suggestions when it expects better results (<a href="https://www.facebook.com/business/help/273363992030035" target="_blank" rel="noopener">Meta Business Help Center</a>). That's fine, but keeping the location tight stops budget leaking across the city.</p>
 <table>
@@ -2415,6 +2429,18 @@ POSTS = [
 <tr><td>Engagement audience</td><td>Invites people who already know you</td><td>Small audiences see ads too often</td></tr>
 </tbody>
 </table>
+<h2>How do you set up parent targeting in Ads Manager, step by step?</h2>
+<p>Here's the order we use when targeting parents and families in Meta Ads Manager:</p>
+<ol>
+<li><strong>Pick the objective:</strong> If you want parents to message you on WhatsApp or Messenger, use Engagement; if you want form fills, use Leads. Awareness or Reach works for the pre-season phase.</li>
+<li><strong>Set the location:</strong> At ad set level, drop a pin on your school and set the radius. Meta's Advantage+ audience documentation lists location, minimum age, language and custom audience exclusions as non-negotiable constraints that are not expanded, even with Advantage+ audience on (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/reference/targeting-expansion/advantage-audience" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Set the minimum age:</strong> Per the same documentation, with Advantage+ audience on you can set a minimum age between 18 and 25, while the maximum age is fixed at 65. Enter a narrower parent age range as a suggestion; Meta uses it as a signal.</li>
+<li><strong>Add audience suggestions:</strong> Add the custom audience built from your parent list and its lookalike as suggestions.</li>
+<li><strong>Exclude current families:</strong> For enrollment ads, excluding parents who are already enrolled keeps the budget on new families.</li>
+<li><strong>Check old ad sets:</strong> Meta consolidated some detailed targeting options, and ad sets using the removed options stopped delivering from January 15, 2026 (<a href="https://www.socialmediatoday.com/news/meta-removes-more-detailed-ad-targeting-options-facebook-instagram/757856/" target="_blank" rel="noopener">Social Media Today</a>). If an ad set duplicated from last season isn't delivering, check its targeting first; for other causes, see our guide on [[post:gosterilmiyor|Facebook ads that are active but not delivering]].</li>
+</ol>
+<h2>How do you target parents on Google Ads?</h2>
+<p>Unlike Meta, Google Ads has a “parental status” demographic (Parent, Not a parent, Unknown). Google Ads Help lists it for Display, Video and Demand Gen campaigns, while the demographics listed for Search campaigns are age, gender and household income (<a href="https://support.google.com/google-ads/answer/2580383" target="_blank" rel="noopener">Google Ads Help</a>). So a parent searching “preschool near me” is reached through keywords and location, not parental status. We cover the Search setup in our guide to [[post:anaokulu-google|Google Ads for preschools]].</p>
 <p>Even with targeting right, these four rules decide whether ads bring enrollments.</p>
 <h2>1. Why narrow the location?</h2>
 <p>Parents mostly prefer schools close to home or work. Pick a sensible radius around your school; impressions on the other side of the city waste your budget. It's one of the most common reasons [[post:mesaj-gelmiyor|ads get no messages]]. If you run a bus route, widen the radius to match it.</p>
@@ -2423,7 +2449,7 @@ POSTS = [
 <h2>3. How should you answer “What's your price?”</h2>
 <p>If a parent who asked about price never writes back, the price isn't always too high. In your reply, give your school's difference, an invitation to visit and a clear next step. Just sending a number ends the conversation.</p>
 <h2>4. When should you spend the budget?</h2>
-<p>Build awareness before enrollment season, then focus on message and lead campaigns during it. Leaving the whole budget for the last week is expensive and leaves no time to build trust. This requires [[post:one-cikar|Ads Manager]] rather than Boost. To catch parents at the moment they search, complement Meta with [[post:anaokulu-google|Google Ads for preschools]].</p>
+<p>Build awareness before enrollment season, then focus on message and lead campaigns during it. Leaving the whole budget for the last week is expensive and leaves no time to build trust. This requires [[post:one-cikar|Ads Manager]] rather than Boost.</p>
 <h2>The result</h2>
 <p>When smart parent targeting, trust-building content and a well-managed message flow come together, your budget starts bringing enrollments instead of just views. For the hands-on setup, see our step-by-step guide on [[post:anaokulu-rehber|how to advertise to parents]], or request a [[contact|free consultation]] for your school.</p>
 """,
@@ -2431,6 +2457,8 @@ POSTS = [
       ("Can you target only parents with Meta ads?", "There's no exact “parents” audience. A tight radius around your school, an age range from your enrollment data, a custom audience from your parent list and lookalikes of it together point most impressions at parents."),
       ("What location radius should a preschool ad use?", "It depends on the neighborhood and transport, but generally a few kilometers that parents can reach daily is enough. Meta allows 1 to 80 km (0.63 to 50 miles)."),
       ("Can I upload my parent phone list for ads?", "Meta lets you build a custom audience from a customer list, but only use contacts who agreed to it under your privacy law and were given a privacy notice."),
+      ("Does Advantage+ audience break my parent targeting?", "Location, minimum age, language and custom audience exclusions stay as hard limits with Advantage+ audience on. Other choices like the age range and interests work more like suggestions, so let a tight location radius do the real limiting."),
+      ("Can you target parents on Google Ads?", "Yes. Google Ads has a parental status demographic, listed for Display, Video and Demand Gen campaigns. On Search, you reach parents through keywords and location instead."),
       ("What content brings the most messages in preschool ads?", "Real classroom photos, teacher introductions, safety measures and parent reviews build more trust and bring more messages than stock images."),
     ],
   },

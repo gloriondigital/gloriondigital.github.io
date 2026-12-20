@@ -299,11 +299,11 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/preschool-ads-reaching-the-right-parents/",
-   "title": "Preschool enrollment ads: how to target the right parents (4 rules)",
+   "title": "How to target parents with Facebook ads: preschool guide",
    "excerpt": "How to target parents with Meta ads for preschool enrollment: location, age, your own parent list and lookalikes, plus 4 rules that turn ad views into enrollments.",
    "tag": "Preschools",
    "date": "October 14, 2026"
   },
-  "minutes": 6
+  "minutes": 8
  }
 ];
