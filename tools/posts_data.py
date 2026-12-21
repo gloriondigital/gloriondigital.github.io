@@ -952,14 +952,15 @@ POSTS = [
 {
   "key": "katalog",
   "date": "2026-12-06",
-  "minutes": 7,
+  "updated": "2026-12-21",
+  "minutes": 9,
   "cat": ("E-Ticaret", "E-Commerce"),
   "related": ["yeniden-hedefleme", "donusum-api", "gosterilmiyor"],
   "tr": {
     "slug": "meta-katalog-reklami-nasil-yapilir",
-    "title": "Meta katalog reklamı nasıl yapılır? Adım adım kurulum",
-    "desc": "Facebook ve İnstagram'da katalog reklamı nasıl yapılır? Ticaret Yöneticisi'nde katalog, piksel eşleşmesi, Advantage+ katalog reklamları ve sık hatalar.",
-    "answer": "Meta katalog reklamı yapmak için önce Ticaret Yöneticisi'nde ürünlerinizi bir kataloğa yüklersiniz, sonra Meta Pikselini ürün görüntüleme, sepete ekleme ve satın alma etkinliklerini katalogdaki ürün kimlikleriyle gönderecek şekilde kurarsınız. Ardından Reklam Yöneticisi'nde Satışlar hedefli bir kampanyada kataloğu seçip Advantage+ katalog reklamı oluşturursunuz; Meta her kişiye ilgilenebileceği ürünleri otomatik gösterir.",
+    "title": "Meta katalog reklamları nasıl yapılır? Kurulum ve örnek",
+    "desc": "Meta katalog reklamları nasıl kurulur? Ürün veri akışı, piksel eşleşmesi ve Advantage+ kampanya adımları; tek ürün üzerinden örnek ve sık yapılan hatalar.",
+    "answer": "Meta katalog reklamları için önce Ticaret Yöneticisi'nde ürünlerinizi bir kataloğa yüklersiniz, sonra Meta Pikselini ürün görüntüleme, sepete ekleme ve satın alma etkinliklerini katalogdaki ürün kimlikleriyle gönderecek şekilde kurarsınız. Ardından Reklam Yöneticisi'nde Satışlar hedefli bir kampanyada kataloğu seçip Advantage+ katalog reklamı oluşturursunuz; Meta her kişiye ilgilenebileceği ürünleri otomatik gösterir.",
     "body": """
 <p>Yüzlerce ürünü olan bir e-ticaret sitesi için her ürüne ayrı reklam hazırlamak mümkün değildir. Meta'nın katalog reklamları (eski adıyla dinamik reklamlar, bugünkü adıyla Advantage+ katalog reklamları) bu sorunu çözer: ürünlerinizi bir kez kataloğa yüklersiniz, Meta da her kişiye ilgilenebileceği ürünleri görseli, adı ve fiyatıyla otomatik gösterir. Bu yazıda katalog reklamını nasıl kurduğumuzu, hangi parçaların birbirine bağlı olduğunu ve en sık gördüğümüz hataları anlatıyoruz.</p>
 <h2>Meta katalog reklamı nedir?</h2>
@@ -992,12 +993,35 @@ POSTS = [
 <li><strong>Kitleyi seçin.</strong> Ürünlerinizi görüntüleyen veya sepete ekleyen kişilere yeniden ulaşmak ya da ürünlerinizle ilgilenebilecek geniş bir kitleye göstermek arasında seçim yapın. Bu iki kullanımı ayrı reklam setlerinde izlemek, hangisinin sonuç getirdiğini görmeyi kolaylaştırır.</li>
 <li><strong>Reklam şablonunu hazırlayın.</strong> Karusel ya da koleksiyon gibi bir format seçin; başlık ve açıklamada ürün adı, fiyat gibi katalog alanlarını kullanın. Kargo, iade ya da ödeme kolaylığı gibi bilgileri metne ekleyin.</li>
 </ol>
+<h2>Ürün veri akışı (feed) nasıl hazırlanır?</h2>
+<p>Veri akışı, her satırı bir ürün olan bir tablodur. Meta CSV, TSV, RSS XML ve ATOM XML dosyalarının yanında Google E-Tablolar'ı da kabul eder; akış saatlik, günlük ya da haftalık çekilecek şekilde planlanabilir (<a href="https://developers.facebook.com/documentation/ads-commerce/catalog/overview" target="_blank" rel="noopener">Meta for Developers, kataloğa genel bakış</a>). En çok sorun çıkaran alanların kuralları şöyle (<a href="https://developers.facebook.com/docs/commerce-platform/catalog/fields/" target="_blank" rel="noopener">katalog alanları</a>):</p>
+<ul>
+<li><strong>id:</strong> En fazla 100 karakter. Mümkünse stok kodunuzu (SKU) kullanın. Aynı id katalogda yalnızca bir kez geçmelidir.</li>
+<li><strong>title:</strong> Üst sınır 200 karakter; Meta, başlığın kesilmemesi için en fazla 65 karakter önerir.</li>
+<li><strong>price:</strong> Sayı, boşluk ve üç harfli para birimi kodu: <code>899.90 TRY</code>. Ondalık ayırıcı virgül değil noktadır; ₺ simgesi kullanılmaz.</li>
+<li><strong>image_link:</strong> JPEG ya da PNG, en az 500 x 500 piksel, en fazla 8 MB. Görseli değiştirdiğinizde yeni görselin adresi de farklı olmalıdır.</li>
+<li><strong>item_group_id:</strong> Aynı ürünün renk ve beden seçenekleri tek bir grup kimliği altında toplanır.</li>
+</ul>
+<h2>Katalog reklamı örneği: tek bir ürün reklama nasıl dönüşür?</h2>
+<p>Parçaların nasıl birleştiğini görmek için örnek bir ürün düşünelim. Aşağıdaki mağaza ve ürün hayalîdir, yalnızca yapıyı göstermek içindir.</p>
+<table>
+<thead><tr><th>Nerede?</th><th>Ne yazar?</th></tr></thead>
+<tbody>
+<tr><td>Katalogdaki id</td><td><code>KZK-201</code></td></tr>
+<tr><td>Katalogdaki başlık</td><td>Yün karışımlı triko kazak, bej</td></tr>
+<tr><td>Katalogdaki fiyat</td><td><code>899.90 TRY</code></td></tr>
+<tr><td>Pikselin gönderdiği <code>content_ids</code></td><td><code>['KZK-201']</code></td></tr>
+<tr><td>Reklam şablonundaki başlık</td><td><code>{{product.name}}</code></td></tr>
+<tr><td>Kişinin gördüğü başlık</td><td>Yün karışımlı triko kazak, bej</td></tr>
+</tbody>
+</table>
+<p>Bir ziyaretçi bu kazağın sayfasını açtığında piksel <code>KZK-201</code> kimliğini gönderir. Meta aynı kimliği katalogda bulur ve şablondaki <code>{{product.name}}</code> alanını o ürünün adıyla doldurur. Fiyat için <code>{{product.price}}</code>, indirimli fiyat girdiyseniz <code>{{product.current_price}}</code> alanı vardır (<a href="https://developers.facebook.com/docs/marketing-api/advantage-catalog-ads/get-started" target="_blank" rel="noopener">Meta for Developers, katalog reklamlarına başlangıç</a>). Piksel <code>201</code>, katalog <code>KZK-201</code> derse zincir kopar; Meta iki kimliğin birebir aynı olmasını şart koşar (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-catalog-ads/faq" target="_blank" rel="noopener">Advantage+ katalog reklamları SSS</a>).</p>
 <h2>Katalog reklamıyla yeniden hedefleme arasındaki fark nedir?</h2>
 <p>Yeniden hedefleme bir kitle stratejisidir; katalog reklamı ise bir reklam türüdür. İkisi sık sık birlikte kullanılır: sepete ekleyip satın almayan kişiye, baktığı ürünü katalogdan otomatik çeken bir reklam gösterilir. Ama yeniden hedefleme katalog olmadan da yapılabilir; İnstagram etkileşimi ya da müşteri listesi gibi kaynaklarla nasıl kurulduğunu [[post:yeniden-hedefleme|Meta'da yeniden hedefleme rehberimizde]] anlattık.</p>
 <h2>Katalog reklamı neden çalışmıyor? Sık gördüğümüz hatalar</h2>
 <ul>
 <li><strong>Ürün kimlikleri eşleşmiyor:</strong> Pikselin gönderdiği <code>content_ids</code> ile katalogdaki id farklıysa Meta kişinin baktığı ürünü bulamaz. Ticaret Yöneticisi'ndeki etkinlik eşleşmesi ekranı bu sorunu gösterir.</li>
-<li><strong>Ürünler reddedilmiş:</strong> Katalogdaki ürünler de Meta'nın politikalarına göre incelenir; reddedilen ürün reklamda gösterilmez. Ticaret Yöneticisi'ndeki sorunlar bölümünü düzenli kontrol edin.</li>
+<li><strong>Ürünler reddedilmiş:</strong> Katalogdaki ürünler de Meta'nın politikalarına göre incelenir; reddedilen ürün reklamda gösterilmez. Gerekçeyi okuma ve itiraz sırası [[post:reddedildi|reddedilen Meta reklamlarıyla]] benzerdir. Ticaret Yöneticisi'ndeki sorunlar bölümünü düzenli kontrol edin.</li>
 <li><strong>Fiyat ve stok güncel değil:</strong> Sitede tükenen ürün reklamda görünmeye devam ederse hem bütçe boşa gider hem de müşteri kötü bir deneyim yaşar. Veri akışının güncellenme sıklığını kontrol edin.</li>
 <li><strong>Görseller uygun değil:</strong> Bulanık, üzerine yoğun yazı basılmış ya da farklı oranlarda görseller karusel ve koleksiyon formatında kötü görünür.</li>
 <li><strong>Reklam hiç gösterilmiyor:</strong> Bu durumda sorun çoğu zaman katalogda değil, bütçe, inceleme ya da kitle tarafındadır; [[post:gosterilmiyor|reklamın aktif ama gösterilmemesinin 7 sebebini]] kontrol edin.</li>
@@ -1013,12 +1037,14 @@ POSTS = [
       ("Katalog reklamında ürün fiyatları otomatik güncellenir mi?", "Katalog güncellendiğinde reklamdaki fiyat ve stok bilgisi de güncellenir. Bunun için ürünleri elle değil, düzenli çekilen bir veri akışı ya da e-ticaret altyapınızın Meta entegrasyonuyla yüklemenizi öneriyoruz."),
       ("Katalog reklamı Öne Çıkar ile verilebilir mi?", "Hayır. Katalog seçmek, ürün grubu belirlemek ve kitle ayarlamak için Meta Reklam Yöneticisi'nde Satışlar hedefli bir kampanya kurmanız gerekir."),
       ("Katalog reklamım neden ürün göstermiyor?", "En sık sebepler piksel etkinliklerindeki ürün kimliklerinin katalogla eşleşmemesi, ürünlerin politika incelemesinde reddedilmesi ve ürün grubunun boş kalmasıdır. Ticaret Yöneticisi'ndeki etkinlik eşleşmesi ve sorunlar ekranları bu durumları gösterir."),
+      ("Ürün veri akışı ne sıklıkla güncellenmeli?", "Stok ve fiyat ne kadar sık değişiyorsa o kadar sık. Planlı veri akışları en fazla saatte bir çekilebilir; günlük çekim çoğu küçük mağaza için iyi bir başlangıçtır. Gün içinde ürün tükeniyorsa saatlik çekime geçin."),
+      ("Katalog reklamı için en az kaç kişilik kitle gerekir?", "Meta'nın geliştirici dokümanına göre 20 kişiden küçük kitlelere reklam gösterilmez. Site trafiğiniz azsa yalnızca ürün görüntüleyenleri hedeflemek yerine geniş kitleyle başlamak daha gerçekçidir."),
     ],
   },
   "en": {
     "slug": "meta-catalog-ads-setup",
-    "title": "Meta catalog ads: how to set them up step by step",
-    "desc": "How to run catalog ads on Facebook and Instagram: build a catalog in Commerce Manager, match Pixel events, launch Advantage+ catalog ads and avoid errors.",
+    "title": "Meta catalog ads: setup, product feed and an example",
+    "desc": "Set up Meta catalog ads step by step: build the product feed, match Pixel IDs, launch an Advantage+ campaign, and follow one example product from feed to ad.",
     "answer": "To run Meta catalog ads, first upload your products to a catalog in Commerce Manager, then set up the Meta Pixel so ViewContent, AddToCart and Purchase events send the same product IDs as your catalog. Then create a Sales campaign in Ads Manager, turn on the catalog and build an Advantage+ catalog ad; Meta automatically shows each person the products they're most likely to care about.",
     "body": """
 <p>If your store has hundreds of products, building a separate ad for each one isn't realistic. Meta's catalog ads, once called dynamic ads and now Advantage+ catalog ads, solve that: you upload your products to a catalog once, and Meta shows each person relevant products with their image, name and price. Below is how we set catalog ads up, which pieces depend on each other, and the mistakes we see most often.</p>
@@ -1052,12 +1078,35 @@ POSTS = [
 <li><strong>Choose the audience.</strong> Decide between reaching people who viewed or added your products to cart, and showing products to a broad audience likely to be interested. Running these as separate ad sets makes it easier to see which one delivers.</li>
 <li><strong>Build the template.</strong> Pick a format such as carousel or collection, and use catalog fields like product name and price in the headline and description. Add shipping, returns or payment details to the copy.</li>
 </ol>
+<h2>How do you prepare a product feed for Meta ads?</h2>
+<p>A product feed is a table with one product per row. Meta accepts CSV, TSV, RSS XML and ATOM XML files as well as Google Sheets, and you can schedule it to be fetched hourly, daily or weekly (<a href="https://developers.facebook.com/documentation/ads-commerce/catalog/overview" target="_blank" rel="noopener">Meta for Developers, catalog overview</a>). These are the fields that cause the most trouble, with Meta's rules for each (<a href="https://developers.facebook.com/docs/commerce-platform/catalog/fields/" target="_blank" rel="noopener">catalog fields</a>):</p>
+<ul>
+<li><strong>id:</strong> up to 100 characters. Use your SKU if you can. Each ID may appear only once in the catalog.</li>
+<li><strong>title:</strong> the limit is 200 characters, but Meta recommends 65 at most so titles don't get cut off.</li>
+<li><strong>price:</strong> a number, a space, then the three-letter currency code, such as <code>49.90 USD</code>. Use a period for decimals and leave out currency symbols.</li>
+<li><strong>image_link:</strong> JPEG or PNG, at least 500 x 500 pixels and up to 8 MB. If you change an image, the new one needs a different URL.</li>
+<li><strong>item_group_id:</strong> the same group ID ties together the colors and sizes of one product.</li>
+</ul>
+<h2>Meta catalog ads example: how does one product become an ad?</h2>
+<p>Here's how the pieces fit together for a single product. The store and the product are made up, purely to show the structure.</p>
+<table>
+<thead><tr><th>Where</th><th>What it says</th></tr></thead>
+<tbody>
+<tr><td>ID in the catalog</td><td><code>KNT-201</code></td></tr>
+<tr><td>Title in the catalog</td><td>Wool-blend sweater, beige</td></tr>
+<tr><td>Price in the catalog</td><td><code>49.90 USD</code></td></tr>
+<tr><td><code>content_ids</code> sent by the Pixel</td><td><code>['KNT-201']</code></td></tr>
+<tr><td>Headline in the ad template</td><td><code>{{product.name}}</code></td></tr>
+<tr><td>Headline the shopper sees</td><td>Wool-blend sweater, beige</td></tr>
+</tbody>
+</table>
+<p>When a visitor opens the sweater's page, the Pixel sends <code>KNT-201</code>. Meta finds the same ID in the catalog and fills <code>{{product.name}}</code> with that product's title. For the price there's <code>{{product.price}}</code>, or <code>{{product.current_price}}</code> if you've set a sale price (<a href="https://developers.facebook.com/docs/marketing-api/advantage-catalog-ads/get-started" target="_blank" rel="noopener">Meta for Developers, get started with catalog ads</a>). If the Pixel says <code>201</code> and the catalog says <code>KNT-201</code>, the chain breaks: Meta requires the two IDs to match exactly (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-catalog-ads/faq" target="_blank" rel="noopener">Advantage+ catalog ads FAQ</a>).</p>
 <h2>How are catalog ads different from retargeting?</h2>
 <p>Retargeting is an audience strategy; a catalog ad is an ad type. They're often used together: someone who added to cart but didn't buy sees an ad that pulls the exact product from the catalog. But you can retarget without a catalog, using Instagram engagement or a customer list, as we explain in our [[post:yeniden-hedefleme|guide to Facebook retargeting ads]].</p>
 <h2>Why aren't my catalog ads working? Common mistakes</h2>
 <ul>
 <li><strong>Product IDs don't match:</strong> if the <code>content_ids</code> sent by the Pixel differ from the catalog IDs, Meta can't find the product someone viewed. Commerce Manager's event matching view shows this.</li>
-<li><strong>Products are rejected:</strong> catalog items are reviewed against Meta's policies too, and rejected items won't appear in ads. Check the issues section in Commerce Manager regularly.</li>
+<li><strong>Products are rejected:</strong> catalog items are reviewed against Meta's policies too, and rejected items won't appear in ads. The way you read the reason and ask for another review is similar to [[post:reddedildi|fixing a rejected Facebook ad]]. Check the issues section in Commerce Manager regularly.</li>
 <li><strong>Price and stock are stale:</strong> if an item that's sold out on your site keeps showing in ads, you waste budget and frustrate shoppers. Check how often your feed refreshes.</li>
 <li><strong>The images don't fit:</strong> blurry images, heavy text overlays or mixed aspect ratios look poor in carousel and collection formats.</li>
 <li><strong>The ad doesn't deliver at all:</strong> that's usually a budget, review or audience issue rather than a catalog one; work through [[post:gosterilmiyor|7 reasons an active ad isn't delivering]].</li>
@@ -1073,6 +1122,8 @@ POSTS = [
       ("Do prices in catalog ads update automatically?", "When the catalog updates, price and stock in the ad update too. That's why we recommend a scheduled data feed or your platform's Meta integration instead of adding products by hand."),
       ("Can I run catalog ads with the Boost button?", "No. Choosing a catalog, a product set and an audience requires a Sales campaign in Meta Ads Manager."),
       ("Why aren't my catalog ads showing products?", "The most common causes are Pixel product IDs that don't match the catalog, items rejected in policy review and an empty product set. Commerce Manager's event matching and issues views show these problems."),
+      ("How often should a Meta product feed update?", "As often as your stock and prices change. Scheduled feeds can be fetched once an hour at most. Daily is a sensible start for most small stores; switch to hourly if items sell out during the day."),
+      ("How big does the audience need to be for catalog ads?", "Meta's developer documentation says ads don't deliver to audiences of fewer than 20 people. If your site has little traffic, starting with a broad audience is more realistic than targeting only product viewers."),
     ],
   },
 },
