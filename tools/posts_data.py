@@ -13,6 +13,141 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "roas",
+  "date": "2026-12-22",
+  "minutes": 7,
+  "cat": ("E-Ticaret", "E-Commerce"),
+  "related": ["donusum-api", "katalog", "reklam-butcesi"],
+  "tr": {
+    "slug": "roas-nedir-nasil-hesaplanir",
+    "title": "ROAS nedir, nasıl hesaplanır? Meta reklamları için rehber",
+    "desc": "ROAS nedir, nasıl hesaplanır? Reklam harcamasının getirisini doğru okumak, başa baş ROAS'ı kâr marjınızdan bulmak ve Meta'da ROAS'ı etkileyen ayarlar.",
+    "answer": "ROAS (reklam harcamasının getirisi), reklamlardan gelen satış tutarının reklam harcamasına bölünmesiyle bulunur: 10.000 TL harcayıp 40.000 TL satış getirdiyseniz ROAS 4'tür. Ancak yüksek ROAS kâr anlamına gelmez; zarar etmemek için gereken en düşük ROAS'ı kendi brüt kâr marjınızdan hesaplamanız ve Meta'nın satışları doğru ölçtüğünden emin olmanız gerekir.",
+    "body": """
+<p>E-ticaret yapan işletme sahipleriyle konuştuğumuzda en sık duyduğumuz cümlelerden biri şu: “Reklam Yöneticisi ROAS 3 diyor ama kasaya para girmiyor.” ROAS, reklamın satışa etkisini tek bir sayıyla gösterdiği için çok kullanılır; ama yanlış okunduğunda yanlış kararlara da en çok onun yüzünden gidilir. Bu yazıda ROAS'ın ne olduğunu, nasıl hesaplandığını, sizin işletmeniz için hangi seviyenin başa baş olduğunu ve Meta'da bu sayıyı neyin etkilediğini anlatıyoruz.</p>
+<h2>ROAS nedir?</h2>
+<p>ROAS, İngilizce “return on ad spend” ifadesinin kısaltmasıdır ve reklama harcadığınız her 1 TL'nin karşılığında ne kadar satış (dönüşüm değeri) elde ettiğinizi gösterir. Google Ads da hedef ROAS'ı, reklama harcadığınız her birim para için elde etmek istediğiniz ortalama dönüşüm değeri (örneğin gelir) olarak tanımlar (<a href="https://support.google.com/google-ads/answer/6268637?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>). Meta'nın Reklam Yöneticisi'nde de satın alma ROAS'ı adıyla raporlanan bir metrik bulunur (<a href="https://www.facebook.com/business/help/274294333328345" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>).</p>
+<h2>ROAS nasıl hesaplanır?</h2>
+<p>Formül basittir: <strong>ROAS = reklamlardan gelen satış tutarı ÷ reklam harcaması</strong>. Sonuç oran olarak (ör. 4) ya da yüzde olarak (ör. %400) yazılabilir. Google'ın örneği de bu şekildedir: 1 dolarlık reklam harcamasından 5 dolar satış hedefleyen bir mağaza için hedef ROAS %500'dür (<a href="https://support.google.com/google-ads/answer/6268637?hl=tr" target="_blank" rel="noopener">Google Ads Yardım</a>).</p>
+<table>
+<thead><tr><th>Reklam harcaması</th><th>Reklamdan gelen satış</th><th>ROAS</th></tr></thead>
+<tbody>
+<tr><td>10.000 TL</td><td>20.000 TL</td><td>2 (%200)</td></tr>
+<tr><td>10.000 TL</td><td>40.000 TL</td><td>4 (%400)</td></tr>
+<tr><td>10.000 TL</td><td>8.000 TL</td><td>0,8 (%80)</td></tr>
+</tbody>
+</table>
+<p>Tablodaki rakamlar yalnızca hesap yöntemini göstermek içindir. Dikkat edilmesi gereken nokta, “satış tutarı”nın ciro olmasıdır; ürün maliyeti, kargo, iade ve ödeme komisyonları bu sayının içinden henüz düşülmemiştir.</p>
+<h2>Başa baş ROAS nasıl bulunur?</h2>
+<p>“İyi ROAS kaç olmalı?” sorusunun herkese uyan bir cevabı yoktur, çünkü cevap kâr marjınıza bağlıdır. Biz önce zarar etmemek için gereken en düşük ROAS'ı, yani başa baş ROAS'ı hesaplıyoruz:</p>
+<ol>
+<li><strong>Ortalama sipariş tutarını bulun.</strong> Son birkaç ayın siparişlerinden KDV hariç ortalama sepet tutarını çıkarın.</li>
+<li><strong>Brüt kâr marjını hesaplayın.</strong> Ürün maliyeti, kargo, paketleme, ödeme komisyonu ve ortalama iade kaybını düştükten sonra satış tutarının yüzde kaçı size kalıyor?</li>
+<li><strong>Başa baş ROAS'ı hesaplayın.</strong> Başa baş ROAS = 1 ÷ brüt kâr marjı. Örnek: marjınız %25 ise başa baş ROAS 1 ÷ 0,25 = 4'tür. Bu durumda ROAS 3 olan bir kampanya, ciro getirse de her satışta zarar ettiriyordur.</li>
+<li><strong>Hedef ROAS'ı belirleyin.</strong> Başa baş seviyesinin üzerine istediğiniz kâr payını ekleyin. Tekrar satın alan müşteriniz çoksa, ilk siparişte başa baş seviyesine yakın bir ROAS'ı bilerek kabul edebilirsiniz.</li>
+<li><strong>Ölçümü kontrol edin.</strong> Reklam Yöneticisi'ndeki satış sayısını kendi sipariş panelinizle karşılaştırın. Arada büyük fark varsa ROAS'a dayanarak bütçe kararı vermeyin.</li>
+</ol>
+<p>Aynı mantıkla bütçeyi de geriye doğru hesaplayabilirsiniz; adımlarını [[post:reklam-butcesi|Meta reklam bütçesi nasıl hesaplanır]] yazımızda anlattık.</p>
+<h2>Meta'daki ROAS neden sipariş panelinizle tutmuyor?</h2>
+<p>Meta'daki ROAS, Meta'nın reklama atfettiği satışlara dayanır; bu yüzden kendi panelinizdeki satış rakamıyla birebir aynı olmaz. En sık üç sebep görüyoruz:</p>
+<ul>
+<li><strong>Eksik ölçüm:</strong> Satın alma etkinliği yalnızca tarayıcıdaki pikselden gidiyorsa reklam engelleyiciler ve tarayıcı kısıtlamaları yüzünden bazı satışlar Meta'ya ulaşmaz. Sunucu tarafından da veri göndermek için [[post:donusum-api|Meta Dönüşüm API kurulumunu]] öneriyoruz.</li>
+<li><strong>Değer gönderilmemesi:</strong> Purchase etkinliğinde sipariş tutarı ve para birimi gitmiyorsa Meta satış sayısını görür ama ROAS hesaplayamaz.</li>
+<li><strong>İlişkilendirme ayarı:</strong> Meta, satışı belirli bir süre içinde reklama tıklayan ya da reklamı gören kişilere bağlar. Reklam Yöneticisi'nde gösterilen bildirime göre 5 Kasım 2026'dan itibaren web sitesi ve mağaza dönüşümleri, tıklama sonuçlarında yalnızca bağlantı tıklamalarından sonra raporlanıyor; beğeni, yorum gibi etkileşimlerden sonraki satışlar ayrı bir “etkileşim sonrası” (engage-through) ilişkilendirmesinde gösteriliyor (<a href="https://www.jonloomer.com/qvt/click-attribution-reporting-update/" target="_blank" rel="noopener">Jon Loomer</a>). Bu tarihten önceki ve sonraki ROAS'ı karşılaştırırken bu değişikliği hesaba katın.</li>
+</ul>
+<h2>Meta'da ROAS'ı hangi ayarlar etkiler?</h2>
+<p>Meta'nın geliştirici dokümanına göre, reklam harcamasının getirisi ana başarı ölçünüzse ve işlem değerlerini Meta'ya gönderebiliyorsanız, değer optimizasyonu ile birlikte minimum ROAS (ROAS hedefi) teklif stratejisi kullanılabilir. Aynı doküman, bu eşiği çok yüksek belirlemenin reklamın yeterince gösterilmemesine yol açabileceği uyarısını da yapıyor (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/overview/bid-strategy" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>Pratikte ROAS'ı en çok etkileyen kararlar ise şunlar:</p>
+<ul>
+<li><strong>Ürün ve teklif:</strong> Fiyat, kargo ücreti ve iade koşulları reklamdan önce dönüşüm oranını belirler.</li>
+<li><strong>Doğru kampanya hedefi:</strong> Satış istiyorsanız trafik ya da etkileşim hedefiyle değil, satış hedefiyle kampanya kurun.</li>
+<li><strong>Kitle sıcaklığı:</strong> Sitenizi ziyaret etmiş ya da sepete ürün eklemiş kişilere gösterilen reklamların ROAS'ı, sizi hiç tanımayan kişilere gösterilenlerden genellikle farklıdır. İkisini ayrı değerlendirin.</li>
+<li><strong>Ürün kataloğu:</strong> Çok ürünlü mağazalarda, kişinin baktığı ürünü otomatik gösteren katalog reklamları önemli bir araçtır; kurulumunu [[post:katalog|Meta katalog reklamı nasıl yapılır]] rehberimizde anlattık.</li>
+</ul>
+<h2>ROAS'a bakarken en sık yapılan hatalar nelerdir?</h2>
+<ul>
+<li>Yalnızca ROAS'a bakıp kâr marjını hesaba katmamak.</li>
+<li>Yeniden hedefleme kampanyasının yüksek ROAS'ına bakıp tüm bütçeyi oraya kaydırmak. Bu kitle, yeni ziyaretçi gelmezse zamanla küçülür.</li>
+<li>Birkaç günlük veriye bakıp kampanyayı kapatmak; satışların bir kısmı reklamı gördükten günler sonra gelir.</li>
+<li>Ölçümü doğrulamadan Meta'daki rakamı kesin gerçek kabul etmek.</li>
+</ul>
+<h2>ROAS'ınızı birlikte inceleyelim mi?</h2>
+<p>Hiçbir ajans belirli bir ROAS'ı garanti edemez; ama doğru ölçüm, doğru hedef ve kâr marjınıza göre konmuş bir başa baş çizgisiyle hangi kampanyanın gerçekten para kazandırdığını görmek mümkündür. Piksel, Dönüşüm API, katalog ve yeniden hedefleme kurulumunu sizin için yapmamızı isterseniz [[services|e-ticaret büyüme ve Meta reklam yönetimi hizmetlerimize]] göz atabilirsiniz.</p>
+""",
+    "faq": [
+      ("ROAS nedir?", "ROAS (return on ad spend), reklama harcadığınız her 1 TL karşılığında ne kadar satış elde ettiğinizi gösteren orandır. Reklamlardan gelen satış tutarı reklam harcamasına bölünerek bulunur."),
+      ("ROAS nasıl hesaplanır?", "ROAS = reklamlardan gelen satış tutarı ÷ reklam harcaması. Örneğin 5.000 TL harcama ile 20.000 TL satış elde ettiyseniz ROAS 4, yani %400'dür."),
+      ("İyi bir ROAS kaç olmalı?", "Herkese uyan bir rakam yoktur. Önce başa baş ROAS'ı hesaplayın: 1 ÷ brüt kâr marjı. Marjınız %25 ise başa baş ROAS 4'tür; bunun altındaki ROAS ciro getirse de zarar ettirir."),
+      ("Meta'daki ROAS neden kendi satış rakamımla tutmuyor?", "Meta yalnızca ölçebildiği ve reklama atfettiği satışları sayar. Eksik piksel kurulumu, satın alma değerinin gönderilmemesi ve ilişkilendirme ayarları farkın en sık sebepleridir."),
+      ("ROAS ile ROI arasındaki fark nedir?", "ROAS ciroyu reklam harcamasıyla karşılaştırır; ROI ise maliyetler düşüldükten sonraki kârı toplam yatırımla karşılaştırır. Bu yüzden ROAS yüksek olduğu hâlde ROI negatif olabilir."),
+    ],
+  },
+  "en": {
+    "slug": "what-is-roas-meta-ads",
+    "title": "What is ROAS and how do you calculate it for Meta ads?",
+    "desc": "What is ROAS and how do you calculate it? Read return on ad spend correctly, work out your break-even ROAS from your margin, and see what moves ROAS on Meta.",
+    "answer": "ROAS (return on ad spend) is the revenue your ads bring in divided by what you spent on them: spend $1,000 and make $4,000 in sales and your ROAS is 4. A high ROAS isn't the same as profit, though; work out your break-even ROAS from your gross margin and make sure Meta is measuring your sales accurately before you act on the number.",
+    "body": """
+<p>One line we hear a lot from e-commerce owners is: “Ads Manager says my ROAS is 3, but I'm not making any money.” ROAS is popular because it sums up an ad's effect on sales in one number, and that's exactly why it leads to so many bad decisions when it's misread. Below we cover what ROAS is, how to calculate it, what break-even looks like for your business, and what affects the number on Meta.</p>
+<h2>What is ROAS?</h2>
+<p>ROAS stands for return on ad spend: how much revenue (conversion value) you get back for every dollar you spend on ads. Google Ads defines target ROAS the same way, as the average conversion value, such as revenue, you'd like to get for each dollar you spend on ads (<a href="https://support.google.com/google-ads/answer/6268637?hl=en" target="_blank" rel="noopener">Google Ads Help</a>). Meta's Ads Manager also reports a purchase ROAS metric (<a href="https://www.facebook.com/business/help/274294333328345" target="_blank" rel="noopener">Meta Business Help Center</a>).</p>
+<h2>How do you calculate ROAS?</h2>
+<p>The formula is simple: <strong>ROAS = revenue from ads ÷ ad spend</strong>. You can write it as a ratio (4) or a percentage (400%). Google's own example works the same way: a store aiming for $5 in sales from every $1 of ad spend has a target ROAS of 500% (<a href="https://support.google.com/google-ads/answer/6268637?hl=en" target="_blank" rel="noopener">Google Ads Help</a>).</p>
+<table>
+<thead><tr><th>Ad spend</th><th>Revenue from ads</th><th>ROAS</th></tr></thead>
+<tbody>
+<tr><td>$1,000</td><td>$2,000</td><td>2 (200%)</td></tr>
+<tr><td>$1,000</td><td>$4,000</td><td>4 (400%)</td></tr>
+<tr><td>$1,000</td><td>$800</td><td>0.8 (80%)</td></tr>
+</tbody>
+</table>
+<p>These figures only illustrate the math. Keep in mind that “revenue” here is top-line sales: product costs, shipping, returns and payment fees haven't come out of it yet.</p>
+<h2>How do you find your break-even ROAS?</h2>
+<p>There's no universal answer to “what's a good ROAS?” because it depends on your margin. We always start by working out the lowest ROAS you can run at without losing money:</p>
+<ol>
+<li><strong>Find your average order value.</strong> Use the last few months of orders, excluding sales tax.</li>
+<li><strong>Work out your gross margin.</strong> After product cost, shipping, packaging, payment fees and average return losses, what share of each sale do you keep?</li>
+<li><strong>Calculate break-even ROAS.</strong> Break-even ROAS = 1 ÷ gross margin. With a 25% margin, break-even is 1 ÷ 0.25 = 4. A campaign at ROAS 3 brings in revenue but loses money on every sale.</li>
+<li><strong>Set your target.</strong> Add the profit you want on top of break-even. If many customers buy again, you may knowingly accept close to break-even on the first order.</li>
+<li><strong>Check your tracking.</strong> Compare purchases in Ads Manager with your own order system. If they're far apart, don't make budget calls based on ROAS.</li>
+</ol>
+<p>You can size your budget backwards with the same logic; we walk through it in [[post:reklam-butcesi|how much to spend on Meta ads]].</p>
+<h2>Why doesn't Meta's ROAS match your store's numbers?</h2>
+<p>Meta's ROAS is based on the sales Meta attributes to your ads, so it rarely matches your store dashboard exactly. The three causes we see most often:</p>
+<ul>
+<li><strong>Missing data:</strong> If purchases are only sent from the browser Pixel, ad blockers and browser restrictions stop some of them reaching Meta. We recommend also sending events server-side with the [[post:donusum-api|Meta Conversions API]].</li>
+<li><strong>No purchase value:</strong> If your Purchase event doesn't include order value and currency, Meta can count sales but can't calculate ROAS.</li>
+<li><strong>Attribution settings:</strong> Meta credits a sale to people who clicked or saw your ad within a set window. According to the notice shown in Ads Manager, from November 5, 2026 click results report website and in-store conversions only after link clicks; sales after likes, comments and other engagement are reported under a separate engage-through attribution (<a href="https://www.jonloomer.com/qvt/click-attribution-reporting-update/" target="_blank" rel="noopener">Jon Loomer</a>). Allow for this when comparing ROAS before and after that date.</li>
+</ul>
+<h2>Which Meta settings affect ROAS?</h2>
+<p>Meta's developer documentation says that if return on ad spend is your primary measure of success and you can pass transaction values back to Meta, you can use value optimization with a minimum ROAS (ROAS goal) bid strategy. The same page warns that setting the floor too high can lead to under-delivery (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/bidding/overview/bid-strategy" target="_blank" rel="noopener">Meta for Developers</a>).</p>
+<p>In practice, the decisions that move ROAS most are:</p>
+<ul>
+<li><strong>Product and offer:</strong> Price, shipping cost and return terms shape your conversion rate before any ad does.</li>
+<li><strong>The right objective:</strong> If you want sales, run a sales campaign, not a traffic or engagement one.</li>
+<li><strong>Audience warmth:</strong> Ads shown to site visitors or cart abandoners usually perform differently from ads shown to people who've never heard of you. Judge them separately.</li>
+<li><strong>Your product catalog:</strong> For stores with many products, catalog ads that automatically show people the items they viewed are a key tool; see our [[post:katalog|Meta catalog ads setup guide]].</li>
+</ul>
+<h2>What are the most common ROAS mistakes?</h2>
+<ul>
+<li>Looking at ROAS without accounting for margin.</li>
+<li>Moving the whole budget into retargeting because its ROAS looks high. Without new visitors, that audience shrinks.</li>
+<li>Killing a campaign after a few days; some sales come days after someone sees the ad.</li>
+<li>Treating Meta's number as the absolute truth without checking your tracking.</li>
+</ul>
+<h2>Want us to look at your ROAS?</h2>
+<p>No agency can guarantee a particular ROAS, but with accurate tracking, the right objective and a break-even line based on your margin, you can see which campaigns actually make money. If you'd like us to set up your Pixel, Conversions API, catalog and retargeting, take a look at our [[services|e-commerce growth and Meta ad management services]].</p>
+""",
+    "faq": [
+      ("What is ROAS?", "ROAS (return on ad spend) shows how much revenue you get for every dollar spent on ads. It's revenue from ads divided by ad spend."),
+      ("How do you calculate ROAS?", "ROAS = revenue from ads ÷ ad spend. If you spent $500 and made $2,000 in sales, your ROAS is 4, or 400%."),
+      ("What is a good ROAS for Meta ads?", "There's no universal number. Start with break-even ROAS: 1 ÷ gross margin. With a 25% margin, break-even is 4, and anything below that brings in revenue but loses money."),
+      ("Why doesn't Meta's ROAS match my store's sales?", "Meta only counts sales it can measure and attribute to your ads. Incomplete Pixel setup, missing purchase values and attribution settings are the most common reasons for the gap."),
+      ("What's the difference between ROAS and ROI?", "ROAS compares revenue with ad spend; ROI compares profit after all costs with the total investment. That's why ROAS can look high while ROI is negative."),
+    ],
+  },
+},
+{
   "key": "hesap-kisitlandi",
   "date": "2026-12-18",
   "minutes": 7,
@@ -311,7 +446,7 @@ POSTS = [
 <ul>
 <li><strong>Sonuç maliyeti hedefin altındaysa ve birkaç gündür istikrarlıysa.</strong> Tek bir iyi güne bakarak bütçeyi katlamayın.</li>
 <li><strong>Artışı kademeli yapın.</strong> Büyük ve ani değişiklikler reklam setini yeniden öğrenme aşamasına sokabilir; artırdıktan sonra sonucu birkaç gün izleyin.</li>
-<li><strong>Ölçüm doğruysa.</strong> Satış ya da form ölçümü eksikse hangi reklamın para kazandırdığını göremezsiniz; bütçeyi artırmak tahmine para harcamak olur.</li>
+<li><strong>Ölçüm doğruysa.</strong> Satış ya da form ölçümü eksikse hangi reklamın para kazandırdığını göremezsiniz; bütçeyi artırmak tahmine para harcamak olur. Satış kampanyalarında bu kararı [[post:roas|ROAS ve başa baş ROAS hesabına]] göre vermenizi öneriyoruz.</li>
 <li><strong>Gelen talebi karşılayabiliyorsanız.</strong> Mesajlara geç dönülüyorsa daha fazla bütçe daha fazla kaçan müşteri demektir.</li>
 </ul>
 <h2>Bütçe konusunda en sık yapılan hatalar nelerdir?</h2>
@@ -367,7 +502,7 @@ POSTS = [
 <ul>
 <li><strong>When cost per result is below target and steady for several days.</strong> Don't double the budget on the strength of one good day.</li>
 <li><strong>Gradually.</strong> Large, sudden changes can push the ad set back into learning; watch results for a few days after each increase.</li>
-<li><strong>When tracking is reliable.</strong> Without proper sales or lead tracking you can't see which ad makes money, so scaling is guesswork.</li>
+<li><strong>When tracking is reliable.</strong> Without proper sales or lead tracking you can't see which ad makes money, so scaling is guesswork. For sales campaigns, we base this call on [[post:roas|ROAS and your break-even ROAS]].</li>
 <li><strong>When you can handle the demand.</strong> If replies are already slow, more budget just means more lost customers.</li>
 </ul>
 <h2>What are the most common budget mistakes?</h2>
@@ -1469,7 +1604,7 @@ POSTS = [
 <li><strong>Güncelliğe dikkat edin:</strong> Etkinlikleri gerçek zamanlı ya da gerçek zamana yakın gönderin; saatlerce bekleyen toplu gönderimler optimizasyonu zayıflatır.</li>
 </ul>
 <h2>Dönüşüm API her sorunu çözer mi?</h2>
-<p>Hayır. Dönüşüm API ölçümü güçlendirir ama zayıf bir teklifi ya da yanlış kampanya hedefini düzeltmez. Reklamınız gösterim alıp sonuç getirmiyorsa önce [[post:mesaj-gelmiyor|gösterim alıp sonuç getirmeyen reklamların 5 sebebini]] kontrol edin. Ölçüm altyapısı oturduktan sonra [[post:katalog|Meta katalog reklamları]], [[post:yeniden-hedefleme|Meta'da yeniden hedefleme]] ve ROAS takibi anlam kazanır.</p>
+<p>Hayır. Dönüşüm API ölçümü güçlendirir ama zayıf bir teklifi ya da yanlış kampanya hedefini düzeltmez. Reklamınız gösterim alıp sonuç getirmiyorsa önce [[post:mesaj-gelmiyor|gösterim alıp sonuç getirmeyen reklamların 5 sebebini]] kontrol edin. Ölçüm altyapısı oturduktan sonra [[post:katalog|Meta katalog reklamları]], [[post:yeniden-hedefleme|Meta'da yeniden hedefleme]] ve [[post:roas|ROAS hesabı ve başa baş ROAS takibi]] anlam kazanır.</p>
 <h2>Nasıl destek alabilirsiniz?</h2>
 <p>Piksel, Dönüşüm API ve katalog kurulumunu reklam yönetimiyle birlikte ele aldığımız [[services|e-ticaret büyüme hizmetimize]] bakabilirsiniz. Olaylar Yöneticisi'ni kendiniz okumayı öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kendi hesabınız üzerinde birlikte çalışıyoruz.</p>
 """,
@@ -1529,7 +1664,7 @@ POSTS = [
 <li><strong>Mind freshness:</strong> send events in real time or close to it; batches that sit for hours weaken optimization.</li>
 </ul>
 <h2>Does the Conversions API fix everything?</h2>
-<p>No. It strengthens measurement, but it won't fix a weak offer or the wrong campaign objective. If your ad gets impressions but no results, first work through [[post:mesaj-gelmiyor|8 reasons an ad gets impressions but no messages]]. Once tracking is solid, [[post:katalog|Meta catalog ads]], [[post:yeniden-hedefleme|retargeting on Facebook and Instagram]] and ROAS tracking start to pay off.</p>
+<p>No. It strengthens measurement, but it won't fix a weak offer or the wrong campaign objective. If your ad gets impressions but no results, first work through [[post:mesaj-gelmiyor|8 reasons an ad gets impressions but no messages]]. Once tracking is solid, [[post:katalog|Meta catalog ads]], [[post:yeniden-hedefleme|retargeting on Facebook and Instagram]] and [[post:roas|tracking ROAS against your break-even point]] start to pay off.</p>
 <h2>How can we help?</h2>
 <p>Our [[services|e-commerce growth service]] covers Pixel, Conversions API and catalog setup together with ad management. If you'd rather learn to read Events Manager yourself, our [[training|live Meta ads training]] works through it on your own account.</p>
 """,

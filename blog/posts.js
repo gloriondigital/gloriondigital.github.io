@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/roas-nedir-nasil-hesaplanir/",
+   "title": "ROAS nedir, nasıl hesaplanır? Meta reklamları için rehber",
+   "excerpt": "ROAS nedir, nasıl hesaplanır? Reklam harcamasının getirisini doğru okumak, başa baş ROAS'ı kâr marjınızdan bulmak ve Meta'da ROAS'ı etkileyen ayarlar.",
+   "tag": "E-Ticaret",
+   "date": "22 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/what-is-roas-meta-ads/",
+   "title": "What is ROAS and how do you calculate it for Meta ads?",
+   "excerpt": "What is ROAS and how do you calculate it? Read return on ad spend correctly, work out your break-even ROAS from your margin, and see what moves ROAS on Meta.",
+   "tag": "E-Commerce",
+   "date": "December 22, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/meta-reklam-hesabi-kisitlandi/",
    "title": "Meta reklam hesabı kısıtlandı mı? Sebepler ve itiraz",
    "excerpt": "Meta reklam hesabınız kısıtlandı ya da devre dışı mı kaldı? Kısıtlamanın sebebini nerede görürsünüz, nasıl itiraz edersiniz, beklerken neleri yapmamalısınız?",
