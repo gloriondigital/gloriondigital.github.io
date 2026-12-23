@@ -818,13 +818,14 @@ POSTS = [
 {
   "key": "form-reklami",
   "date": "2026-12-08",
-  "minutes": 7,
+  "updated": "2026-12-23",
+  "minutes": 9,
   "cat": ("Meta Reklamları", "Meta Ads"),
   "related": ["anaokulu-rehber", "emlak", "donusum-api"],
   "tr": {
     "slug": "meta-form-reklami-nasil-yapilir",
-    "title": "Meta form reklamı nasıl yapılır? Adım adım kurulum",
-    "desc": "Facebook ve İnstagram form reklamı (potansiyel müşteri reklamı) nasıl yapılır? Form türü, sorular, gizlilik metni, formları indirme ve geri dönüş adım adım.",
+    "title": "Meta form reklamı nasıl yapılır? Kurulum ve form örneği",
+    "desc": "Facebook ve İnstagram form reklamı nasıl yapılır? Anında form örneği, soru türleri, randevu sorusu, gizlilik metni, formları indirme ve geri dönüş adım adım.",
     "answer": "Meta form reklamı yapmak için Reklam Yöneticisi'nde Potansiyel Müşteri hedefli bir kampanya açın, dönüşüm yeri olarak anında formu seçin ve kısa bir form hazırlayın: ad, telefon ve en fazla bir iki eleme sorusu, gizlilik politikası linki ve teşekkür ekranı. Gelen formları Meta Business Suite'teki Potansiyel Müşteri Merkezi'nden indirin ya da CRM'inize bağlayın ve formu bırakan kişiyi aynı gün arayın.",
     "body": """
 <p>Form reklamı, Meta'da “potansiyel müşteri reklamı” ya da “anında form” olarak da geçer: kullanıcı reklamdaki butona dokunur, sitenize gitmeden Facebook veya İnstagram içinde açılan kısa bir formu doldurur, bilgileri size ulaşır. Siteniz yoksa ya da yavaşsa, telefonla geri dönüş yapan bir işletmeyseniz bu format çok işe yarar. Bu yazıda form reklamını nasıl kurduğumuzu, formu nasıl kısa ama seçici tuttuğumuzu ve gelen kayıtları nasıl takip ettiğimizi anlatıyoruz.</p>
@@ -853,6 +854,31 @@ POSTS = [
 <li><strong>Teşekkür ekranını kullanın.</strong> Formu bırakan kişiye ne zaman aranacağını söyleyin; WhatsApp ya da web sitesi butonu ekleyerek hemen iletişime geçmek isteyenlere yol açın.</li>
 <li><strong>Reklamı hazırlayın ve yayına alın.</strong> Görsel, metin ve formun giriş ekranı aynı teklifi anlatmalı. Reklamda “ücretsiz deneme dersi” yazıp formda farklı bir şey sormak, formu yarıda bırakma sebebidir.</li>
 </ol>
+<h2>Örnek bir anında form nasıl görünür?</h2>
+<p>“Formu nasıl kurgulamalıyım?” sorusuna en kısa cevap, ekran ekran bir örnek. Aşağıdaki tabloda bir anaokulunun kayıt dönemi için hazırlayabileceği bir anında formu gösteriyoruz; metinler yalnızca örnektir, kendi teklifinize göre değiştirin:</p>
+<table>
+<thead><tr><th>Form ekranı</th><th>Örnek içerik</th></tr></thead>
+<tbody>
+<tr><td>Giriş ekranı</td><td>“2027 kayıtları başladı. Formu bırakın, okulumuzu gezmek için size uygun saati birlikte planlayalım.”</td></tr>
+<tr><td>Önceden dolu sorular</td><td>Ad soyad ve telefon numarası</td></tr>
+<tr><td>Eleme sorusu (çoktan seçmeli)</td><td>“Çocuğunuz hangi yaş grubunda?” 2–3 yaş / 3–4 yaş / 4–5 yaş</td></tr>
+<tr><td>Randevu sorusu</td><td>“Okul ziyareti için size uygun gün ve saat”</td></tr>
+<tr><td>Gizlilik</td><td>KVKK aydınlatma metnini de içeren gizlilik politikası linki</td></tr>
+<tr><td>Tamamlama ekranı</td><td>“Teşekkürler! Bugün içinde sizi arayacağız.” + WhatsApp butonu</td></tr>
+</tbody>
+</table>
+<p>Bu yapı, formu iki dakikadan kısa sürede doldurulabilir tutarken arayacağınız kişi hakkında ihtiyacınız olan iki bilgiyi (yaş grubu ve uygun zaman) önceden verir. Velilere yönelik reklamın diğer adımlarını [[post:anaokulu|anaokulu reklamında doğru veliye ulaşmak]] yazımızda anlattık.</p>
+<h2>Formda hangi alanları ve soru türlerini kullanabilirsiniz?</h2>
+<p>Meta'nın geliştirici dokümanında yer alan başlıca soru türleri şunlar (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/create" target="_blank" rel="noopener">Meta for Developers</a>):</p>
+<ul>
+<li><strong>Önceden dolu iletişim alanları:</strong> ad soyad (ya da ad ve soyad ayrı ayrı), e-posta ve telefon gibi alanlar, kişinin Meta'da paylaştığı bilgilerle doldurulur.</li>
+<li><strong>Özel sorular:</strong> kendi yazdığınız sorular; seçenek eklerseniz çoktan seçmeli soru olarak gösterilir. Eleme sorusunu bu türle hazırlıyoruz.</li>
+<li><strong>Randevu sorusu:</strong> kişiye sınırlı saat seçenekleriyle bir tarih ve saat seçici gösterir; altına “Sizi arayıp randevunuzu teyit edeceğiz” gibi bir açıklama eklenebilir. Güzellik salonu, klinik ve okul ziyareti gibi randevulu işler için uygundur.</li>
+<li><strong>Mağaza bulucu:</strong> kişinin size en yakın şubeyi seçmesini sağlar; kullanmak için Facebook'ta mağaza sayfaları yapısı kurulmuş olmalıdır. Şubeli işletmeler için bu yapıyı [[post:magaza|mağaza reklamı nasıl yapılır]] yazımızda anlattık.</li>
+</ul>
+<p>Aynı dokümana göre form varsayılan olarak kayıt sayısı (hacim) için optimize edilir; yüksek niyet ayarı ise kişinin göndermeden önce cevaplarını gözden geçirip onayladığı bir adım ekler. Tamamlama ekranına bir dosya indirme butonu da eklenebilir; bu, katalog ya da fiyat listesi karşılığında form toplayan işletmeler için kullanışlıdır.</p>
+<h2>Yayındaki bir formu değiştirebilir veya silebilir misiniz?</h2>
+<p>Formu yayına aldıktan sonra soru eklemek ya da metni baştan değiştirmek istediğinizde biz eski formu düzenlemek yerine kopyasını alıp yeni bir sürüm hazırlıyor ve reklama bu yeni formu bağlıyoruz; böylece hangi formun kaç kayıt getirdiği karışmaz. Eski formu silemezsiniz: Meta formların silinmesini desteklemez, yalnızca arşivlenmesine izin verir. Arşivlenen form Formlar Kütüphanesi'nde varsayılan olarak gizlenir ve reklamda kullanılamaz, ancak istenirse yeniden etkinleştirilebilir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/create" target="_blank" rel="noopener">Meta for Developers</a>).</p>
 <h2>Gelen formları nereden görür, nasıl takip edersiniz?</h2>
 <p>Meta, kayıtlara ulaşmak için üç yol sunuyor: Meta Business Suite'teki Potansiyel Müşteri Merkezi'nden kayıtları yönetip indirebilir, CRM'inizi webhook ile bağlayıp kayıtları gerçek zamanlıya yakın alabilir ya da Graph API ile toplu çekebilirsiniz (<a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/" target="_blank" rel="noopener">Meta for Developers</a>). Webhook bildirimleri birkaç dakikaya kadar gecikebilir. Küçük işletmeler için en pratik yol, Potansiyel Müşteri Merkezi'ni her gün belirli saatlerde kontrol edip arama listesi çıkarmaktır; kayıt sayısı arttıkça CRM entegrasyonuna geçmek mantıklı olur.</p>
 <p>Unutmayın: form reklamında satış formla değil, telefonla kazanılır. Biz form bırakanı ilk birkaç saat içinde aramayı, ulaşılamayan kişiye aynı gün kısa bir mesaj atmayı öneriyoruz.</p>
@@ -880,13 +906,15 @@ POSTS = [
       ("Form reklamından gelen bilgileri nereden indiririm?", "Meta Business Suite'teki Potansiyel Müşteri Merkezi'nden kayıtları görüp indirebilirsiniz. Kayıt sayısı fazlaysa CRM'inizi webhook ile bağlayarak kayıtları otomatik alabilirsiniz."),
       ("Formda kaç soru olmalı?", "Çoğu işletme için ad, telefon ve bir iki eleme sorusu yeterlidir. Soru sayısı arttıkça formu tamamlayan kişi sayısı düşer."),
       ("Form reklamı mı mesaj reklamı mı daha iyi?", "Telefonla geri dönüş yapan ve kayıtları liste hâlinde takip etmek isteyen işletmeler için form, gün içinde mesajlara hızlı cevap verebilen işletmeler için mesaj reklamı daha uygundur."),
+      ("Örnek bir Meta anında formunda hangi sorular olmalı?", "Önceden dolu ad soyad ve telefon alanları, bir çoktan seçmeli eleme sorusu ve gerekiyorsa bir randevu sorusu çoğu işletme için yeterlidir. Buna gizlilik politikası linki ve ne zaman aranacağını söyleyen bir tamamlama ekranı eklenir."),
+      ("Yayındaki bir Meta formunu silebilir miyim?", "Hayır, Meta formların silinmesini desteklemez; formu yalnızca arşivleyebilirsiniz. Arşivlenen form reklamda kullanılamaz ama gerekirse yeniden etkinleştirilebilir."),
     ],
   },
   "en": {
     "slug": "facebook-lead-ads-instant-forms",
-    "title": "Facebook lead ads: how to set up instant forms",
-    "desc": "How to run Facebook and Instagram lead ads with instant forms: objective, form type, questions, privacy policy, downloading leads and following up fast.",
-    "answer": "To run Meta lead ads, create a campaign with the Leads objective in Ads Manager, choose instant forms as the conversion location and keep the form short: name, phone and one or two qualifying questions, a privacy policy link and a thank-you screen. Download leads from the Leads Center in Meta Business Suite or connect your CRM, and call people back the same day.",
+    "title": "Facebook lead form ads: instant form setup + example",
+    "desc": "How to set up Facebook lead form ads: a Meta instant form example, question types and fields, appointment questions, privacy policy and where to find leads.",
+    "answer": "To run Facebook lead form ads, create a campaign with the Leads objective in Ads Manager, choose instant forms as the conversion location and keep the form short: name, phone and one or two qualifying questions, a privacy policy link and a thank-you screen. Download leads from the Leads Center in Meta Business Suite or connect your CRM, and call people back the same day.",
     "body": """
 <p>Lead ads, also called instant forms, let people tap a button in your ad and fill in a short form inside Facebook or Instagram without leaving the app. If you don't have a website, your site is slow, or your team sells over the phone, this format works well. Here's how we set up lead ads, keep forms short but selective, and follow up on the leads that come in.</p>
 <h2>What are Meta lead ads and how do they work?</h2>
@@ -914,6 +942,31 @@ POSTS = [
 <li><strong>Use the thank-you screen.</strong> Tell people when they'll be called, and add a WhatsApp or website button for those who want to reach you right away.</li>
 <li><strong>Build the ad and publish.</strong> The image, copy and the form's intro screen should promise the same thing. Advertising a “free trial class” and then asking about something else is a classic reason people abandon the form.</li>
 </ol>
+<h2>What does a good Facebook instant form look like? An example</h2>
+<p>The quickest way to answer “how should I build my form?” is a screen-by-screen example. Here's an instant form a preschool could use for its enrollment season; the copy is only illustrative, so adapt it to your own offer:</p>
+<table>
+<thead><tr><th>Form screen</th><th>Example content</th></tr></thead>
+<tbody>
+<tr><td>Intro</td><td>“2027 enrollment is open. Leave your details and we'll find a time for you to visit the school.”</td></tr>
+<tr><td>Prefilled questions</td><td>Full name and phone number</td></tr>
+<tr><td>Qualifying question (multiple choice)</td><td>“How old is your child?” 2–3 / 3–4 / 4–5</td></tr>
+<tr><td>Appointment question</td><td>“Preferred day and time for a school visit”</td></tr>
+<tr><td>Privacy</td><td>Link to a privacy policy that covers how you use the data</td></tr>
+<tr><td>Completion screen</td><td>“Thanks! We'll call you today.” plus a WhatsApp button</td></tr>
+</tbody>
+</table>
+<p>This keeps the form short enough to finish in under two minutes while giving you the two things you need before you call: the age group and a convenient time. The rest of the parent-targeting setup is in our guide to [[post:anaokulu|targeting the right parents with preschool ads]].</p>
+<h2>Which lead form fields and question types can you use?</h2>
+<p>These are the main question types described in Meta's developer documentation (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/create" target="_blank" rel="noopener">Meta for Developers</a>):</p>
+<ul>
+<li><strong>Prefilled contact fields:</strong> full name (or first and last name), email and phone, filled in from information people have shared with Meta.</li>
+<li><strong>Custom questions:</strong> questions you write yourself; add options and they appear as multiple choice. This is how we build qualifying questions.</li>
+<li><strong>Appointment request:</strong> shows a date and time selector with a limited choice of hours, with an optional note such as “We'll call you to confirm your appointment.” Useful for salons, clinics and school visits.</li>
+<li><strong>Store locator:</strong> lets people pick their nearest branch; it requires a store Pages structure on Facebook. We cover that setup for multi-location businesses in our [[post:magaza|Facebook ads for retail stores guide]].</li>
+</ul>
+<p>The same documentation says forms are optimized for lead volume by default, while the higher-intent setting adds a step where people review and confirm their answers before submitting. You can also add a file download button to the completion screen, which works well if you offer a brochure or price list in exchange for the form.</p>
+<h2>Can you edit or delete an instant form after it's published?</h2>
+<p>When we need to add a question or rewrite a live form, we don't edit the old one: we duplicate it, make a new version and attach that to the ad, so it stays clear which form brought in which leads. You can't delete the old form either. Meta doesn't support deleting lead forms, only archiving them; archived forms are hidden from the Forms Library by default and can't be used in ads, but you can reactivate them later (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/guides/lead-ads/create" target="_blank" rel="noopener">Meta for Developers</a>).</p>
 <h2>Where do you find your leads and how do you follow up?</h2>
 <p>Meta offers three ways to get leads: manage and download them in the Leads Center in Meta Business Suite, connect your CRM with webhooks to receive them in near real time, or pull them in bulk through the Graph API (<a href="https://developers.facebook.com/docs/marketing-api/guides/lead-ads/" target="_blank" rel="noopener">Meta for Developers</a>). Webhook notifications can arrive with a delay of a few minutes. For a small business, checking the Leads Center at set times every day and turning it into a call list is the simplest approach; move to a CRM integration as volume grows.</p>
 <p>Remember: lead ads are won on the phone, not in the form. We recommend calling within the first few hours and sending a short message the same day to anyone you can't reach.</p>
@@ -941,6 +994,8 @@ POSTS = [
       ("Where do I download leads from Facebook lead ads?", "In the Leads Center in Meta Business Suite. If you get many leads, connect your CRM with webhooks to receive them automatically."),
       ("How many questions should a lead form have?", "For most businesses, name, phone and one or two qualifying questions are enough. Each extra question lowers the number of completed forms."),
       ("Are lead ads or messaging ads better?", "Lead ads suit businesses that follow up by phone and want leads in one list; messaging ads suit teams that can reply to messages quickly during the day."),
+      ("What should a Meta instant form example include?", "For most businesses: prefilled full name and phone fields, one multiple-choice qualifying question and, if you book visits, an appointment question. Add a privacy policy link and a completion screen that says when you'll call."),
+      ("Can I delete a Facebook lead form?", "No. Meta doesn't support deleting lead forms, only archiving them. An archived form can't be used in ads, but it can be reactivated later."),
     ],
   },
 },
