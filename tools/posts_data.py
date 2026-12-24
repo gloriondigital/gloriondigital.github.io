@@ -13,6 +13,130 @@ Inline link placeholders (resolved per language):
 
 POSTS = [
 {
+  "key": "benzer-kitle",
+  "date": "2026-12-24",
+  "minutes": 7,
+  "cat": ("Meta Reklamları", "Meta Ads"),
+  "related": ["yeniden-hedefleme", "donusum-api", "anaokulu"],
+  "tr": {
+    "slug": "benzer-hedef-kitle-nedir",
+    "title": "Benzer hedef kitle nedir? Meta'da lookalike kitle oluşturma",
+    "desc": "Benzer hedef kitle (lookalike) nedir, Meta'da nasıl oluşturulur? Kaynak kitle seçimi, yüzde ayarı, en az 100 kişi kuralı ve Advantage+ kitleyle kullanımı.",
+    "answer": "Benzer hedef kitle (lookalike audience), Meta'nın sizin seçtiğiniz bir kaynak kitleye, örneğin müşteri listenize ya da site ziyaretçilerinize, en çok benzeyen yeni kişileri bulduğu kitledir. Reklam Yöneticisi'nde Hedef Kitleler bölümünden, en az 100 kişilik bir kaynak kitle seçip benzerlik yüzdesini belirleyerek oluşturulur; %1 en benzer, daha yüksek yüzdeler daha geniş ama daha az benzer kitle demektir.",
+    "body": """
+<p>Reklam vermeye başlayan işletmelerin ilk takıldığı yer genellikle kitle seçimidir: “Kime göstereyim?” İlgi alanları tahmine dayanır; oysa elinizde zaten çok değerli bir bilgi vardır: sizden alışveriş yapan, size yazan, sitenizi gezen kişiler. Benzer hedef kitle, bu kişileri bir örnek olarak kullanıp Meta'dan “bunlara benzeyen yeni kişileri bul” demenin yoludur. Bu yazıda benzer hedef kitlenin ne olduğunu, Meta'da nasıl oluşturduğumuzu ve nerede işe yarayıp nerede yaramadığını anlatıyoruz.</p>
+<h2>Benzer hedef kitle (lookalike) nedir?</h2>
+<p>Meta'nın geliştirici dokümanı benzer hedef kitleyi, yerleşik müşterilerinize en çok benzeyen kişileri hedeflemenin yolu olarak tanımlar: Meta, seçtiğiniz kişileri “tohum” (kaynak) olarak alır ve onlara benzeyen kişilerden yeni bir kitle oluşturur (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Yani benzer kitle, sizi henüz tanımayan ama mevcut müşterilerinize benzeyen insanlara ulaşmak içindir.</p>
+<p>Bu, yeniden hedeflemenin tersidir. Yeniden hedeflemede sizi zaten tanıyan kişilere tekrar ulaşırsınız; nasıl kurulduğunu [[post:yeniden-hedefleme|Meta'da yeniden hedefleme rehberimizde]] anlattık. Benzer kitlede ise bu tanıdık kişiler yalnızca örnek olarak kullanılır; reklamı görecek olanlar yeni kişilerdir.</p>
+<h2>Benzer hedef kitle için hangi kaynak kitleyi seçmelisiniz?</h2>
+<p>Kaynak kitle, benzer kitlenin kalitesini belirleyen en önemli seçimdir. Meta'ya göre en az 100 kişilik bir özel hedef kitleniz varsa ondan benzer kitle oluşturabilirsiniz ve bu 100 kişinin aynı ülkeden olması gerekir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Jon Loomer'ın rehberine göre Meta, kaynak kitle için 1.000 ile 5.000 kişi arasını önerir (<a href="https://www.jonloomer.com/meta-ads-lookalike-audiences/" target="_blank" rel="noopener">Jon Loomer</a>). Bizim deneyimimizde sayıdan çok kaynağın niteliği önemlidir:</p>
+<table>
+<thead><tr><th>Kaynak kitle</th><th>Ne zaman iyi çalışır?</th><th>Dikkat edilecek nokta</th></tr></thead>
+<tbody>
+<tr><td>Müşteri listesi (satın alanlar)</td><td>Gerçek müşterilerinize benzeyen kişileri istiyorsanız</td><td>Listeyi KVKK'ya uygun topladığınızdan emin olun</td></tr>
+<tr><td>Site ziyaretçileri / satın alma yapanlar</td><td>E-ticarette, sitenizde piksel kuruluysa</td><td>Ölçüm eksikse kaynak da eksik olur</td></tr>
+<tr><td>İnstagram / Facebook etkileşimi</td><td>Yeni hesaplarda, müşteri listesi küçükken</td><td>Etkileşim, satın alma niyeti kadar güçlü bir sinyal değildir</td></tr>
+<tr><td>Form dolduranlar / mesaj atanlar</td><td>Hizmet işletmelerinde, başvuru odaklı kampanyalarda</td><td>Yalnızca nitelikli başvuruları kaynak yapmak daha iyi sonuç verir</td></tr>
+</tbody>
+</table>
+<p>Site ziyaretçisi ve satın alma kaynakları için sitenizdeki ölçümün doğru çalışması gerekir. Tarayıcı kısıtlamaları yüzünden pikselin kaçırdığı satışları da yakalamak için [[post:donusum-api|Meta Dönüşüm API kurulumunu]] öneriyoruz.</p>
+<h2>Meta'da benzer hedef kitle nasıl oluşturulur?</h2>
+<ol>
+<li><strong>Kaynak kitleyi hazırlayın.</strong> Reklam Yöneticisi'nde Hedef Kitleler bölümüne girin ve önce kaynak olacak özel hedef kitleyi (müşteri listesi, site ziyaretçileri, etkileşim) oluşturun.</li>
+<li><strong>Benzer hedef kitle oluşturun.</strong> “Hedef kitle oluştur” menüsünden “Benzer hedef kitle”yi seçin ve kaynak olarak hazırladığınız kitleyi işaretleyin.</li>
+<li><strong>Konumu seçin.</strong> Benzerlik, seçilen ülke ya da bölgedeki kişiler arasında hesaplanır. Meta'nın Ekim 2026'da güncellenen dokümanına göre Marketing API v27.0 ve sonrasında benzer kitle oluşturulurken ülke bilgisi artık alınmıyor; benzer kitle, reklam setinde seçtiğiniz konumlara gösteriliyor ve reklam setinde konum hedeflemesi olması zorunlu (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Bu yüzden konumu reklam setinde mutlaka net belirleyin.</li>
+<li><strong>Yüzdeyi belirleyin.</strong> %1, seçilen konumda kaynak kitlenize en çok benzeyen kişileri; daha yüksek yüzdeler daha geniş ama daha az benzer bir kitleyi ifade eder. Meta'nın dokümanında “Benzerlik” ön ayarı %1, “Daha geniş erişim” ön ayarı %5 olarak geçer (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Jon Loomer'a göre aynı kaynaktan tek seferde birden fazla yüzde seçip ayrı kitleler oluşturabilirsiniz (<a href="https://www.jonloomer.com/meta-ads-lookalike-audiences/" target="_blank" rel="noopener">Jon Loomer</a>).</li>
+<li><strong>Kitlenin dolmasını bekleyin.</strong> Meta'ya göre benzer kitlenin tamamen dolması 1–6 saat sürebilir; kitle bir reklam setinde kullanıldığı sürece üyeleri 3 günde bir yenilenir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Reklam setine ekleyin.</strong> Reklam seti düzeyinde kitle bölümüne benzer kitleyi ekleyin; mevcut müşterilerinizi ve son dönemde satın alanları hariç tutmayı unutmayın.</li>
+</ol>
+<h2>Advantage+ kitle açıkken benzer kitle hâlâ işe yarar mı?</h2>
+<p>Meta, yeni kampanyalarda giderek daha geniş, otomatik hedeflemeye yöneliyor. Advantage+ kitle açıkken lokasyon, minimum yaş, dil ve hariç tutulan özel hedef kitleler kesin sınır olarak korunur; diğer seçimler ise Meta için birer öneri gibi çalışır (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/reference/targeting-expansion/advantage-audience" target="_blank" rel="noopener">Meta for Developers</a>). Bu durumda benzer kitleyi bir “kitle önerisi” olarak eklemek, Meta'ya kimi aradığınızı söyleyen güçlü bir sinyaldir. Benzer kitleyi kendi başına bir sınır olarak kullanmak isterseniz Advantage+ kitleyi kapatıp klasik kitle seçeneklerini kullanmanız gerekir. Hangisinin sizin hesabınızda daha iyi çalıştığını, aynı bütçe ve aynı reklamlarla iki ayrı reklam setinde karşılaştırarak görmek en sağlıklı yoldur.</p>
+<p>Okul, klinik ya da mağaza gibi belirli bir bölgeye hizmet veren işletmelerde benzer kitleyi mutlaka dar bir lokasyonla birlikte kullanın. Anaokulları için bunu nasıl kurduğumuzu [[post:anaokulu|anaokulu reklamında doğru veliye ulaşmak]] yazımızda adım adım anlattık.</p>
+<h2>Benzer hedef kitle hangi durumlarda kullanılamaz?</h2>
+<ul>
+<li><strong>Özel reklam kategorileri:</strong> Konut gibi özel reklam kategorilerinde benzer kitle seçenekleri kısıtlanır; emlak reklamlarında bu kuralları [[post:emlak|emlak reklamı rehberimizde]] özetledik.</li>
+<li><strong>Hassas bilgi çağrıştıran kitleler:</strong> Meta, 2 Eylül 2025'ten itibaren belirli bir sağlık durumunu ya da finansal durumu çağrıştıran özel hedef kitleleri işaretlemeye ve yeni kampanyalarda kullanılmasını engellemeye başladığını duyurdu; işaretlenmiş bir kaynaktan benzer kitle de oluşturulamıyor (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Uzun süre kullanılmayan kitleler:</strong> Aynı dokümana göre iki yıldan uzun süredir aktif bir reklamda kullanılmayan benzer kitlelerin süresi dolmuş sayılıyor ve ardından siliniyor. Eski kitlelerinizi düzenli kontrol edin.</li>
+</ul>
+<h2>Benzer kitlede en sık yapılan hatalar nelerdir?</h2>
+<ul>
+<li>Sayfayı beğenen herkesi ya da yarışma katılımcılarını kaynak yapmak. Kaynak ne kadar alakasızsa benzer kitle de o kadar alakasız olur.</li>
+<li>Mevcut müşterileri hariç tutmamak; bütçenin bir kısmı zaten sizi tanıyan kişilere gider.</li>
+<li>Bir kaynaktan benzer kitle oluşturup aylarca aynı kaynakla devam etmek. Müşteri listenizi düzenli güncelleyin.</li>
+<li>İlk birkaç günün sonucuna bakıp kitleyi kapatmak; reklam setinin öğrenmesi için yeterli sonuç gerekir.</li>
+</ul>
+<h2>Benzer kitlelerinizi birlikte kuralım mı?</h2>
+<p>Benzer hedef kitle tek başına sonuç garanti etmez; doğru kaynak, doğru ölçüm ve iyi bir reklam ile birlikte çalışır. Kitle yapınızı sizin için kurmamızı isterseniz [[services|Meta reklam yönetimi hizmetimize]] göz atabilir, bu ayarları kendi hesabınızda uygulayarak öğrenmek isterseniz [[training|canlı Meta reklam eğitimimize]] katılabilirsiniz.</p>
+""",
+    "faq": [
+      ("Benzer hedef kitle nedir?", "Benzer hedef kitle (lookalike), Meta'nın sizin seçtiğiniz bir kaynak kitleye, örneğin müşteri listenize, en çok benzeyen yeni kişileri bulduğu kitledir. Amaç, sizi henüz tanımayan ama müşterilerinize benzeyen insanlara ulaşmaktır."),
+      ("Benzer hedef kitle için en az kaç kişi gerekir?", "Meta'ya göre kaynak kitlede aynı ülkeden en az 100 kişi olmalıdır. Daha iyi sonuç için Meta'nın 1.000 ile 5.000 kişilik kaynakları önerdiği belirtilir; kaynağın niteliği sayıdan da önemlidir."),
+      ("Benzer kitlede %1 mi seçilmeli, %5 mi?", "%1 kaynak kitlenize en çok benzeyen, daha küçük bir kitledir; %5 ve üzeri daha geniş ama daha az benzer bir kitledir. Küçük bütçelerde %1 ile başlayıp sonuç maliyeti oturdukça geniş yüzdeleri test etmek pratik bir yoldur."),
+      ("Benzer kitle ile yeniden hedefleme arasındaki fark nedir?", "Yeniden hedefleme sizi zaten tanıyan kişilere tekrar reklam gösterir. Benzer kitle ise bu kişileri yalnızca örnek olarak kullanır ve onlara benzeyen yeni kişilere ulaşır."),
+      ("Benzer hedef kitle ne kadar sürede hazır olur?", "Meta'nın dokümanına göre benzer kitlenin tamamen dolması 1–6 saat sürebilir. Kitle bir reklam setinde kullanıldığı sürece üyeleri 3 günde bir yenilenir."),
+    ],
+  },
+  "en": {
+    "slug": "meta-lookalike-audiences",
+    "title": "What is a lookalike audience? How to create one on Meta",
+    "desc": "What is a lookalike audience and how do you create one on Meta? Picking a source, the 100-person minimum, the percentage setting and Advantage+ audience.",
+    "answer": "A lookalike audience is a group of new people Meta finds because they closely resemble a source audience you choose, such as your customer list or website visitors. You create it under Audiences in Ads Manager by picking a source of at least 100 people and a similarity percentage: 1% is the closest match, and higher percentages are broader but less similar.",
+    "body": """
+<p>When businesses start advertising, the first question that trips them up is usually who to show the ads to. Interest targeting is a guess, but you already hold something far more useful: the people who buy from you, message you or browse your site. A lookalike audience uses those people as a template and asks Meta to find more people like them. Below we explain what lookalikes are, how we set them up on Meta, and where they help and where they don't.</p>
+<h2>What is a lookalike audience?</h2>
+<p>Meta's developer documentation describes lookalikes as a way to target the people most like your established customers: Meta takes a set of people as a “seed” and builds an audience of similar people (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). In other words, a lookalike is for reaching people who don't know you yet but look like the customers you already have.</p>
+<p>That's the opposite of retargeting, where you go back to people who already know you; we cover the setup in our [[post:yeniden-hedefleme|guide to retargeting on Meta]]. With a lookalike, those familiar people are only the example. The people who see the ad are new.</p>
+<h2>Which source audience should you use for a lookalike?</h2>
+<p>The source is the single biggest factor in how good a lookalike is. Meta says you can build a lookalike from a Custom Audience of at least 100 people, and those 100 need to be from the same country (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). According to Jon Loomer's guide, Meta recommends a source of 1,000 to 5,000 people (<a href="https://www.jonloomer.com/meta-ads-lookalike-audiences/" target="_blank" rel="noopener">Jon Loomer</a>). In our experience, the quality of the source matters more than its size:</p>
+<table>
+<thead><tr><th>Source audience</th><th>When it works well</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Customer list (buyers)</td><td>When you want people like your real customers</td><td>Make sure the list was collected in line with privacy law</td></tr>
+<tr><td>Website visitors / purchasers</td><td>E-commerce sites with the pixel installed</td><td>If tracking is incomplete, so is the source</td></tr>
+<tr><td>Instagram / Facebook engagers</td><td>New accounts with a small customer list</td><td>Engagement is a weaker signal than purchase intent</td></tr>
+<tr><td>Lead form submitters / people who messaged</td><td>Service businesses running lead campaigns</td><td>Using only qualified leads as the source works better</td></tr>
+</tbody>
+</table>
+<p>Visitor and purchaser sources only work if your site tracking is accurate. To catch the sales the browser pixel misses, we recommend [[post:donusum-api|setting up the Meta Conversions API]].</p>
+<h2>How do you create a lookalike audience on Meta?</h2>
+<ol>
+<li><strong>Build the source first.</strong> Go to Audiences in Ads Manager and create the Custom Audience you'll use as the source: a customer list, website visitors or engagers.</li>
+<li><strong>Create the lookalike.</strong> Under “Create audience”, choose “Lookalike audience” and select your source.</li>
+<li><strong>Set the location.</strong> Similarity is worked out among people in the chosen country or region. Meta's documentation, updated in October 2026, says that from Marketing API v27.0 the country fields are no longer accepted when creating a lookalike; the lookalike delivers to the locations in your ad set, and the ad set must include location targeting (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). So always set the location clearly in the ad set.</li>
+<li><strong>Pick a percentage.</strong> 1% is the people in that location most similar to your source; higher percentages give a bigger but looser audience. Meta's documentation lists a “Similarity” preset at 1% and a “Greater reach” preset at 5% (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Jon Loomer notes you can create several percentages from the same source in one go (<a href="https://www.jonloomer.com/meta-ads-lookalike-audiences/" target="_blank" rel="noopener">Jon Loomer</a>).</li>
+<li><strong>Give it time to fill.</strong> Meta says a lookalike can take 1–6 hours to fully populate, and it refreshes its members every 3 days as long as it's used in an ad set (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Add it to the ad set.</strong> Add the lookalike in the ad set's audience section, and exclude existing customers and recent buyers.</li>
+</ol>
+<h2>Do lookalikes still matter with Advantage+ audience on?</h2>
+<p>Meta keeps pushing new campaigns towards broad, automated targeting. With Advantage+ audience on, location, minimum age, language and excluded Custom Audiences stay as hard limits, while your other choices act as suggestions (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/reference/targeting-expansion/advantage-audience" target="_blank" rel="noopener">Meta for Developers</a>). Adding a lookalike as an audience suggestion is then a strong signal that tells Meta who you're looking for. If you want the lookalike to work as a hard boundary, you need to switch Advantage+ audience off and use the original audience options. The cleanest way to see which works better for your account is two ad sets with the same budget and the same ads.</p>
+<p>For businesses serving a local area, like a school, clinic or shop, always pair a lookalike with a tight location. We walk through how we do this for preschools in [[post:anaokulu|targeting the right parents with preschool ads]].</p>
+<h2>When can't you use a lookalike audience?</h2>
+<ul>
+<li><strong>Special ad categories:</strong> In categories such as Housing, lookalike options are restricted; we summarise the rules for property ads in our [[post:emlak|real estate Facebook ads guide]].</li>
+<li><strong>Audiences that suggest sensitive information:</strong> Meta announced that from September 2, 2025 it began flagging Custom Audiences that suggest specific health conditions or financial status and blocking them from new campaigns; a lookalike can't be created from a flagged source either (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>).</li>
+<li><strong>Long-unused audiences:</strong> The same documentation says lookalikes not used in an active ad for over two years are marked as expiring and then deleted. Review old audiences regularly.</li>
+</ul>
+<h2>What are the most common lookalike mistakes?</h2>
+<ul>
+<li>Using everyone who liked the Page or entered a giveaway as the source. An unrelated source gives you an unrelated lookalike.</li>
+<li>Not excluding existing customers, so part of the budget goes to people who already know you.</li>
+<li>Building a lookalike once and running it for months on a stale source. Refresh your customer list regularly.</li>
+<li>Switching the audience off after a few days; the ad set needs enough results to learn.</li>
+</ul>
+<h2>Want help setting up your lookalikes?</h2>
+<p>A lookalike audience won't guarantee results on its own; it works alongside the right source, accurate tracking and a good ad. If you'd like us to build your audience structure, take a look at our [[services|Meta ads management service]], or learn to apply these settings on your own account in our [[training|live Meta ads training]].</p>
+""",
+    "faq": [
+      ("What is a lookalike audience?", "A lookalike audience is a group of new people Meta finds because they closely resemble a source audience you choose, such as your customer list. The goal is to reach people who don't know you yet but look like your customers."),
+      ("How many people do you need for a lookalike audience?", "Meta requires at least 100 people from the same country in the source audience. Meta is reported to recommend 1,000 to 5,000 people for better results, but the quality of the source matters even more than its size."),
+      ("Should you choose a 1% or 5% lookalike?", "A 1% lookalike is the smallest group and the closest match to your source; 5% and above are broader but less similar. On small budgets, starting with 1% and testing wider percentages once your cost per result settles is a practical approach."),
+      ("What's the difference between a lookalike and retargeting?", "Retargeting shows ads again to people who already know you. A lookalike only uses those people as an example and reaches new people who resemble them."),
+      ("How long does a lookalike audience take to be ready?", "According to Meta's documentation, a lookalike can take 1–6 hours to fully populate. As long as it's used in an ad set, its members refresh every 3 days."),
+    ],
+  },
+},
+
+{
   "key": "roas",
   "date": "2026-12-22",
   "minutes": 7,
@@ -468,8 +592,8 @@ POSTS = [
   },
   "en": {
     "slug": "how-much-to-spend-on-meta-ads",
-    "title": "How much should you spend on Meta ads? Budget guide",
-    "desc": "How much should you spend on Facebook and Instagram ads? Daily vs lifetime budgets, sizing a budget from customer value, the learning phase and when to scale.",
+    "title": "Meta ads cost per day: how much should you spend?",
+    "desc": "How much do Meta ads cost per day? Work out your daily budget from what a lead or sale is worth, whether a minimum daily budget applies, and when to scale.",
     "answer": "There's no single right budget for Meta ads; the right number is worked out backwards from what a message, lead or sale is worth to you. Set the highest cost per result you can afford, start with a test budget that lets the ad set produce enough results within a few days, and scale gradually once your cost per result settles.",
     "body": """
 <p>The first question most business owners ask us is: “How much should I spend on Facebook and Instagram ads?” The honest answer is that no single number fits everyone. Costs depend on your industry, location, competition, campaign objective and creative. But you can set a budget by calculation rather than by gut feeling. Below we cover daily vs lifetime budgets, how we work out a budget from the value of a result, how the learning phase ties in, and when to scale.</p>
@@ -1332,7 +1456,7 @@ POSTS = [
     "body": """
 <p>Sitenize gelen ya da İnstagram profilinize bakan kişilerin çoğu ilk ziyarette satın almaz, mesaj atmaz. Ürünü sepete ekler, fiyatı görür, “sonra bakarım” der ve çıkar. Yeniden hedefleme (İngilizcede retargeting), bu kişilere ikinci kez ve daha uygun bir mesajla ulaşmanın yoludur. Bu yazıda Meta'da (Facebook ve İnstagram) yeniden hedeflemeyi nasıl kurduğumuzu, hangi kitlelerin kullanılabildiğini ve dikkat etmeniz gereken kuralları anlatıyoruz.</p>
 <h2>Yeniden hedefleme nedir, neden işe yarar?</h2>
-<p>Yeniden hedefleme, işletmenizi zaten tanıyan kişilere reklam göstermektir. Meta'da bunun aracı <strong>özel hedef kitledir</strong> (Custom Audience). Soğuk kitleye yani sizi hiç duymamış kişilere gösterilen reklam önce tanıtmak zorundadır; yeniden hedefleme reklamı ise “Baktığınız ürün hâlâ stokta”, “Sorunuzu WhatsApp'tan sorabilirsiniz” gibi bir sonraki adıma odaklanabilir. Bu yüzden biz e-ticaret hesaplarında yeniden hedeflemeyi ayrı bir kampanya ya da reklam seti olarak kurmayı ve bütçesini ana kampanyadan ayrı izlemeyi öneriyoruz.</p>
+<p>Yeniden hedefleme, işletmenizi zaten tanıyan kişilere reklam göstermektir. Meta'da bunun aracı <strong>özel hedef kitledir</strong> (Custom Audience). Soğuk kitleye yani sizi hiç duymamış kişilere gösterilen reklam önce tanıtmak zorundadır; yeniden hedefleme reklamı ise “Baktığınız ürün hâlâ stokta”, “Sorunuzu WhatsApp'tan sorabilirsiniz” gibi bir sonraki adıma odaklanabilir. Bu yüzden biz e-ticaret hesaplarında yeniden hedeflemeyi ayrı bir kampanya ya da reklam seti olarak kurmayı ve bütçesini ana kampanyadan ayrı izlemeyi öneriyoruz. Aynı özel hedef kitleleri yeni müşteri bulmak için kaynak olarak da kullanabilirsiniz; bunu [[post:benzer-kitle|benzer hedef kitle (lookalike) rehberimizde]] anlattık.</p>
 <h2>Meta'da hangi kitlelere yeniden reklam gösterebilirsiniz?</h2>
 <table>
 <thead><tr><th>Kitle kaynağı</th><th>Kimleri kapsar?</th><th>En uzun süre</th></tr></thead>
@@ -1386,7 +1510,7 @@ POSTS = [
     "body": """
 <p>Most people who land on your site or browse your Instagram profile don't buy or message on the first visit. They add something to the cart, check the price, think “I'll come back later” and leave. Retargeting is how you reach them a second time with a message that fits where they are. Here's how we set up retargeting on Meta (Facebook and Instagram), which audiences you can use and the rules worth knowing.</p>
 <h2>What is retargeting and why does it work?</h2>
-<p>Retargeting means showing ads to people who already know your business. On Meta, the tool for it is the <strong>Custom Audience</strong>. An ad shown to a cold audience has to introduce you first; a retargeting ad can focus on the next step instead — “The item you looked at is still in stock” or “Ask us anything on WhatsApp.” That's why, on e-commerce accounts, we set retargeting up as its own campaign or ad set and track its budget separately from prospecting.</p>
+<p>Retargeting means showing ads to people who already know your business. On Meta, the tool for it is the <strong>Custom Audience</strong>. An ad shown to a cold audience has to introduce you first; a retargeting ad can focus on the next step instead — “The item you looked at is still in stock” or “Ask us anything on WhatsApp.” That's why, on e-commerce accounts, we set retargeting up as its own campaign or ad set and track its budget separately from prospecting. The same Custom Audiences can also be the source for finding new customers, which we cover in our [[post:benzer-kitle|guide to Meta lookalike audiences]].</p>
 <h2>Which audiences can you retarget on Meta?</h2>
 <table>
 <thead><tr><th>Audience source</th><th>Who it includes</th><th>Maximum window</th></tr></thead>
@@ -2596,7 +2720,7 @@ POSTS = [
 <li><strong>Lokasyon:</strong> Okul adresine iğne bırakın ve velinin her gün rahatça ulaşabileceği bir yarıçap seçin. Meta, bir noktanın çevresinde 1 ile 80 kilometre arasında yarıçap tanımlamaya izin verir (<a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/basic-targeting" target="_blank" rel="noopener">Meta for Developers</a>). Veli hedeflemesinde asıl sınırı bu katman çizer.</li>
 <li><strong>Yaş:</strong> Kayıtlı velilerinizin yaş aralığına bakın ve reklamı bu aralığa göre kurun. Tahmin yerine kendi verinizi kullanmak, gösterimleri gerçek velilere yaklaştırır.</li>
 <li><strong>Kendi veli listeniz:</strong> Mevcut ya da önceki dönem velilerinizin iletişim bilgileriyle bir özel hedef kitle oluşturabilirsiniz; Meta bu bilgileri hash'leyerek kullanıcılarla eşleştirir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/custom-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Listeyi yalnızca KVKK kapsamında gerekli aydınlatmayı yaptığınız ve izin aldığınız kişilerle kullanın.</li>
-<li><strong>Benzer hedef kitle:</strong> Veli listenizi ya da okul sayfanızla etkileşime geçenleri kaynak olarak kullanıp onlara benzeyen kişilere ulaşabilirsiniz (<a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Okul çevresiyle sınırlandırıldığında yeni veli bulmak için iyi bir başlangıçtır.</li>
+<li><strong>Benzer hedef kitle:</strong> Veli listenizi ya da okul sayfanızla etkileşime geçenleri kaynak olarak kullanıp onlara benzeyen kişilere ulaşabilirsiniz (<a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Okul çevresiyle sınırlandırıldığında yeni veli bulmak için iyi bir başlangıçtır. Kaynak seçimini ve yüzde ayarını [[post:benzer-kitle|benzer hedef kitle nasıl oluşturulur]] yazımızda adım adım anlattık.</li>
 <li><strong>Etkileşim ve site ziyaretçisi kitleleri:</strong> İnstagram hesabınızla, Facebook sayfanızla ya da web sitenizle etkileşime geçen veliler, okulu zaten tanıyan sıcak bir kitledir. Bu kişilere tanışma ziyareti veya açık kapı daveti gösterebilirsiniz; kurulumunu [[post:yeniden-hedefleme|Meta'da yeniden hedefleme rehberimizde]] anlattık. Site ziyaretçilerini doğru yakalamak için ölçüm altyapısını [[post:donusum-api|Meta Pikseli ve Dönüşüm API]] ile kurmanız gerekir.</li>
 </ol>
 <p>Son bir not: Advantage+ kitle açıkken Meta, daha iyi sonuç öngördüğünde yaş önerilerinizin dışına çıkabilir (<a href="https://www.facebook.com/business/help/273363992030035" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Bu kötü bir şey değildir; ama lokasyonu dar tutmak, bütçenin şehrin öbür ucuna gitmesini önler.</p>
@@ -2656,7 +2780,7 @@ POSTS = [
 <li><strong>Location:</strong> Drop a pin on your school and choose a radius parents can travel daily. Meta allows a radius of 1 to 80 km (0.63 to 50 miles) around a point (<a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/basic-targeting" target="_blank" rel="noopener">Meta for Developers</a>). This is the layer that does the real limiting.</li>
 <li><strong>Age:</strong> Look at the age range of your enrolled parents and set the ad to match. Your own data beats guesswork.</li>
 <li><strong>Your own parent list:</strong> You can create a custom audience from the contact details of current or past parents; Meta hashes the data and matches it to people on its platforms (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/custom-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Only use contacts who have agreed to it under your local privacy law.</li>
-<li><strong>Lookalike audiences:</strong> Use that list, or people who engaged with your school's profile, as a source to reach people similar to them (<a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Combined with your radius, it's a solid way to find new families.</li>
+<li><strong>Lookalike audiences:</strong> Use that list, or people who engaged with your school's profile, as a source to reach people similar to them (<a href="https://developers.facebook.com/docs/marketing-api/audiences/guides/lookalike-audiences" target="_blank" rel="noopener">Meta for Developers</a>). Combined with your radius, it's a solid way to find new families. We explain source and percentage choices in our guide on [[post:benzer-kitle|how to create a lookalike audience]].</li>
 <li><strong>Engagement and website audiences:</strong> Parents who engaged with your Instagram, Facebook Page or website already know your school. Show them a tour or open-house invitation; our [[post:yeniden-hedefleme|Facebook retargeting guide]] covers the setup. Capturing website visitors reliably needs tracking set up with the [[post:donusum-api|Meta Pixel and Conversions API]].</li>
 </ol>
 <p>One caveat: with Advantage+ audience on, Meta may go beyond your age suggestions when it expects better results (<a href="https://www.facebook.com/business/help/273363992030035" target="_blank" rel="noopener">Meta Business Help Center</a>). That's fine, but keeping the location tight stops budget leaking across the city.</p>

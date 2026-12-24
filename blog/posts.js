@@ -2,6 +2,23 @@
 const POSTS = [
  {
   "tr": {
+   "url": "/blog/benzer-hedef-kitle-nedir/",
+   "title": "Benzer hedef kitle nedir? Meta'da lookalike kitle oluşturma",
+   "excerpt": "Benzer hedef kitle (lookalike) nedir, Meta'da nasıl oluşturulur? Kaynak kitle seçimi, yüzde ayarı, en az 100 kişi kuralı ve Advantage+ kitleyle kullanımı.",
+   "tag": "Meta Reklamları",
+   "date": "24 Aralık 2026"
+  },
+  "en": {
+   "url": "/en/blog/meta-lookalike-audiences/",
+   "title": "What is a lookalike audience? How to create one on Meta",
+   "excerpt": "What is a lookalike audience and how do you create one on Meta? Picking a source, the 100-person minimum, the percentage setting and Advantage+ audience.",
+   "tag": "Meta Ads",
+   "date": "December 24, 2026"
+  },
+  "minutes": 7
+ },
+ {
+  "tr": {
    "url": "/blog/roas-nedir-nasil-hesaplanir/",
    "title": "ROAS nedir, nasıl hesaplanır? Meta reklamları için rehber",
    "excerpt": "ROAS nedir, nasıl hesaplanır? Reklam harcamasının getirisini doğru okumak, başa baş ROAS'ı kâr marjınızdan bulmak ve Meta'da ROAS'ı etkileyen ayarlar.",
@@ -61,8 +78,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/how-much-to-spend-on-meta-ads/",
-   "title": "How much should you spend on Meta ads? Budget guide",
-   "excerpt": "How much should you spend on Facebook and Instagram ads? Daily vs lifetime budgets, sizing a budget from customer value, the learning phase and when to scale.",
+   "title": "Meta ads cost per day: how much should you spend?",
+   "excerpt": "How much do Meta ads cost per day? Work out your daily budget from what a lead or sale is worth, whether a minimum daily budget applies, and when to scale.",
    "tag": "Basics",
    "date": "December 11, 2026"
   },
