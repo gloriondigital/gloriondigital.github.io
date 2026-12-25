@@ -1444,8 +1444,8 @@ POSTS = [
 {
   "key": "yeniden-hedefleme",
   "date": "2026-12-05",
-  "updated": "2026-12-11",
-  "minutes": 7,
+  "updated": "2026-12-25",
+  "minutes": 9,
   "cat": ("E-Ticaret", "E-Commerce"),
   "related": ["donusum-api", "one-cikar", "mesaj-gelmiyor"],
   "tr": {
@@ -1457,6 +1457,27 @@ POSTS = [
 <p>Sitenize gelen ya da İnstagram profilinize bakan kişilerin çoğu ilk ziyarette satın almaz, mesaj atmaz. Ürünü sepete ekler, fiyatı görür, “sonra bakarım” der ve çıkar. Yeniden hedefleme (İngilizcede retargeting), bu kişilere ikinci kez ve daha uygun bir mesajla ulaşmanın yoludur. Bu yazıda Meta'da (Facebook ve İnstagram) yeniden hedeflemeyi nasıl kurduğumuzu, hangi kitlelerin kullanılabildiğini ve dikkat etmeniz gereken kuralları anlatıyoruz.</p>
 <h2>Yeniden hedefleme nedir, neden işe yarar?</h2>
 <p>Yeniden hedefleme, işletmenizi zaten tanıyan kişilere reklam göstermektir. Meta'da bunun aracı <strong>özel hedef kitledir</strong> (Custom Audience). Soğuk kitleye yani sizi hiç duymamış kişilere gösterilen reklam önce tanıtmak zorundadır; yeniden hedefleme reklamı ise “Baktığınız ürün hâlâ stokta”, “Sorunuzu WhatsApp'tan sorabilirsiniz” gibi bir sonraki adıma odaklanabilir. Bu yüzden biz e-ticaret hesaplarında yeniden hedeflemeyi ayrı bir kampanya ya da reklam seti olarak kurmayı ve bütçesini ana kampanyadan ayrı izlemeyi öneriyoruz. Aynı özel hedef kitleleri yeni müşteri bulmak için kaynak olarak da kullanabilirsiniz; bunu [[post:benzer-kitle|benzer hedef kitle (lookalike) rehberimizde]] anlattık.</p>
+<h2>Facebook'ta yeniden hedefleme (retargeting) nasıl çalışır?</h2>
+<p>Site ziyaretçilerine yeniden reklam göstermenin arkasında basit bir zincir var: sitenizdeki Meta Pikseli ziyaretleri ve etkinlikleri kaydeder, siz bu kayıtlara bir kural koyarak özel hedef kitle oluşturursunuz, Meta da kurala uyan kişileri kitleye ekleyip süresi dolanları çıkarır. Meta'nın piksel dokümanı bunu, site ziyaretçilerini sitenizde yaptıkları işlemlere göre gruplara ayırmak olarak tanımlar ve bunun için pikselin temel kodunun kurulu olması, standart ya da özel etkinlikleri izliyor olması gerektiğini belirtir (<a href="https://developers.facebook.com/documentation/meta-pixel/implementation/custom-audiences" target="_blank" rel="noopener">Meta for Developers, piksel ile özel hedef kitleler</a>).</p>
+<p>Kural koyarken kullanabileceğiniz başlıca bilgiler şunlardır (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/audience-rules" target="_blank" rel="noopener">Meta for Developers, kitle kuralları</a>):</p>
+<ul>
+<li><strong>Sayfa adresi:</strong> Belirli bir sayfayı ya da adresinde “ayakkabi” gibi bir ifade geçen sayfaları ziyaret edenler.</li>
+<li><strong>Etkinlik:</strong> Ürün görüntüleme (ViewContent), sepete ekleme (AddToCart), kayıt gibi piksel etkinliklerini tetikleyenler.</li>
+<li><strong>Etkinlik bilgileri:</strong> Kategori ya da fiyat gibi etkinlikle gönderilen bilgiler; örneğin belirli bir fiyatın üzerindeki ürünlere bakanlar.</li>
+<li><strong>Sıklık ve sitede geçirilen süre:</strong> Bir etkinliği kaç kez yaptığı ya da sitede ne kadar zaman geçirdiği gibi toplu ölçütler.</li>
+</ul>
+<p>Meta'nın web sitesi özel hedef kitleleri dokümanına göre kitle, seçtiğiniz saklama süresine göre otomatik güncellenir; kitleyi oluştururken “önceki ziyaretleri dahil et” seçeneğiyle oluşturma tarihinden önceki site trafiği de en fazla 180 gün geriye dönük olarak kitleye alınabilir. Kişi ekleme ve çıkarma işlemlerinin yansıması birkaç saat sürebilir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/website-custom-audiences" target="_blank" rel="noopener">Meta for Developers, web sitesi özel hedef kitleleri</a>). Pratikte bu, pikseli bugün doğru kurarsanız yeniden hedefleme kitlelerinizin her gün kendiliğinden tazelendiği anlamına gelir.</p>
+<p>E-ticaret hesaplarında ilk kurduğumuz site kitleleri genellikle şunlardır:</p>
+<table>
+<thead><tr><th>Kitle</th><th>Kural</th><th>Önerdiğimiz süre</th></tr></thead>
+<tbody>
+<tr><td>Tüm site ziyaretçileri</td><td>Sitenizi ziyaret eden herkes</td><td>30–90 gün</td></tr>
+<tr><td>Ürün görüntüleyenler</td><td>ViewContent etkinliği; satın alanlar hariç</td><td>14–30 gün</td></tr>
+<tr><td>Sepeti terk edenler</td><td>AddToCart var, Purchase yok</td><td>7–14 gün</td></tr>
+<tr><td>Belirli sayfaya bakanlar</td><td>Adres, örneğin fiyat ya da kampanya sayfasını içeriyor</td><td>30 gün</td></tr>
+</tbody>
+</table>
+<p>Bu süreler bizim başlangıç noktamızdır, kural değildir; sitenizin trafiği azsa kitlenin reklam yayınlayacak kadar dolması için süreleri uzatın.</p>
 <h2>Meta'da hangi kitlelere yeniden reklam gösterebilirsiniz?</h2>
 <table>
 <thead><tr><th>Kitle kaynağı</th><th>Kimleri kapsar?</th><th>En uzun süre</th></tr></thead>
@@ -1491,6 +1512,7 @@ POSTS = [
 <li><strong>Piksel etkinlikleri eksik:</strong> Sepete ekleme veya satın alma etkinliği gelmiyorsa kitle de oluşmaz, hariç tutma da çalışmaz.</li>
 <li><strong>Reklam ilk reklamın aynısı:</strong> Kişi teklifi zaten gördü; ikinci reklam yeni bir bilgi ya da sebep vermeli.</li>
 <li><strong>Sorun teklifte ya da sitede:</strong> Gösterim olduğu hâlde mesaj ya da satış gelmiyorsa [[post:mesaj-gelmiyor|gösterim alıp sonuç getirmeyen reklamların sebeplerine]] bakın.</li>
+<li><strong>Sonuç ana kampanyayla karışıyor:</strong> Yeniden hedefleme reklam setinin harcamasını ve getirdiği satışı ayrı izleyin; bunun için [[post:roas|ROAS nasıl hesaplanır rehberimizdeki]] formülü reklam seti bazında kullanabilirsiniz.</li>
 </ul>
 <h2>Nasıl destek alabilirsiniz?</h2>
 <p>Piksel, Dönüşüm API, katalog ve yeniden hedefleme kurulumunu reklam yönetimiyle birlikte ele aldığımız [[services|e-ticaret büyüme hizmetimize]] bakabilirsiniz. Teklifleri karşılaştırıyorsanız [[post:ajans-secimi|Meta reklam ajansı seçerken sorulacak 9 soru]] işinizi kolaylaştırır. Kitleleri kendiniz kurmayı öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] kendi reklam hesabınız üzerinde birlikte çalışıyoruz.</p>
@@ -1500,17 +1522,40 @@ POSTS = [
       ("Site ziyaretçilerini en fazla kaç gün geriye dönük hedefleyebilirim?", "Meta'nın dokümanına göre web sitesi özel hedef kitlelerinde saklama süresi 1 ile 180 gün arasında seçilebilir. İnstagram işletme profili ve Facebook sayfası etkileşim kitlelerinde bu süre 730 güne kadar çıkar."),
       ("Satın alanlara tekrar reklam gösterilir mi?", "Aynı ürünü yeni satın alan kişileri reklam setinden hariç tutmanızı öneriyoruz. Tamamlayıcı ürün veya tekrar alım gerektiren ürünler için ayrı bir reklam setiyle onlara farklı bir teklif gösterebilirsiniz."),
       ("Yeniden hedefleme Öne Çıkar ile yapılabilir mi?", "Hayır. Özel hedef kitle seçmek, satın alanları hariç tutmak ve ayrı bütçe vermek için Meta Reklam Yöneticisi'ni kullanmanız gerekir."),
+      ("Facebook'ta yeniden hedefleme nasıl çalışır?", "Sitenizdeki Meta Pikseli ziyaretleri ve ürün görüntüleme, sepete ekleme gibi etkinlikleri kaydeder. Siz bu kayıtlara göre bir kural ve süre belirleyerek özel hedef kitle oluşturursunuz; Meta kurala uyan kişileri kitleye ekler, süresi dolanları çıkarır ve kitleyi reklam setinizde kullanabilirsiniz."),
+      ("Retargeting ile remarketing aynı şey mi?", "Günlük kullanımda ikisi de sizi daha önce tanıyan kişilere yeniden ulaşmayı anlatır. Meta tarafında bu iş özel hedef kitlelerle yapılır; Türkçede “yeniden hedefleme” ya da “yeniden pazarlama” olarak da geçer."),
     ],
   },
   "en": {
     "slug": "facebook-retargeting-ads",
-    "title": "Facebook retargeting ads: how to set up retargeting on Meta, step by step",
-    "desc": "What Facebook retargeting is and how to set up retargeting ads on Meta step by step: website (Pixel), Instagram and Facebook engagement and customer list audiences.",
-    "answer": "Retargeting on Meta means building a Custom Audience from people who visited your website, engaged with your Instagram or Facebook account, or are on your customer list, and showing them a dedicated ad. You create Custom Audiences under Audiences in Ads Manager; website audiences need the Meta Pixel installed on your site.",
+    "title": "Facebook retargeting: how it works and how to set it up",
+    "desc": "How Facebook retargeting works: the Meta Pixel feeds website audiences you show ads to again. Step-by-step setup, audience rules, windows and common mistakes.",
+    "answer": "Facebook retargeting means building a Custom Audience from people who visited your website, engaged with your Instagram or Facebook account, or are on your customer list, and showing them a dedicated ad. You create Custom Audiences under Audiences in Ads Manager; website audiences need the Meta Pixel installed on your site.",
     "body": """
 <p>Most people who land on your site or browse your Instagram profile don't buy or message on the first visit. They add something to the cart, check the price, think “I'll come back later” and leave. Retargeting is how you reach them a second time with a message that fits where they are. Here's how we set up retargeting on Meta (Facebook and Instagram), which audiences you can use and the rules worth knowing.</p>
 <h2>What is retargeting and why does it work?</h2>
 <p>Retargeting means showing ads to people who already know your business. On Meta, the tool for it is the <strong>Custom Audience</strong>. An ad shown to a cold audience has to introduce you first; a retargeting ad can focus on the next step instead — “The item you looked at is still in stock” or “Ask us anything on WhatsApp.” That's why, on e-commerce accounts, we set retargeting up as its own campaign or ad set and track its budget separately from prospecting. The same Custom Audiences can also be the source for finding new customers, which we cover in our [[post:benzer-kitle|guide to Meta lookalike audiences]].</p>
+<h2>How does Facebook retargeting work?</h2>
+<p>Website retargeting on Facebook and Instagram runs on a simple chain: the Meta Pixel on your site records visits and events, you set a rule on that data to create a Custom Audience, and Meta keeps adding the people who match the rule and dropping those whose window has expired. Meta's Pixel documentation describes this as segmenting your website visitors into groups based on the actions they took on your site, and it requires the Pixel base code to be installed and tracking standard events, custom events or custom conversions (<a href="https://developers.facebook.com/documentation/meta-pixel/implementation/custom-audiences" target="_blank" rel="noopener">Meta for Developers, Pixel Custom Audiences</a>).</p>
+<p>The main things a website retargeting rule can use are (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/audience-rules" target="_blank" rel="noopener">Meta for Developers, audience rules</a>):</p>
+<ul>
+<li><strong>Page URL:</strong> people who visited a specific page, or any page whose URL contains a word such as “shoes”.</li>
+<li><strong>Event:</strong> people who fired a Pixel event such as ViewContent, AddToCart or a sign-up.</li>
+<li><strong>Event details:</strong> data sent with the event, such as category or price — for example, people who viewed products above a certain price.</li>
+<li><strong>Frequency and time spent:</strong> aggregate criteria such as how many times someone did something or how much time they spent on your site.</li>
+</ul>
+<p>According to Meta's website Custom Audiences guide, the audience updates automatically based on the retention window you set, and the prefill option can include website activity recorded before you created the audience, up to 180 days back. Adding or removing people can take a few hours to show up (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/website-custom-audiences" target="_blank" rel="noopener">Meta for Developers, website Custom Audiences</a>). In practice, once the Pixel is set up correctly, your retargeting audiences refresh themselves every day.</p>
+<p>These are the website audiences we usually build first on e-commerce accounts:</p>
+<table>
+<thead><tr><th>Audience</th><th>Rule</th><th>Window we start with</th></tr></thead>
+<tbody>
+<tr><td>All website visitors</td><td>Anyone who visited your site</td><td>30–90 days</td></tr>
+<tr><td>Product viewers</td><td>ViewContent, excluding purchasers</td><td>14–30 days</td></tr>
+<tr><td>Cart abandoners</td><td>AddToCart without Purchase</td><td>7–14 days</td></tr>
+<tr><td>Key page visitors</td><td>URL contains your pricing or offer page</td><td>30 days</td></tr>
+</tbody>
+</table>
+<p>Treat these windows as a starting point, not a rule: on a low-traffic site, widen them so the audience grows large enough to deliver.</p>
 <h2>Which audiences can you retarget on Meta?</h2>
 <table>
 <thead><tr><th>Audience source</th><th>Who it includes</th><th>Maximum window</th></tr></thead>
@@ -1545,6 +1590,7 @@ POSTS = [
 <li><strong>Pixel events are missing:</strong> if AddToCart or Purchase isn't firing, the audience won't build and exclusions won't work.</li>
 <li><strong>It's the same ad again:</strong> they've already seen the offer; the second ad needs new information or a new reason.</li>
 <li><strong>The problem is the offer or the site:</strong> if you get impressions but no messages or sales, work through [[post:mesaj-gelmiyor|why an ad gets impressions but no results]].</li>
+<li><strong>Results are blended with prospecting:</strong> track the retargeting ad set's spend and sales on their own, using the formula in our [[post:roas|guide to calculating ROAS]] at ad set level.</li>
 </ul>
 <h2>How can we help?</h2>
 <p>Our [[services|e-commerce growth service]] covers Pixel, Conversions API, catalog and retargeting setup together with ad management. Comparing providers? See [[post:ajans-secimi|what a Facebook retargeting agency should include]]. If you'd rather build audiences yourself, our [[training|live Meta ads training]] works through it on your own ad account.</p>
@@ -1555,6 +1601,8 @@ POSTS = [
       ("Should I retarget people who already bought?", "We recommend excluding recent buyers of the same product. For add-ons or repeat-purchase products, use a separate ad set with a different offer."),
       ("Can I retarget with the Boost button?", "No. Choosing a Custom Audience, excluding buyers and setting a separate budget all require Meta Ads Manager."),
       ("What is retargeting in Meta ads?", "Retargeting means showing ads to people who already know you: website visitors, people who engaged with your Instagram or Facebook account, or customers on your own list. On Meta you do it by building a Custom Audience from them and using it in an Ads Manager campaign."),
+      ("How does Facebook retargeting work?", "The Meta Pixel on your site records visits and events such as ViewContent and AddToCart. You create a Custom Audience with a rule and a time window on that data; Meta adds people who match, removes them when the window expires, and you use the audience in an ad set."),
+      ("Is retargeting the same as remarketing?", "In everyday use both mean reaching people who already interacted with your business. On Meta it's done with Custom Audiences; “remarketing” is the term Google Ads uses for the same idea."),
     ],
   },
 },

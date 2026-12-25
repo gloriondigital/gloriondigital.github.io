@@ -180,12 +180,12 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/facebook-retargeting-ads/",
-   "title": "Facebook retargeting ads: how to set up retargeting on Meta, step by step",
-   "excerpt": "What Facebook retargeting is and how to set up retargeting ads on Meta step by step: website (Pixel), Instagram and Facebook engagement and customer list audiences.",
+   "title": "Facebook retargeting: how it works and how to set it up",
+   "excerpt": "How Facebook retargeting works: the Meta Pixel feeds website audiences you show ads to again. Step-by-step setup, audience rules, windows and common mistakes.",
    "tag": "E-Commerce",
    "date": "December 5, 2026"
   },
-  "minutes": 7
+  "minutes": 9
  },
  {
   "tr": {
