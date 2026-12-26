@@ -71,15 +71,15 @@ const POSTS = [
  {
   "tr": {
    "url": "/blog/meta-reklam-butcesi-ne-kadar-olmali/",
-   "title": "Meta reklam bütçesi ne kadar olmalı? Hesaplama rehberi",
-   "excerpt": "Meta reklam bütçesi ne kadar olmalı? Günlük ve toplam bütçe farkı, bir sonucun değerinden bütçe hesabı, öğrenme aşaması ve bütçeyi artırmanın doğru zamanı.",
+   "title": "Meta reklam bütçesi ne kadar olmalı? Minimum günlük bütçe",
+   "excerpt": "Meta reklam bütçesi ne kadar olmalı, minimum günlük bütçe neye göre değişir? Günlük ve toplam bütçe farkı, sonuç değerinden bütçe hesabı ve artırma zamanı.",
    "tag": "Başlangıç",
    "date": "11 Aralık 2026"
   },
   "en": {
    "url": "/en/blog/how-much-to-spend-on-meta-ads/",
-   "title": "Meta ads cost per day: how much should you spend?",
-   "excerpt": "How much do Meta ads cost per day? Work out your daily budget from what a lead or sale is worth, whether a minimum daily budget applies, and when to scale.",
+   "title": "Meta ads cost per day and minimum daily budget explained",
+   "excerpt": "How much do Meta ads cost per day, and what is the minimum daily budget? Work out your budget from what a lead or sale is worth, and know when to scale.",
    "tag": "Basics",
    "date": "December 11, 2026"
   },
@@ -265,8 +265,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/facebook-ad-active-but-not-delivering/",
-   "title": "Facebook ad active but not delivering? What it means + 7 fixes",
-   "excerpt": "Facebook ad says active but not delivering, or shows Not delivering or Preparing? What each status means, plus 7 causes and fixes: review, payment, budget, audience, bid cap.",
+   "title": "Facebook ad active but not delivering? Meaning + 7 fixes",
+   "excerpt": "Facebook ad active but not delivering? What Not delivering, In review and Learning limited mean, plus 7 fixes: payment, budget, audience, bid cap and more.",
    "tag": "Meta Ads",
    "date": "November 28, 2026"
   },
@@ -299,8 +299,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/ad-gets-impressions-but-no-messages/",
-   "title": "Facebook ad getting impressions but no messages or clicks? 8 fixes",
-   "excerpt": "Facebook or Instagram ad getting impressions but no messages or clicks? Check 8 causes in order: objective, audience, placements, offer, creative, message setup, reply speed and the numbers.",
+   "title": "Facebook ad gets impressions but no messages? 8 fixes",
+   "excerpt": "Facebook ad gets impressions but no messages or clicks? Check 8 causes in order: objective, audience, placements, offer, creative, message button, reply speed.",
    "tag": "Meta Ads",
    "date": "October 28, 2026"
   },

@@ -531,13 +531,14 @@ POSTS = [
 {
   "key": "reklam-butcesi",
   "date": "2026-12-11",
+  "updated": "2026-12-26",
   "minutes": 7,
   "cat": ("Başlangıç", "Basics"),
   "related": ["ajans-secimi", "gosterilmiyor", "one-cikar"],
   "tr": {
     "slug": "meta-reklam-butcesi-ne-kadar-olmali",
-    "title": "Meta reklam bütçesi ne kadar olmalı? Hesaplama rehberi",
-    "desc": "Meta reklam bütçesi ne kadar olmalı? Günlük ve toplam bütçe farkı, bir sonucun değerinden bütçe hesabı, öğrenme aşaması ve bütçeyi artırmanın doğru zamanı.",
+    "title": "Meta reklam bütçesi ne kadar olmalı? Minimum günlük bütçe",
+    "desc": "Meta reklam bütçesi ne kadar olmalı, minimum günlük bütçe neye göre değişir? Günlük ve toplam bütçe farkı, sonuç değerinden bütçe hesabı ve artırma zamanı.",
     "answer": "Meta reklamları için herkese uyan tek bir bütçe rakamı yoktur; doğru bütçe, bir mesajın, formun ya da satışın size ne kadar değerli olduğundan geriye doğru hesaplanır. Önce ödeyebileceğiniz en yüksek sonuç maliyetini belirleyin, ardından reklam setinin birkaç gün içinde anlamlı sayıda sonuç üretebileceği bir test bütçesiyle başlayın ve bütçeyi sonuç maliyeti oturduktan sonra kademeli artırın.",
     "body": """
 <p>Bize gelen işletme sahiplerinin ilk sorusu neredeyse her zaman aynı: “Meta reklamına ne kadar bütçe ayırmalıyım?” Dürüst cevap, herkese uyan tek bir rakam olmadığıdır. Maliyet; sektöre, bölgeye, rekabete, seçtiğiniz kampanya hedefine ve reklamın kalitesine göre değişir. Ama bütçeyi tahminle değil, hesapla belirlemek mümkün. Bu yazıda günlük ve toplam bütçe farkını, bütçeyi bir sonucun değerinden nasıl hesapladığımızı, öğrenme aşamasının bütçeyle ilişkisini ve bütçeyi ne zaman artırmanız gerektiğini anlatıyoruz.</p>
@@ -550,6 +551,19 @@ POSTS = [
 <tr><td>Toplam bütçe</td><td>Harcama reklamın tüm süresine yayılır, toplam tutar aşılmaz</td><td>Kayıt dönemi, açılış, indirim haftası gibi başı ve sonu belli kampanyalar</td></tr>
 </tbody>
 </table>
+<h2>Meta reklamlarında minimum günlük bütçe ne kadar?</h2>
+<p>Kısa cevap: Meta'da herkes için geçerli tek bir minimum günlük bütçe rakamı yoktur. Minimum tutar, reklam hesabınızın para birimine ve reklam setinin neye göre optimize edildiğine göre değişir. Meta'nın geliştirici dokümanı, açık artırma kampanyalarında bir reklam seti için minimum günlük bütçeyi dört ayrı değer olarak tanımlar (<a href="https://developers.facebook.com/docs/marketing-api/reference/minimum-budget" target="_blank" rel="noopener">Meta for Developers</a>):</p>
+<table>
+<thead><tr><th>Reklam seti neye göre optimize ediliyor?</th><th>Meta'nın verdiği örnekler</th></tr></thead>
+<tbody>
+<tr><td>Gösterim</td><td>Reklamın olabildiğince çok kez gösterilmesi</td></tr>
+<tr><td>Video görüntüleme</td><td>Videonun izlenmesi</td></tr>
+<tr><td>Sık gerçekleşen eylemler</td><td>Tıklama, beğeni</td></tr>
+<tr><td>Seyrek gerçekleşen eylemler</td><td>Mobil uygulama yükleme, teklif alma</td></tr>
+</tbody>
+</table>
+<p>Aynı dokümana göre bu değerler hesabın para birimine göre verilir ve manuel teklif kullanıyorsanız teklif tutarınıza göre de değişebilir. Dokümanda sabit bir tutar yer almaz; geçerli minimum hesabınıza göre belirlenir ve reklam setine bunun altında bir günlük bütçe veremezsiniz. Yani “Meta'da günde en az kaç TL harcanır?” sorusunun cevabı hesaptan hesaba ve hedeften hedefe değişir.</p>
+<p>Asıl dikkat etmeniz gereken nokta şu: Meta'nın kabul ettiği minimum, reklamın iyi çalışacağı bütçe anlamına gelmez. Minimum bütçeyle açılan bir reklam seti genellikle öğrenme aşamasından çıkmaya yetecek sonucu toplayamaz ve “Bütçe çok düşük” uyarısıyla karşılaşabilirsiniz (<a href="https://www.facebook.com/business/help/1870791083202806" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Bu yüzden günlük bütçeyi Meta'nın minimumundan değil, aşağıdaki hesaptan başlatmanızı öneriyoruz.</p>
 <h2>Meta reklam bütçesi nasıl hesaplanır?</h2>
 <p>Biz bütçeyi “ne kadar harcayabilirim?” sorusuyla değil, “bir sonuç için en fazla ne ödeyebilirim?” sorusuyla başlatıyoruz. Adımlar şöyle:</p>
 <ol>
@@ -584,7 +598,8 @@ POSTS = [
 <p>Sektörünüze ve hedefinize göre test bütçesini, kampanya yapısını ve ölçümü sizin için kurmamızı isterseniz [[services|Meta reklam yönetimi hizmetimize]] göz atın. Yönetim ücreti ile reklam bütçesini ayırmak gibi konuları [[post:ajans-secimi|Meta reklam ajansı nasıl seçilir rehberimizde]] anlattık. Bütçe kararlarını kendi hesabınızda kendiniz vermeyi öğrenmek isterseniz [[training|canlı Meta reklam eğitimimizde]] bu hesabı eğitmenle birlikte adım adım yapıyoruz.</p>
 """,
     "faq": [
-      ("Meta reklamı için minimum bütçe ne kadar?", "Meta'da tüm işletmeler için geçerli tek bir anlamlı minimum yoktur; asıl soru bütçenin seçtiğiniz sonuç için yeterli olup olmadığıdır. Bütçe yetersizse Reklam Yöneticisi'nde “Bütçe çok düşük” uyarısı görebilirsiniz."),
+      ("Meta reklamı için minimum günlük bütçe ne kadar?", "Herkes için geçerli tek bir rakam yoktur. Meta'nın dokümanına göre minimum günlük bütçe, hesabın para birimine ve reklam setinin gösterime, video görüntülemeye, tıklama gibi sık eylemlere ya da uygulama yükleme gibi seyrek eylemlere göre optimize edilmesine göre değişir. Reklam setine bu tutarın altında günlük bütçe verilemez."),
+      ("Meta'nın kabul ettiği minimum bütçeyle reklam vermek yeterli mi?", "Çoğu zaman değil. Minimum tutar yalnızca reklamın yayına girebileceği alt sınırdır; reklam setinin öğrenme aşamasından çıkacak kadar sonuç toplaması için genellikle daha yüksek bir bütçe gerekir. Bütçe yetersizse “Bütçe çok düşük” uyarısı görebilirsiniz."),
       ("Günlük bütçe mi, toplam bütçe mi seçmeliyim?", "Sürekli açık kalan kampanyalar için günlük bütçe, başı ve sonu belli kampanyalar için toplam bütçe genellikle daha uygundur. Günlük bütçe bir ortalamadır; bazı günler biraz daha fazla, bazı günler daha az harcanabilir."),
       ("Meta reklam bütçesi nasıl hesaplanır?", "Bir müşterinin size kazandırdığı kârı ve gelen mesaj ya da formların kaçta kaçının müşteriye dönüştüğünü kullanarak ödeyebileceğiniz en yüksek sonuç maliyetini hesaplayın. Test bütçesini, birkaç gün içinde karar verecek kadar sonuç getirecek şekilde belirleyin."),
       ("Bütçeyi değiştirmek reklamı olumsuz etkiler mi?", "Önemli düzenlemeler reklam setini yeniden öğrenme aşamasına sokabilir. Bu yüzden bütçeyi her gün değiştirmek yerine, sonuç maliyeti istikrarlı olduğunda kademeli artırmanızı öneriyoruz."),
@@ -592,8 +607,8 @@ POSTS = [
   },
   "en": {
     "slug": "how-much-to-spend-on-meta-ads",
-    "title": "Meta ads cost per day: how much should you spend?",
-    "desc": "How much do Meta ads cost per day? Work out your daily budget from what a lead or sale is worth, whether a minimum daily budget applies, and when to scale.",
+    "title": "Meta ads cost per day and minimum daily budget explained",
+    "desc": "How much do Meta ads cost per day, and what is the minimum daily budget? Work out your budget from what a lead or sale is worth, and know when to scale.",
     "answer": "There's no single right budget for Meta ads; the right number is worked out backwards from what a message, lead or sale is worth to you. Set the highest cost per result you can afford, start with a test budget that lets the ad set produce enough results within a few days, and scale gradually once your cost per result settles.",
     "body": """
 <p>The first question most business owners ask us is: “How much should I spend on Facebook and Instagram ads?” The honest answer is that no single number fits everyone. Costs depend on your industry, location, competition, campaign objective and creative. But you can set a budget by calculation rather than by gut feeling. Below we cover daily vs lifetime budgets, how we work out a budget from the value of a result, how the learning phase ties in, and when to scale.</p>
@@ -606,6 +621,19 @@ POSTS = [
 <tr><td>Lifetime budget</td><td>Spend is paced over the whole run; the total is never exceeded</td><td>Campaigns with a fixed start and end, such as enrollment periods, openings or sale weeks</td></tr>
 </tbody>
 </table>
+<h2>What is the minimum daily budget for Meta ads?</h2>
+<p>Short answer: there's no single minimum daily budget that applies to everyone. The minimum depends on your ad account's currency and on what the ad set is optimized for. Meta's developer documentation defines the minimum daily budget for an ad set in an auction campaign as four separate values (<a href="https://developers.facebook.com/docs/marketing-api/reference/minimum-budget" target="_blank" rel="noopener">Meta for Developers</a>):</p>
+<table>
+<thead><tr><th>What the ad set is optimized for</th><th>Meta's examples</th></tr></thead>
+<tbody>
+<tr><td>Impressions</td><td>Showing the ad as many times as possible</td></tr>
+<tr><td>Video views</td><td>People watching the video</td></tr>
+<tr><td>High-frequency actions</td><td>Clicks, likes</td></tr>
+<tr><td>Low-frequency actions</td><td>Mobile app installs, offer claims</td></tr>
+</tbody>
+</table>
+<p>The same documentation says these values are given in your account's currency and can also depend on your bid amount if you use a manual bid. The documentation lists no fixed amount; the minimum is set per account, and you can't give an ad set a daily budget below it. So “what's the least I can spend per day on Meta?” has a different answer for each account and objective.</p>
+<p>What matters more is that the minimum Meta accepts is not the budget your ad needs to work. An ad set running at the minimum usually can't gather enough results to exit the learning phase, and you may see a “Budget too low” warning (<a href="https://www.facebook.com/business/help/1870791083202806" target="_blank" rel="noopener">Meta Business Help Center</a>). So we recommend setting your daily budget from the calculation below, not from Meta's floor.</p>
 <h2>How do you work out a Meta ads budget?</h2>
 <p>We don't start with “how much can I spend?” but with “what's the most I can pay for one result?” Here's the process:</p>
 <ol>
@@ -640,7 +668,8 @@ POSTS = [
 <p>If you'd like us to set up the test budget, campaign structure and tracking for your industry and goal, take a look at our [[services|Meta ad management services]]. To compare agency fees and scope, read [[post:ajans-secimi|how to choose a Facebook ads agency]]. If you'd rather learn to make these budget calls yourself, we work through them with you on your own account in our [[training|live Meta ads training]].</p>
 """,
     "faq": [
-      ("What's the minimum budget for Meta ads?", "There's no single meaningful minimum that fits every business; the real question is whether the budget is enough for the result you chose. If it isn't, Ads Manager may show a “Budget too low” warning."),
+      ("What is the minimum daily budget for Meta ads?", "There's no single figure for everyone. According to Meta's documentation, the minimum daily budget depends on your account currency and on whether the ad set is optimized for impressions, video views, high-frequency actions like clicks, or low-frequency actions like app installs. You can't set an ad set's daily budget below it."),
+      ("Is Meta's minimum daily budget enough to get results?", "Usually not. The minimum is just the floor for the ad to run; an ad set typically needs a higher budget to gather enough results to exit the learning phase. If it doesn't, you may see a “Budget too low” warning."),
       ("Should I use a daily or lifetime budget?", "A daily budget usually suits always-on campaigns, and a lifetime budget suits campaigns with a fixed start and end. A daily budget is an average, so some days spend a little more and some a little less."),
       ("How do I calculate a Facebook ads budget?", "Use your profit per customer and the share of messages or leads that become customers to work out the highest cost per result you can afford. Then set a test budget that brings enough results within a few days to make a decision."),
       ("Does changing the budget hurt performance?", "Significant edits can send an ad set back into the learning phase. So rather than changing the budget daily, we suggest increasing it gradually once cost per result is stable."),
@@ -2329,8 +2358,8 @@ POSTS = [
   },
   "en": {
     "slug": "facebook-ad-active-but-not-delivering",
-    "title": "Facebook ad active but not delivering? What it means + 7 fixes",
-    "desc": "Facebook ad says active but not delivering, or shows Not delivering or Preparing? What each status means, plus 7 causes and fixes: review, payment, budget, audience, bid cap.",
+    "title": "Facebook ad active but not delivering? Meaning + 7 fixes",
+    "desc": "Facebook ad active but not delivering? What Not delivering, In review and Learning limited mean, plus 7 fixes: payment, budget, audience, bid cap and more.",
     "answer": "If your Meta ad shows as active but gets no impressions, start with the Delivery column: the ad may be in review, rejected or restricted. If not, check in order your payment method, whether the budget is enough, whether the audience is too narrow, your bid cap, and the schedule and on/off status at campaign, ad set and ad level.",
     "body": """
 <p>“The ad is live, it says active, but it hasn't had a single impression all day.” We get this message several times a week. An ad that gets impressions but no messages is a different problem, covered in our guide on [[post:mesaj-gelmiyor|why ads get impressions but no messages]]. This one is about the step before that: an ad that isn't delivering at all, or barely.</p>
@@ -2567,8 +2596,8 @@ POSTS = [
   },
   "en": {
     "slug": "ad-gets-impressions-but-no-messages",
-    "title": "Facebook ad getting impressions but no messages or clicks? 8 fixes",
-    "desc": "Facebook or Instagram ad getting impressions but no messages or clicks? Check 8 causes in order: objective, audience, placements, offer, creative, message setup, reply speed and the numbers.",
+    "title": "Facebook ad gets impressions but no messages? 8 fixes",
+    "desc": "Facebook ad gets impressions but no messages or clicks? Check 8 causes in order: objective, audience, placements, offer, creative, message button, reply speed.",
     "answer": "If your Meta ad gets lots of impressions but no messages, the problem is usually the setup, not the budget. Check the campaign objective first (Messages or Leads, not Awareness), then the audience and placements, then whether the offer is clear and the visual and copy match. Finally make sure the message button actually reaches you and that you reply quickly.",
     "body": """
 <p>You see thousands of impressions in Ads Manager, yet the phone stays quiet and your DMs are empty. We see this in almost every new account. The good news: the problem is usually not the budget, but one link in your [[services|Meta ads]] setup. Below are the 8 places we check, in the order we check them.</p>
