@@ -495,7 +495,7 @@ PANEL_GIZ = {
 <p><strong>Paneli kullanan bir işletmeyseniz</strong>, sayfanızın bağlantısını panelde Bağlantılar bölümünden istediğiniz zaman kaldırabilirsiniz; panel veri almayı durdurur ve sayfanın erişim anahtarını siler. Uygulamayı Facebook'ta Ayarlar › İş Entegrasyonları bölümünden de kaldırabilirsiniz. Hesabınızın ve tüm verilerinin silinmesi için <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a> adresine yazın.</p>
 <h2>8. Haklarınız</h2>
 <p>6698 sayılı KVKK'nın 11. maddesi ve ilgili mevzuat kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme ve işlenmesine itiraz etme haklarına sahipsiniz. Başvurular ücretsiz olarak en geç 30 gün içinde cevaplanır.</p>
-<p>Glorion Digital web sitesinin aydınlatma metni <a href="/kvkk/">burada</a>.</p>
+<p>Glorion Digital web sitesinin aydınlatma metni <a href="/kvkk/">burada</a>. Ayrıca bkz. <a href="/panel-kosullar/">Glorion Panel Kullanım Koşulları</a>.</p>
 """),
  "en": dict(url="/en/panel-privacy/", title="Glorion Panel Privacy Policy",
   desc="How Glorion Panel processes data received from Facebook, Instagram and lead forms, and how to request deletion.",
@@ -536,7 +536,7 @@ PANEL_GIZ = {
 <p><strong>If you are a business using the panel</strong>, you can disconnect your Page at any time in the panel under Connections; the panel then stops receiving data and deletes the Page's access token. You can also remove the app in Facebook under Settings › Business Integrations. To delete your account and all of its data, email <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a>.</p>
 <h2>8. Your rights</h2>
 <p>Under the Turkish Personal Data Protection Law (KVKK) and other applicable laws you can ask to access, correct or delete your data and object to its processing. Requests are answered free of charge within 30 days.</p>
-<p>The privacy notice for the Glorion Digital website is <a href="/en/privacy/">here</a>.</p>
+<p>The privacy notice for the Glorion Digital website is <a href="/en/privacy/">here</a>. See also the <a href="/en/panel-terms/">Glorion Panel Terms of Service</a>.</p>
 """),
 }
 for lang in ("tr", "en"):
@@ -565,6 +565,84 @@ smx = sm_path.read_text(encoding="utf-8").replace("</urlset>\n",
     + "</urlset>\n")
 sm_path.write_text(smx, encoding="utf-8")
 print("Built panel privacy pages")
+
+# ---------------------------------------------------------------------------
+# Glorion Panel kullanım koşulları (Meta App Review: Terms of Service URL)
+# ---------------------------------------------------------------------------
+PANEL_KOS = {
+ "tr": dict(url="/panel-kosullar/", title="Glorion Panel Kullanım Koşulları",
+  desc="Glorion Panel CRM'inin kullanım koşulları: hizmet, hesaplar, Facebook/Instagram bağlantısı, müşteri verileri ve sorumluluk.",
+  body="""
+<p>Bu koşullar, <strong>Gülsüm KABA (Glorion Digital)</strong> (“biz”) tarafından işletmelere (“müşteri”) sunulan Glorion Panel'in (<a href="https://panel.gloriondigital.com">panel.gloriondigital.com</a>) kullanımı için geçerlidir. Paneli kullanan müşteri ve kullanıcıları bu koşulları kabul etmiş olur.</p>
+<h2>1. Hizmet</h2>
+<p>Glorion Panel, müşterinin Facebook ve Instagram reklam formlarından, web sitesi formlarından ve mesajlardan gelen başvurularını tek yerde toplar; ekibin aramasını, sonuç girmesini, hatırlatma kurmasını ve mesajlara cevap vermesini sağlar. Hizmet geliştikçe özellikler değişebilir.</p>
+<h2>2. Hesaplar</h2>
+<p>Müşterinin çalışanları için hesapları biz açarız. Kullanıcılar şifrelerini gizli tutmalı, gereken yerlerde iki adımlı doğrulamayı açmalıdır. Kullanıcı hesaplarıyla yapılan işlemlerden ve ayrılan çalışanların erişiminin kapatılmasından müşteri sorumludur.</p>
+<h2>3. Facebook ve Instagram bağlantısı</h2>
+<p>Müşteri yalnızca yönetmeye yetkili olduğu sayfaları ve Instagram hesaplarını bağlayabilir. Bağlantı panelden veya Facebook ayarlarından istenildiği zaman kaldırılabilir. Müşteri, mesajlaşma kuralları dahil Meta'nın koşullarına ve politikalarına uymakla yükümlüdür.</p>
+<h2>4. Müşteri verileri</h2>
+<p>Paneldeki başvurular, mesajlar ve kayıtlar müşteriye aittir. Bu verileri yalnızca hizmeti sunmak için, <a href="/panel-gizlilik/">Glorion Panel Gizlilik Politikası</a>'nda anlatıldığı şekilde işleriz. Başvuru sahipleriyle iletişime geçmek için hukuki dayanağa sahip olmak ve onları kanunun gerektirdiği şekilde bilgilendirmek müşterinin sorumluluğundadır.</p>
+<h2>5. Kullanım kuralları</h2>
+<p>Panel; istenmeyen toplu mesaj göndermek, kişileri rahatsız etmek, hukuka aykırı içerik saklamak veya başka müşterilerin verilerine erişmeye çalışmak için kullanılamaz. Bu kuralları ihlal eden hesapları askıya alabiliriz.</p>
+<h2>6. Yedekler</h2>
+<p>Panel, yetkili kullanıcılara her hafta kayıtlarının yedeğini indirmelerini hatırlatır. İndirilen yedek dosyalarının güvenle saklanmasından müşteri sorumludur.</p>
+<h2>7. Ücret ve süre</h2>
+<p>Ücret, paket ve sözleşme süresi müşteriyle yapılan anlaşmada belirlenir. Anlaşma bittiğinde müşteriye verilerinin bir kopyası teslim edilebilir; ardından veriler gizlilik politikasında anlatıldığı şekilde silinir veya anonimleştirilir.</p>
+<h2>8. Sorumluluk</h2>
+<p>Panelin erişilebilir ve güvenli olması için çalışırız, ancak kesintisiz hizmet garantisi vermeyiz. Panel müşterinin satış sürecini yönetmesine yardımcı olur; belirli bir başvuru, satış veya sonuç garantisi vermez.</p>
+<h2>9. İletişim</h2>
+<p>Bu koşullarla ilgili sorular: <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a>, <a href="tel:+905434945528">0 543 494 55 28</a>. Bu koşullara Türkiye Cumhuriyeti kanunları uygulanır.</p>
+"""),
+ "en": dict(url="/en/panel-terms/", title="Glorion Panel Terms of Service",
+  desc="Terms of service for Glorion Panel: the service, accounts, Facebook/Instagram connection, customer data and liability.",
+  body="""
+<p>These terms apply to the use of Glorion Panel (<a href="https://panel.gloriondigital.com">panel.gloriondigital.com</a>), a CRM and shared inbox provided by <strong>Gülsüm KABA (Glorion Digital)</strong> (“we”) to businesses (“the customer”). By using the panel, the customer and its users accept these terms.</p>
+<h2>1. The service</h2>
+<p>Glorion Panel collects the customer's leads from Facebook and Instagram lead ads, website forms and direct messages in one place, so the customer's team can call them, record results, set reminders and reply to messages. Features may change as the service is improved.</p>
+<h2>2. Accounts</h2>
+<p>We create accounts for the customer's staff. Users must keep their passwords confidential and turn on two-step verification where required. The customer is responsible for the actions taken under its users' accounts and for removing access of people who leave.</p>
+<h2>3. Connecting Facebook and Instagram</h2>
+<p>The customer may connect only Pages and Instagram accounts it is authorized to manage. The connection can be removed at any time in the panel or in Facebook settings. The customer must follow Meta's terms and policies, including the rules for messaging customers.</p>
+<h2>4. Customer data</h2>
+<p>The leads, messages and records in the panel belong to the customer. We process them only to provide the service, as described in the <a href="/en/panel-privacy/">Glorion Panel Privacy Policy</a>. The customer is responsible for having a lawful basis to contact its leads and for informing them as required by law.</p>
+<h2>5. Acceptable use</h2>
+<p>The panel may not be used to send spam, to harass people, to store unlawful content or to try to access other customers' data. We may suspend an account that breaks these rules.</p>
+<h2>6. Backups</h2>
+<p>The panel reminds authorized users every week to download a backup of their records. The customer is responsible for keeping these backup files safe.</p>
+<h2>7. Fees and term</h2>
+<p>Fees, the plan and the contract period are set in the agreement with the customer. When the agreement ends, the customer can receive an export of its data, after which the data is deleted or anonymized as described in the privacy policy.</p>
+<h2>8. Liability</h2>
+<p>We work to keep the panel available and secure, but we do not guarantee uninterrupted service. The panel helps the customer manage its sales process; it does not guarantee any number of leads, sales or results.</p>
+<h2>9. Contact</h2>
+<p>Questions about these terms: <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a>, <a href="tel:+905434945528">+90 543 494 55 28</a>. These terms are governed by the laws of the Republic of Türkiye.</p>
+"""),
+}
+for lang in ("tr", "en"):
+    k = PANEL_KOS[lang]; t = T[lang]
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "name": k["title"], "url": f"{SITE}{k['url']}", "inLanguage": lang,
+         "dateModified": PANEL_UPDATED, "publisher": {"@id": f"{SITE}/#org"}}, ORG]}
+    page = head(lang, f"{k['title']} | {BRAND}", k["desc"], k["url"], PANEL_KOS["tr"]["url"], PANEL_KOS["en"]["url"], ld) \
+        + header(lang, PANEL_KOS["tr"]["url"], PANEL_KOS["en"]["url"]) + f'''
+<main>
+  <article class="post">
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{t['home']}</a><span>/</span><span>{k['title']}</span></nav>
+      <h1 class="post-title">{k['title']}</h1>
+      <p class="post-meta"><span>{t['updated']}: <time datetime="{PANEL_UPDATED}">{fmt_date(PANEL_UPDATED, lang)}</time></span></p>
+      <div class="prose legal">{k['body']}</div>
+    </div>
+  </article>
+</main>
+''' + footer(lang)
+    write(ROOT / k["url"].strip("/") / "index.html", page)
+smx = sm_path.read_text(encoding="utf-8").replace("</urlset>\n",
+    sm_url(PANEL_KOS["tr"]["url"], PANEL_KOS["en"]["url"], PANEL_UPDATED)
+    + sm_url(PANEL_KOS["en"]["url"], PANEL_KOS["en"]["url"], PANEL_UPDATED).replace(
+        f'hreflang="tr" href="{SITE}{PANEL_KOS["en"]["url"]}"', f'hreflang="tr" href="{SITE}{PANEL_KOS["tr"]["url"]}"')
+    + "</urlset>\n")
+sm_path.write_text(smx, encoding="utf-8")
+print("Built panel terms pages")
 
 # ---------------------------------------------------------------------------
 # Hizmet detay sayfalari (tools/services_data.py)
