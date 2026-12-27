@@ -452,6 +452,121 @@ sm_path.write_text(smx, encoding="utf-8")
 print("Built KVKK pages")
 
 # ---------------------------------------------------------------------------
+# Glorion Panel gizlilik politikası (Meta App Review için: Meta verisi + veri silme talimatı)
+# ---------------------------------------------------------------------------
+PANEL_UPDATED = "2026-12-27"
+PANEL_GIZ = {
+ "tr": dict(url="/panel-gizlilik/", title="Glorion Panel Gizlilik Politikası",
+  desc="Glorion Panel'in Facebook, Instagram ve form başvurularından aldığı verileri nasıl işlediği ve silme talebinin nasıl yapılacağı.",
+  body="""
+<p>Glorion Panel (<a href="https://panel.gloriondigital.com">panel.gloriondigital.com</a>), işletmelerin Facebook, Instagram ve web sitelerinden gelen başvuruları ve müşteri mesajlarını yönettiği bir CRM ve ortak gelen kutusudur. Bu metin panelin hangi verileri, ne amaçla işlediğini ve bu verilerin nasıl silinebileceğini açıklar. Paneli <strong>Gülsüm KABA (Glorion Digital)</strong> (“biz”) sunar.</p>
+<h2>1. Sorumluluk</h2>
+<p>Glorion Panel'i kullanan her işletme (“müşteri”), kendi müşterilerinin başvuru ve mesajları için veri sorumlusudur. Biz bu verileri yalnızca paneli sunmak için, müşteri adına işleriz (veri işleyen). Kendi işletme sayfalarımız için veri sorumlusu Glorion Digital'dir.</p>
+<p>Adres: Ortaköy Mahallesi, Diğerküme Evleri, 360 Sokak No:1A, Menteşe/Muğla. İletişim: <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a>, <a href="tel:+905434945528">0 543 494 55 28</a>.</p>
+<h2>2. Meta'dan aldığımız veriler</h2>
+<p>Müşteri Facebook sayfasını ve Instagram profesyonel hesabını bağladığında panel, Meta'nın arayüzleri üzerinden şunları alır:</p>
+<ul>
+<li><strong>Mesajlar:</strong> Müşterinin sayfasına veya Instagram hesabına Messenger ve Instagram'dan gönderilen mesajların metni ve ekleri; gönderenin kimliği, adı, kullanıcı adı ve profil fotoğrafı.</li>
+<li><strong>Form başvuruları:</strong> Müşterinin potansiyel müşteri formlarında verilen cevaplar (ör. ad, telefon, e-posta ve formdaki sorular); form, kampanya ve reklam adları.</li>
+<li><strong>Sayfa bilgileri:</strong> Müşterinin bağlamayı seçtiği sayfa ve Instagram hesaplarının adı ve kimliği; bağlantıyı sürdürmek için gereken erişim anahtarları.</li>
+</ul>
+<h2>3. Kullanım amaçları</h2>
+<ul>
+<li>Mesajları panelin gelen kutusunda göstermek ve müşterinin ekibinin Messenger veya Instagram'dan cevap vermesini sağlamak,</li>
+<li>Form başvurularını listelemek; ekibin aramasını, not ve aşama girmesini, takip hatırlatması kurmasını sağlamak,</li>
+<li>Müşteri açarsa, bir asistanın Meta'nın 24 saatlik mesajlaşma süresi içinde sık sorulan soruları cevaplaması ve konuşmayı bir kişiye devretmesi,</li>
+<li>Müşteri açarsa, başvurunun durumunu (ör. “nitelikli”, “satışa dönüştü”) Dönüşümler API'si ile müşterinin kendi Meta veri setine bildirmek; böylece müşterinin reklamları iyileşir. Yalnızca başvuru kimliği ve durum gönderilir.</li>
+</ul>
+<p>Bu verileri satmayız, kendi reklamlarımız için kullanmayız ve başka müşterilerle paylaşmayız. Her müşteri yalnızca kendi verisini görür.</p>
+<h2>4. Hizmet sağlayıcılar</h2>
+<ul>
+<li><strong>Supabase</strong> (veritabanı ve sunucular, AB – Frankfurt),</li>
+<li><strong>Cloudflare</strong> (panel uygulamasının barındırılması),</li>
+<li><strong>Anthropic</strong> (yalnızca müşteri asistanı açarsa: mesaj metni cevap taslağı için işlenir, model eğitiminde kullanılmaz),</li>
+<li><strong>Google Takvim</strong> (yalnızca müşteri arama saati seçimini açarsa: seçilen saat ve ad),</li>
+<li><strong>Meta Platforms</strong> (mesaj ve başvuru olaylarını almak ve göndermek için).</li>
+</ul>
+<h2>5. Güvenlik</h2>
+<p>Veriler şifreli bağlantılarla aktarılır. Erişim anahtarları yalnızca sunucularımızda saklanır, tarayıcıda gösterilmez. Kullanıcı hesapları rol bazlı yetkilendirilir; her kullanıcı yalnızca görmeye yetkili olduğu işletmeleri ve verileri görür.</p>
+<h2>6. Saklama süresi</h2>
+<p>Veriler müşteri paneli kullandığı sürece saklanır. Sözleşme bitince müşteriye verilerinin bir kopyası teslim edilebilir; ardından veriler, kanunen daha uzun süre gerekmiyorsa, 30 gün içinde silinir veya anonimleştirilir.</p>
+<h2 id="veri-silme">7. Veri silme talimatı</h2>
+<p><strong>Bir işletmeye mesaj attıysanız veya formunu doldurduysanız</strong> ve verilerinizin Glorion Panel'den silinmesini istiyorsanız, <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a> adresine işletmenin adını ve kullandığınız ad, telefon numarası veya Instagram kullanıcı adını yazın. Mesajlarınızı ve başvuru kayıtlarınızı 30 gün içinde siler, e-postayla bildiririz. Talebinizi doğrudan işletmeye de iletebilirsiniz.</p>
+<p><strong>Paneli kullanan bir işletmeyseniz</strong>, sayfanızın bağlantısını panelde Bağlantılar bölümünden istediğiniz zaman kaldırabilirsiniz; panel veri almayı durdurur ve sayfanın erişim anahtarını siler. Uygulamayı Facebook'ta Ayarlar › İş Entegrasyonları bölümünden de kaldırabilirsiniz. Hesabınızın ve tüm verilerinin silinmesi için <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a> adresine yazın.</p>
+<h2>8. Haklarınız</h2>
+<p>6698 sayılı KVKK'nın 11. maddesi ve ilgili mevzuat kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme ve işlenmesine itiraz etme haklarına sahipsiniz. Başvurular ücretsiz olarak en geç 30 gün içinde cevaplanır.</p>
+<p>Glorion Digital web sitesinin aydınlatma metni <a href="/kvkk/">burada</a>.</p>
+"""),
+ "en": dict(url="/en/panel-privacy/", title="Glorion Panel Privacy Policy",
+  desc="How Glorion Panel processes data received from Facebook, Instagram and lead forms, and how to request deletion.",
+  body="""
+<p>Glorion Panel (<a href="https://panel.gloriondigital.com">panel.gloriondigital.com</a>) is a CRM and shared inbox that businesses use to manage leads and customer messages from Facebook, Instagram and their website. This policy explains which data the panel processes, why, and how it can be deleted. The panel is provided by <strong>Gülsüm KABA (Glorion Digital)</strong> (“we”).</p>
+<h2>1. Who is responsible</h2>
+<p>Each business that uses Glorion Panel (“the customer”) is the data controller for the leads and messages of its own customers. We process this data on the customer's behalf, only to provide the panel. For our own business pages, Glorion Digital is the data controller.</p>
+<p>Address: Ortaköy Mahallesi, Diğerküme Evleri, 360 Sokak No:1A, Menteşe/Muğla, Türkiye. Contact: <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a>, <a href="tel:+905434945528">+90 543 494 55 28</a>.</p>
+<h2>2. Data we receive from Meta</h2>
+<p>When a customer connects its Facebook Page and Instagram professional account, the panel receives through the Meta APIs:</p>
+<ul>
+<li><strong>Messages:</strong> the text and attachments of Messenger and Instagram direct messages sent to the customer's Page or Instagram account, with the sender's ID, name, username and profile picture.</li>
+<li><strong>Lead ad submissions:</strong> the answers given in the customer's lead forms (for example name, phone number, email and the questions in the form), with the form, campaign and ad names.</li>
+<li><strong>Page information:</strong> the names and IDs of the Pages and Instagram accounts the customer chooses to connect, and the access tokens needed to keep them connected.</li>
+</ul>
+<h2>3. How we use it</h2>
+<ul>
+<li>To show messages in the panel inbox and let the customer's staff reply to them in Messenger or Instagram,</li>
+<li>To list lead submissions so staff can call them, record notes and stages and set follow-up reminders,</li>
+<li>If the customer enables it, to let an assistant answer common questions within Meta's 24-hour messaging window and hand the conversation to a person,</li>
+<li>If the customer enables it, to send the status of a lead (for example “qualified” or “converted”) back to the customer's own Meta dataset through the Conversions API, so the customer's ads are optimized. Only the lead ID and status are sent.</li>
+</ul>
+<p>We do not sell this data, use it for our own advertising, or share it with other customers. Each customer sees only its own data.</p>
+<h2>4. Service providers</h2>
+<ul>
+<li><strong>Supabase</strong> (database and servers, EU – Frankfurt),</li>
+<li><strong>Cloudflare</strong> (hosting of the panel web app),</li>
+<li><strong>Anthropic</strong> (only if the customer enables the assistant: the message text is processed to draft a reply and is not used to train models),</li>
+<li><strong>Google Calendar</strong> (only if the customer enables call scheduling: the chosen call time and name),</li>
+<li><strong>Meta Platforms</strong> (to receive and send messages and lead events).</li>
+</ul>
+<h2>5. Security</h2>
+<p>Data is transferred over encrypted connections. Access tokens are stored only on our servers and are never shown in the browser. Staff accounts have role-based permissions, so each user sees only the businesses and data they are allowed to see.</p>
+<h2>6. Retention</h2>
+<p>Data is kept while the customer uses the panel. When the contract ends, the customer can receive an export of its data, after which the data is deleted or anonymized within 30 days, unless a longer period is required by law.</p>
+<h2 id="data-deletion">7. Data deletion instructions</h2>
+<p><strong>If you messaged a business or filled in its lead form</strong> and want your data deleted from Glorion Panel, send an email to <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a> with the business name and the name, phone number or Instagram username you used. We delete your messages and lead records within 30 days and confirm by email. You can also ask the business directly.</p>
+<p><strong>If you are a business using the panel</strong>, you can disconnect your Page at any time in the panel under Connections; the panel then stops receiving data and deletes the Page's access token. You can also remove the app in Facebook under Settings › Business Integrations. To delete your account and all of its data, email <a href="mailto:info@gloriondigital.com">info@gloriondigital.com</a>.</p>
+<h2>8. Your rights</h2>
+<p>Under the Turkish Personal Data Protection Law (KVKK) and other applicable laws you can ask to access, correct or delete your data and object to its processing. Requests are answered free of charge within 30 days.</p>
+<p>The privacy notice for the Glorion Digital website is <a href="/en/privacy/">here</a>.</p>
+"""),
+}
+for lang in ("tr", "en"):
+    k = PANEL_GIZ[lang]; t = T[lang]
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "name": k["title"], "url": f"{SITE}{k['url']}", "inLanguage": lang,
+         "dateModified": PANEL_UPDATED, "publisher": {"@id": f"{SITE}/#org"}}, ORG]}
+    page = head(lang, f"{k['title']} | {BRAND}", k["desc"], k["url"], PANEL_GIZ["tr"]["url"], PANEL_GIZ["en"]["url"], ld) \
+        + header(lang, PANEL_GIZ["tr"]["url"], PANEL_GIZ["en"]["url"]) + f'''
+<main>
+  <article class="post">
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="breadcrumb"><a href="{home_url(lang)}">{t['home']}</a><span>/</span><span>{k['title']}</span></nav>
+      <h1 class="post-title">{k['title']}</h1>
+      <p class="post-meta"><span>{t['updated']}: <time datetime="{PANEL_UPDATED}">{fmt_date(PANEL_UPDATED, lang)}</time></span></p>
+      <div class="prose legal">{k['body']}</div>
+    </div>
+  </article>
+</main>
+''' + footer(lang)
+    write(ROOT / k["url"].strip("/") / "index.html", page)
+smx = sm_path.read_text(encoding="utf-8").replace("</urlset>\n",
+    sm_url(PANEL_GIZ["tr"]["url"], PANEL_GIZ["en"]["url"], PANEL_UPDATED)
+    + sm_url(PANEL_GIZ["en"]["url"], PANEL_GIZ["en"]["url"], PANEL_UPDATED).replace(
+        f'hreflang="tr" href="{SITE}{PANEL_GIZ["en"]["url"]}"', f'hreflang="tr" href="{SITE}{PANEL_GIZ["tr"]["url"]}"')
+    + "</urlset>\n")
+sm_path.write_text(smx, encoding="utf-8")
+print("Built panel privacy pages")
+
+# ---------------------------------------------------------------------------
 # Hizmet detay sayfalari (tools/services_data.py)
 # ---------------------------------------------------------------------------
 from services_data import SERVICES
