@@ -1638,14 +1638,14 @@ POSTS = [
 {
   "key": "guzellik",
   "date": "2026-12-04",
-  "updated": "2026-12-13",
+  "updated": "2026-12-27",
   "minutes": 8,
   "cat": ("Güzellik & Wellness", "Beauty & Wellness"),
   "related": ["mesaj-gelmiyor", "whatsapp-reklami", "yeniden-hedefleme"],
   "tr": {
     "slug": "guzellik-salonu-reklami-nasil-yapilir",
     "title": "Güzellik salonu reklamları: Meta'da adım adım rehber",
-    "desc": "Güzellik salonu reklamları nasıl yapılır? Meta'da kampanya hedefi, salon çevresine konum, hizmete göre reklam fikirleri, 18 yaş kuralı ve indirim reklamları.",
+    "desc": "Güzellik salonu reklamları nasıl yapılır? Meta'da kampanya hedefi, hedef kitle ve Advantage+ ayarı, hizmete göre reklam fikirleri ve 18 yaş kuralı.",
     "answer": "Güzellik salonu reklamlarını Meta Reklam Yöneticisi'nde mesaj hedefiyle kurun, konumu salonunuzun çevresindeki birkaç kilometreyle sınırlayın ve reklamda tek bir hizmeti fiyatıyla gösterin. Estetik işlem ve kilo verme hizmetlerinde reklamı 18 yaş ve üzerine hedefleyin; kişinin görünüşünü kötüleyen ya da öncesi-sonrası kıyaslayan görsellerden kaçının, çünkü Meta bunları reddedebilir.",
     "body": """
 <p>Güzellik salonları, cilt bakım merkezleri ve wellness stüdyoları için müşteri genellikle salonun yakınında yaşayan ya da çalışan kişilerdir. Buna rağmen çoğu salon reklama İnstagram'daki bir gönderiyi “Öne Çıkar” ile tüm şehre yayarak başlar; beğeni gelir, randevu gelmez. Bu yazıda Meta'da (Facebook ve İnstagram) güzellik salonu reklamlarını nasıl kurduğumuzu, kuaför, tırnak, cilt bakımı ve spa hizmetleri için hangi reklam fikirlerini kullandığımızı, reklam politikalarında en sık takılınan noktaları ve Türkiye'de dikkat etmeniz gereken kuralları anlatıyoruz.</p>
@@ -1682,6 +1682,28 @@ POSTS = [
 </table>
 <p>Birden fazla hizmeti ya da paketi tanıtacaksanız carousel biçimi işinizi kolaylaştırır: Her kart kendi görseli veya videosuyla gösterilir. Meta'nın dokümanına göre carousel reklamda çoğu hedef için en az iki kart gerekir (<a href="https://developers.facebook.com/documentation/ads-commerce/instagram/ads-api/guides/carousel-ads" target="_blank" rel="noopener">Meta for Developers</a>). Yine de her kartı ayrı bir hizmete ayırın; aynı kartta beş hizmet saymak, tek hizmet kuralını bozar.</p>
 <p>Salon reklamlarında en verimli kitlelerden biri, sizi zaten tanıyan kişilerdir: İnstagram hesabınızla etkileşime girenler, daha önce mesaj atıp randevu almayanlar ya da sitenizdeki fiyat sayfasını ziyaret edenler. Bu kişilere yeni dönem fiyatını veya boş saatleri hatırlatan ayrı bir reklam açmak, soğuk kitleye göre genellikle daha kısa bir karar süreci demektir. Kurulumu [[post:yeniden-hedefleme|Meta'da yeniden hedefleme nasıl yapılır]] yazımızda anlattık.</p>
+<h2>Güzellik salonu reklamlarında hedef kitle nasıl seçilir?</h2>
+<p>Güzellik salonu reklamlarında hedef kitleyi üç katmanda düşünüyoruz: salonun çevresindeki konum, yaş sınırı ve Meta'nın otomatik kitle genişletmesi (Advantage+ kitle). Meta'nın dokümanına göre Advantage+ kitle açıkken konum, minimum yaş, dil ve hariç tutulan özel hedef kitleler kesin sınır olarak kalır; sistem kitleyi yalnızca bu sınırların içinde genişletir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/reference/targeting-expansion/advantage-audience" target="_blank" rel="noopener">Meta for Developers</a>). Yani salonunuzun çevresine verdiğiniz yarıçap ve 18 yaş alt sınırı korunur; ilgi alanı ya da cinsiyet gibi diğer seçimler ise kesin bir sınır olarak çalışmaz.</p>
+<p>Aynı dokümana göre Advantage+ kitle açıkken maksimum yaş 65'e sabitlenir ve minimum yaş en fazla 25 olarak ayarlanabilir (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/reference/targeting-expansion/advantage-audience" target="_blank" rel="noopener">Meta for Developers</a>). Hizmetinizi yalnızca belirli bir yaş aralığına göstermek zorundaysanız Advantage+ kitleyi kapatıp klasik kitle seçeneklerini kullanmanız gerekir; çoğu salon için buna gerek yoktur.</p>
+<table>
+<thead><tr><th>Kitle ayarı</th><th>Önerimiz</th><th>Neden?</th></tr></thead>
+<tbody>
+<tr><td>Konum</td><td>Salon adresi çevresinde birkaç kilometrelik yarıçap</td><td>Advantage+ açıkken de kesin sınır olarak korunur</td></tr>
+<tr><td>Yaş</td><td>Estetik işlem ve kilo verme hizmetinde 18+; diğer hizmetlerde geniş</td><td>Meta'nın 18 yaş kuralı; Advantage+ açıkken minimum yaş 18–25 arasında seçilebilir</td></tr>
+<tr><td>Cinsiyet</td><td>Hizmet kime yönelikse bunu görselde ve metinde açıkça söyleyin</td><td>Advantage+ açıkken cinsiyet seçimi kesin sınır değildir; doğru kişiyi reklamın kendisi çeker</td></tr>
+<tr><td>İlgi alanları</td><td>Güzellik, cilt bakımı, saç bakımı gibi birkaç ilgi alanını öneri olarak ekleyin</td><td>Meta'ya kimi aradığınızı söyler; konumu daraltılmış bir kitlede fazla katman eklemek erişimi gereksiz küçültür</td></tr>
+<tr><td>Hariç tutma</td><td>Son dönemde randevu alan müşterileriniz (özel hedef kitle)</td><td>Bütçenin zaten gelen müşterilere harcanmasını önler</td></tr>
+</tbody>
+</table>
+<p>Eski kayıtlı kitlelerinizi de kontrol edin. MediaPost'un aktardığına göre Meta bazı ayrıntılı hedefleme seçeneklerini birleştirdi ve kullanılamayan seçenekleri içeren reklam setlerinin 15 Ocak 2026'dan itibaren yayını durduracağını duyurdu (<a href="https://www.mediapost.com/publications/article/408262/meta-further-consolidates-ad-targeting-options" target="_blank" rel="noopener">MediaPost</a>). Aylardır dokunulmamış bir kayıtlı kitleyle açtığınız reklam bu yüzden yayına girmeyebilir.</p>
+<h3>Örnek: Cilt bakımı reklamı için kitle ayarı</h3>
+<ol>
+<li><strong>Konum:</strong> Salon adresine iğne bırakın ve birkaç kilometrelik yarıçap verin.</li>
+<li><strong>Yaş:</strong> Hizmet estetik işlem değilse alt sınırı 18 bırakın; estetik işlemde 18'in altına inmeyin.</li>
+<li><strong>Advantage+ kitle:</strong> Açık bırakın ve “cilt bakımı” gibi bir ilgi alanını kitle önerisi olarak ekleyin.</li>
+<li><strong>Hariç tutma:</strong> Son 30 günde randevu alan müşterilerinizden oluşan özel hedef kitleyi hariç tutun.</li>
+<li><strong>Sıcak kitleler için ayrı reklam seti:</strong> Müşteri listeniz yeterince büyükse ondan bir [[post:benzer-kitle|benzer hedef kitle (lookalike) oluşturup]] ayrı bir reklam setinde test edin.</li>
+</ol>
 <h2>Meta güzellik ve estetik reklamlarında nelere izin vermiyor?</h2>
 <p>Meta'nın reklam standartlarına göre estetik cerrahi ve estetik işlemleri, kilo verme ürün ve hizmetlerini ve takviyeleri tanıtan reklamlar yalnızca 18 yaş ve üzerindeki kişilere hedeflenebilir (<a href="https://transparency.meta.com/policies/ad-standards/content-specific-restrictions/cosmetic-procedures-and-wellness" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Reklam kurarken yaş alt sınırını 18'in altına bırakırsanız reklam reddedilebilir.</p>
 <p>İkinci önemli kural görsellerle ilgili. Meta, sağlık ve görünümle ilgili ürünlerin reklamlarının kişide olumsuz bir öz algı yaratmaya çalışmamasını istiyor. Politika sayfasında uygun olmayan örnekler arasında kilo verme öncesi ve sonrası görselleri, cilt beyazlatma görselleri, kırışıklığa yakından odaklanan görseller ve yakın çekim karın kası fotoğrafı yer alıyor (<a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/personal-health-and-appearance" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Aynı sayfaya göre makyaj ürünleri, saç kaynağı gibi kalıcı olmayan güzellik ürünleri bu politikanın kapsamında değil.</p>
@@ -1720,13 +1742,15 @@ POSTS = [
       ("Estetik işlem reklamı 18 yaş altına gösterilebilir mi?", "Hayır. Meta'nın reklam standartlarına göre estetik işlem ve kilo verme ürün ya da hizmetlerini tanıtan reklamlar yalnızca 18 yaş ve üzerindeki kişilere hedeflenebilir."),
       ("Güzellik salonu reklamında konum ne kadar geniş olmalı?", "Müşterilerin çoğu salona yakın yaşayan ya da çalışan kişilerdir. Meta'da adres çevresine 1 ile 80 kilometre arasında yarıçap verilebiliyor; şehir içindeki bir salon için birkaç kilometreyle başlamanızı öneriyoruz."),
       ("Kuaför ve tırnak salonu reklamları da aynı şekilde mi kurulur?", "Kurulum adımları aynıdır: mesaj hedefi, salon çevresine dar bir konum ve her reklamda tek hizmet. Değişen, reklamda gösterdiğiniz içeriktir; kuaförde ekip ve işlem videosu, tırnakta tasarımları gösteren carousel, cilt bakımında uygulamanın adımları daha açıklayıcı olur."),
+      ("Güzellik salonu reklamında Advantage+ kitle açık mı kalmalı?", "Çoğu salon için evet. Meta'nın dokümanına göre Advantage+ kitle açıkken konum, minimum yaş, dil ve hariç tutulan özel hedef kitleler kesin sınır olarak korunur; salon çevresindeki yarıçapınız ve 18 yaş alt sınırı değişmez. Belirli bir yaş aralığıyla sınırlamanız gerekiyorsa kapatmanız gerekir, çünkü açıkken maksimum yaş 65'e sabitlenir."),
+      ("Güzellik salonu reklamları yalnızca kadınlara mı gösterilmeli?", "Advantage+ kitle açıkken cinsiyet seçimi kesin bir sınır değildir. Hizmetiniz kime yönelikse bunu görselde ve metinde açıkça söylemek, doğru kişileri çekmenin daha güvenilir yoludur."),
       ("Güzellik salonu reklamında kimleri yeniden hedeflemeliyim?", "İnstagram hesabınızla etkileşime girenler, mesaj atıp randevu almayanlar ve sitenizi ziyaret edenler en sıcak kitlelerdir. Bu kişilere boş saatleri ya da yeni dönem fiyatını hatırlatan ayrı bir reklam açabilirsiniz."),
     ],
   },
   "en": {
     "slug": "beauty-salon-facebook-ads",
     "title": "Facebook ads for beauty salons: a step-by-step Meta guide",
-    "desc": "Facebook ads for beauty salons, hair salons and spas: the right objective, radius targeting, ad ideas by service, Meta's 18+ rule and before-and-after images.",
+    "desc": "Facebook ads for beauty salons, hair salons and spas: the right objective, who to target with Advantage+ audience, ad ideas by service and Meta's 18+ rule.",
     "answer": "Set up beauty salon ads in Meta Ads Manager with a messages objective, keep the location to a few kilometres around your salon and show one service with its price in each ad. Target cosmetic procedure and weight loss ads to people 18 and over, and avoid images that compare before and after or focus on flaws, because Meta can reject them.",
     "body": """
 <p>For beauty salons, skin clinics and wellness studios, most clients live or work nearby. Yet many salons start advertising by boosting an Instagram post to the whole city: likes come in, bookings don't. Here's how we set up Facebook ads for beauty salons (and Instagram ads too), which ad ideas we use for hair, nails, skin care and spa services, the ad policies salons most often run into, and the rules that apply when you advertise in Turkey.</p>
@@ -1763,6 +1787,28 @@ POSTS = [
 </table>
 <p>If you promote several services or packages, the carousel format helps: each card shows its own image or video. Meta's documentation says a carousel needs at least two cards for most objectives (<a href="https://developers.facebook.com/documentation/ads-commerce/instagram/ads-api/guides/carousel-ads" target="_blank" rel="noopener">Meta for Developers</a>). Still, give each card one service; listing five treatments on one card breaks the one-service rule.</p>
 <p>One of the most efficient audiences for a salon is people who already know you: those who engaged with your Instagram account, messaged without booking, or visited your price page. A separate ad reminding them of open slots or new prices usually means a shorter decision than a cold audience. We cover the setup in [[post:yeniden-hedefleme|how to set up retargeting on Meta]].</p>
+<h2>Who should Facebook ads for beauty salons target?</h2>
+<p>We think about targeting for beauty salon ads in three layers: location around the salon, the age floor, and Meta's automatic audience expansion (Advantage+ audience). Meta's documentation says that with Advantage+ audience on, location, minimum age, language and custom audience exclusions stay as non-negotiable constraints, and the system only expands the audience within them (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/reference/targeting-expansion/advantage-audience" target="_blank" rel="noopener">Meta for Developers</a>). So the radius around your salon and an 18+ age floor are kept, while other choices such as interests or gender don't work as hard limits.</p>
+<p>The same documentation says that with Advantage+ audience on, the maximum age is fixed at 65 and the minimum age can only be set between 18 and 25 (<a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/reference/targeting-expansion/advantage-audience" target="_blank" rel="noopener">Meta for Developers</a>). If you truly must limit a service to a narrow age range, you'd need to turn Advantage+ audience off and use the original audience options; most salons don't need to.</p>
+<table>
+<thead><tr><th>Setting</th><th>What we suggest</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Location</td><td>A radius of a few kilometres around the salon address</td><td>Kept as a hard limit even with Advantage+ audience on</td></tr>
+<tr><td>Age</td><td>18+ for cosmetic procedures and weight loss; broad for other services</td><td>Meta's 18+ rule; with Advantage+ on, the minimum age can be 18–25</td></tr>
+<tr><td>Gender</td><td>Say who the service is for in the image and copy</td><td>With Advantage+ on, gender isn't a hard limit; the ad itself attracts the right people</td></tr>
+<tr><td>Interests</td><td>Add a few interests such as beauty, skin care or hair care as suggestions</td><td>Tells Meta who you're looking for; stacking layers on a small local audience shrinks reach for no reason</td></tr>
+<tr><td>Exclusions</td><td>Recent clients who already booked (a custom audience)</td><td>Stops budget going to people who are already coming in</td></tr>
+</tbody>
+</table>
+<p>Check old saved audiences too. MediaPost reported that Meta combined some detailed targeting options and said ad sets using unavailable options would stop delivering from 15 January 2026 (<a href="https://www.mediapost.com/publications/article/408262/meta-further-consolidates-ad-targeting-options" target="_blank" rel="noopener">MediaPost</a>). An ad built on a saved audience nobody has touched in months may not deliver for that reason.</p>
+<h3>Example: audience settings for a facial ad</h3>
+<ol>
+<li><strong>Location:</strong> drop a pin on the salon address and set a radius of a few kilometres.</li>
+<li><strong>Age:</strong> keep the floor at 18 if the service isn't a cosmetic procedure; never go below 18 for cosmetic procedures.</li>
+<li><strong>Advantage+ audience:</strong> leave it on and add an interest such as “skin care” as an audience suggestion.</li>
+<li><strong>Exclusions:</strong> exclude a custom audience of clients who booked in the last 30 days.</li>
+<li><strong>A separate ad set for warm audiences:</strong> if your client list is big enough, [[post:benzer-kitle|build a lookalike audience from it]] and test it in its own ad set.</li>
+</ol>
 <h2>What doesn't Meta allow in beauty and cosmetic ads?</h2>
 <p>Under Meta's Advertising Standards, ads for cosmetic surgery and procedures, weight loss products and services, and supplements must be targeted to people 18 or older (<a href="https://transparency.meta.com/policies/ad-standards/content-specific-restrictions/cosmetic-procedures-and-wellness" target="_blank" rel="noopener">Meta Advertising Standards</a>). Leave the minimum age below 18 and the ad can be rejected.</p>
 <p>The second rule is about images. Meta says ads for health or appearance-related products must not imply or try to generate negative self-perception. Its non-compliant examples include before-and-after weight loss images, skin lightening, close-ups of wrinkles and a zoomed-in shot of abs (<a href="https://transparency.meta.com/policies/ad-standards/objectionable-content/personal-health-and-appearance" target="_blank" rel="noopener">Meta Advertising Standards</a>). The same page says cosmetics and non-permanent beauty products such as hair extensions are outside this policy's scope.</p>
@@ -1801,6 +1847,8 @@ POSTS = [
       ("Can cosmetic procedure ads be shown to people under 18?", "No. Meta's Advertising Standards say ads for cosmetic procedures and weight loss products or services must be targeted to people 18 or older."),
       ("How wide should the location be for a salon ad?", "Most clients live or work near the salon. Meta allows a radius of 1 to 80 kilometres around an address; for a city salon we suggest starting with a few kilometres."),
       ("Do hair salon and nail salon Facebook ads work the same way?", "The setup is the same: a messages objective, a tight radius around the salon and one service per ad. What changes is the content; a team and process video suits a hair salon, a carousel of designs suits nails, and the treatment steps suit skin care."),
+      ("Should Advantage+ audience stay on for beauty salon ads?", "For most salons, yes. Meta's documentation says location, minimum age, language and custom audience exclusions stay as hard limits with Advantage+ audience on, so your radius and 18+ floor don't change. Turn it off only if you must limit a narrow age range, because the maximum age is fixed at 65 while it's on."),
+      ("Should Facebook ads for beauty salons only target women?", "With Advantage+ audience on, gender isn't a hard limit. Saying clearly in the image and copy who the service is for is a more reliable way to attract the right people."),
       ("Who should a beauty salon retarget on Facebook and Instagram?", "People who engaged with your Instagram account, messaged without booking, or visited your website are your warmest audiences. A separate ad reminding them of open slots or new prices is a good place to start."),
     ],
   },

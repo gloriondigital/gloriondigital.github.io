@@ -191,14 +191,14 @@ const POSTS = [
   "tr": {
    "url": "/blog/guzellik-salonu-reklami-nasil-yapilir/",
    "title": "Güzellik salonu reklamları: Meta'da adım adım rehber",
-   "excerpt": "Güzellik salonu reklamları nasıl yapılır? Meta'da kampanya hedefi, salon çevresine konum, hizmete göre reklam fikirleri, 18 yaş kuralı ve indirim reklamları.",
+   "excerpt": "Güzellik salonu reklamları nasıl yapılır? Meta'da kampanya hedefi, hedef kitle ve Advantage+ ayarı, hizmete göre reklam fikirleri ve 18 yaş kuralı.",
    "tag": "Güzellik & Wellness",
    "date": "4 Aralık 2026"
   },
   "en": {
    "url": "/en/blog/beauty-salon-facebook-ads/",
    "title": "Facebook ads for beauty salons: a step-by-step Meta guide",
-   "excerpt": "Facebook ads for beauty salons, hair salons and spas: the right objective, radius targeting, ad ideas by service, Meta's 18+ rule and before-and-after images.",
+   "excerpt": "Facebook ads for beauty salons, hair salons and spas: the right objective, who to target with Advantage+ audience, ad ideas by service and Meta's 18+ rule.",
    "tag": "Beauty & Wellness",
    "date": "December 4, 2026"
   },
