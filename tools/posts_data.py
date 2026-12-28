@@ -1155,14 +1155,14 @@ POSTS = [
 {
   "key": "reddedildi",
   "date": "2026-12-07",
-  "updated": "2026-12-14",
+  "updated": "2026-12-28",
   "minutes": 7,
   "cat": ("Meta Reklamları", "Meta Ads"),
   "related": ["gosterilmiyor", "guzellik", "magaza"],
   "tr": {
     "slug": "meta-reklam-reddedildi",
     "title": "Meta reklamınız reddedildi mi? Sebepler ve ne yapmalı",
-    "desc": "Facebook ve İnstagram reklamınız neden reddedildi? Ret gerekçesini nerede görürsünüz, reklamı nasıl düzeltirsiniz, ne zaman yeniden inceleme istemelisiniz?",
+    "desc": "Facebook ve İnstagram reklamınız neden reddedildi, neden sürekli reddediliyor? Ret gerekçesini bulun, reklamı düzeltin, gerekirse yeniden inceleme isteyin.",
     "answer": "Meta reklamınız reddedildiyse önce Reklam Yöneticisi'nde reklamın yanındaki ve Hesap Kalitesi ekranındaki ret gerekçesini okuyun. Gerekçe haklıysa görseli, metni, hedeflemeyi ya da açılış sayfasını politikaya uygun hâle getirip reklamı düzenleyin; kararın hatalı olduğunu düşünüyorsanız aynı ekrandan yeniden inceleme isteyin. Reklam sebepsiz yere reddedilmiş gibi görünüyorsa sorun çoğu zaman gözden kaçan bir yerdedir: görselin üzerindeki yazı, açılış sayfası ya da hedefleme. Reddedilen reklamı aynen kopyalayıp yeniden yayınlamaya çalışmayın.",
     "body": """
 <p>“Reklamınız reddedildi” bildirimi, özellikle kampanyayı tam açmak üzereyken geldiğinde moral bozar. Çoğu zaman sebep, metindeki tek bir cümle, görseldeki bir detay ya da açılış sayfasındaki bir eksikliktir ve düzeltilebilir. Bu yazıda ret gerekçesini nasıl okuduğumuzu, en sık karşılaştığımız ret sebeplerini ve yeniden inceleme isteğini ne zaman gönderdiğimizi anlatıyoruz. Reklamınız reddedilmemiş ama yine de gösterim almıyorsa [[post:gosterilmiyor|reklamın aktif ama gösterilmemesinin 7 sebebine]] bakın.</p>
@@ -1214,21 +1214,34 @@ POSTS = [
 <p>Gerekçe makulse, yani metinde gerçekten kişiye yönelik bir soru ya da görselde öncesi ve sonrası karşılaştırması varsa, düzenlemek daha hızlıdır. Reklamın politikaya uyduğunu ve sistemin hata yaptığını düşünüyorsanız yeniden inceleme isteyin. Reddedilen reklamı küçük değişikliklerle defalarca yeniden yüklemek ise iyi bir fikir değildir; Meta'nın reklam standartları inceleme sistemini atlatmaya çalışan davranışları ayrıca yasaklar ve tekrarlayan ihlaller hesap düzeyinde kısıtlamaya yol açabilir. Bu noktaya geldiyseniz [[post:hesap-kisitlandi|Meta reklam hesabı kısıtlandığında itiraz adımlarına]] bakın.</p>
 <h2>Öne Çıkar ile verilen reklam da reddedilir mi?</h2>
 <p>Evet. Öne Çıkar ile verilen reklamlar da aynı incelemeden geçer. Fark şudur: Reklam Yöneticisi'nde gerekçeyi, Hesap Kalitesi'ni ve reklamın tüm parçalarını daha rahat görür ve düzenlersiniz. İki araç arasındaki farkı [[post:one-cikar|Öne Çıkar mı, Reklam Yöneticisi mi karşılaştırmamızda]] anlattık.</p>
-<h2>Reklam reddi tekrar ediyorsa ne yapmalısınız?</h2>
-<p>Aynı tür ret sürekli tekrar ediyorsa sorun tek bir reklamda değil, sektörünüze uygun olmayan bir dil ya da açılış sayfasında olabilir. Reklam metinlerinizi ve hesabınızı birlikte gözden geçirmek isterseniz [[services|Meta reklam yönetimi hizmetimizi]] inceleyebilirsiniz. Politikaları kendi hesabınızda, gerçek reklamlarınız üzerinden öğrenmek isterseniz bunu [[training|canlı Meta reklam eğitimimizde]] eğitmenle birlikte yapıyoruz.</p>
+<h2>Reklamlarım neden sürekli reddediliyor?</h2>
+<p>Reklamlarınız sürekli reddediliyorsa sorun genellikle tek bir reklamda değil, bütün reklamlarınızda ortak olan bir parçadadır. Meta'nın inceleme sistemi büyük ölçüde otomasyonla çalışır; görsel, video, metin ve hedeflemenin yanında reklamın yönlendirdiği açılış sayfasına da bakar (<a href="https://www.facebook.com/business/ads/review-policy-guidelines" target="_blank" rel="noopener">Meta for Business: Reklam inceleme politikası</a>). Her reklamda aynı açılış sayfasını, aynı kalıp cümleyi ya da aynı görsel stilini kullanıyorsanız yeni açtığınız reklam da aynı sebeple takılır. Tekrarlayan retlerde biz şu sırayla ilerliyoruz:</p>
+<ol>
+<li><strong>Ret gerekçelerini yan yana koyun.</strong> Son reddedilen reklamların hangi politikaya takıldığını bir listeye yazın. Hep aynı politika çıkıyorsa sorun, reklamların ortak parçasındadır.</li>
+<li><strong>Ortak açılış sayfasını kontrol edin.</strong> Bütün reklamlar aynı sayfaya gidiyorsa sorun sayfada olabilir: politikaya aykırı bir ürün, doğrulanamayan bir iddia ya da çalışmayan bir bölüm.</li>
+<li><strong>Kalıp ifadeleri değiştirin.</strong> Her reklamda tekrar eden “Siz de bu sorunu mu yaşıyorsunuz?” gibi bir soru ya da “garantili” gibi bir kelime, her reklamın aynı sebeple reddedilmesine yol açabilir.</li>
+<li><strong>Sektör ve kitle ayarlarını kontrol edin.</strong> Yaş sınırı ya da özel reklam kategorisi gerektiren bir sektördeyseniz eksik ayar, kopyaladığınız her yeni reklam setine taşınır.</li>
+<li><strong>Hesap Kalitesi ekranına bakın.</strong> Meta, hatalı reddedildiğini düşündüğünüz reklamlar ve kısıtlanan hesaplar için Hesap Kalitesi'nden inceleme istenebileceğini belirtiyor (<a href="https://transparency.meta.com/policies/ad-standards/understanding-our-advertising-standards" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Sorun tek tek reklamlarda değil hesabın kendisindeyse önce onu çözün.</li>
+<li><strong>Düzeltmeden yeniden yüklemeyin.</strong> Sorunlu parçayı bulmadan aynı reklamı küçük değişikliklerle tekrar tekrar göndermek, ret sayısını artırmaktan başka bir işe yaramaz.</li>
+</ol>
+<p>Bu sıralama önemli, çünkü Meta politikaları ağır ya da tekrar tekrar ihlal etmeyi ve inceleme sürecinden kaçmaya çalışmayı, bir işletmenin reklam vermesini kısıtlayabileceği sebepler arasında sayıyor (<a href="https://www.facebook.com/business/ads/review-policy-guidelines" target="_blank" rel="noopener">Meta for Business</a>). Yani tekrarlayan retler zamanla tek bir reklamı değil, reklam hesabınızı da etkileyebilir.</p>
+<h2>Reklamlarınızı birlikte gözden geçirelim mi?</h2>
+<p>Ortak sorunu bulmak bazen dışarıdan bir gözle daha kolaydır. Reklam metinlerinizi ve hesabınızı birlikte gözden geçirmek isterseniz [[services|Meta reklam yönetimi hizmetimizi]] inceleyebilirsiniz. Politikaları kendi hesabınızda, gerçek reklamlarınız üzerinden öğrenmek isterseniz bunu [[training|canlı Meta reklam eğitimimizde]] eğitmenle birlikte yapıyoruz.</p>
 """,
     "faq": [
       ("Meta reklamım neden reddedildi?", "En sık sebepler metnin kişisel bir özelliği ima etmesi, sağlık ve görünümle ilgili öncesi ve sonrası görseller, sektöre özel yaş kısıtlamalarına uyulmaması, çalışmayan ya da reklamla ilgisiz açılış sayfası ve abartılı vaatlerdir. Kesin gerekçe reklamın yanında ve Hesap Kalitesi ekranında yazar."),
       ("Reddedilen Facebook reklamı için nasıl itiraz edilir?", "Hesap Kalitesi ekranında reddedilen reklamı bulup yeniden inceleme isteyebilirsiniz. Bunu, reklamın politikaya uyduğundan ve kararın hatalı olduğundan eminseniz yapın; gerekçe haklıysa reklamı düzenlemek daha hızlıdır."),
       ("Reddedilen reklamı düzenlersem tekrar incelenir mi?", "Evet. Görsel, metin, hedefleme ya da link gibi bir değişiklik kaydedildiğinde reklam yeniden incelemeye girer. İnceleme sürerken reklamı tekrar tekrar düzenlemeyin."),
       ("Reklamım sebepsiz yere reddedildi, ne yapmalıyım?", "Önce görselin üzerindeki yazıyı, başlık ve açıklama alanlarını, açılış sayfasını ve hedeflemeyi ret gerekçesindeki politikaya göre tek tek kontrol edin; sorun çoğu zaman bu gözden kaçan parçalardadır. Hepsi politikaya uygunsa reklamı değiştirmeden yeniden inceleme isteyin."),
+      ("Reklamlarım neden sürekli reddediliyor?", "Tekrarlayan retlerde sebep çoğu zaman bütün reklamlarda ortak olan bir parçadır: aynı açılış sayfası, aynı kalıp ifade, aynı görsel stili ya da sektöre özel bir hedefleme kuralı. Ret gerekçelerini yan yana koyup ortak parçayı bulun ve onu düzeltin."),
+      ("Meta reklam incelemesi ne kadar sürer?", "Meta'ya göre reklam incelemesi genellikle 24 saat içinde tamamlanır. Reklam yayındayken de yeniden incelenebilir; hedefleme, görsel, metin ya da link gibi bir değişiklik yeni bir incelemeyi başlatabilir."),
       ("Reklam reddi hesabımı etkiler mi?", "Tek bir ret genellikle yalnızca o reklamı etkiler. Ancak politika ihlalleri tekrar ettiğinde Meta hesap düzeyinde kısıtlama uygulayabilir; bu yüzden reddedilen reklamı aynen kopyalayıp yeniden yüklemek yerine sorunu düzeltin."),
     ],
   },
   "en": {
     "slug": "facebook-ad-rejected",
     "title": "Facebook ad rejected for no reason? Causes and fixes",
-    "desc": "Facebook ad rejected for no reason? Find the real cause in Ads Manager, troubleshoot copy, image, targeting and landing page, and know when to request a review.",
+    "desc": "Facebook ad rejected for no reason, or ads keep getting rejected? Find the cause, fix copy, image, targeting or landing page, and know when to ask for review.",
     "answer": "If your Meta ad was rejected, first read the reason shown next to the ad in Ads Manager and in Account Quality. If the reason is fair, bring the image, copy, targeting or landing page in line with the policy and edit the ad; if you believe the decision is wrong, request another review from the same screen. When an ad seems rejected for no reason, the cause is usually a part you overlooked: text on the image, the landing page or the targeting. Don't duplicate the rejected ad and try again unchanged.",
     "body": """
 <p>An “Ad rejected” notification is frustrating, especially right before a launch. Most of the time the cause is one line of copy, one detail in the image or a gap on the landing page, and it can be fixed. Here's how we read a rejection, the reasons we see most often and when we request another review. If your ad wasn't rejected but still isn't getting impressions, see [[post:gosterilmiyor|7 reasons an active Meta ad isn't delivering]].</p>
@@ -1280,14 +1293,27 @@ POSTS = [
 <p>If the reason makes sense, for example the copy really does address a personal attribute or the image is a before-and-after, editing is faster. If you believe the ad complies and the system got it wrong, request another review. Re-uploading a rejected ad over and over with small tweaks is a bad idea: Meta's standards separately prohibit trying to get around its review systems, and repeated violations can lead to account-level restrictions. If it has already come to that, see [[post:hesap-kisitlandi|what to do when your Facebook ad account is restricted]].</p>
 <h2>Can boosted posts be rejected too?</h2>
 <p>Yes. Boosted posts go through the same review. The difference is that Ads Manager makes it easier to see the reason, check Account Quality and edit every part of the ad. We compare the two in [[post:one-cikar|Boost post vs Ads Manager]].</p>
-<h2>What if your ads keep getting rejected?</h2>
-<p>If the same kind of rejection keeps coming back, the issue is probably not one ad but the language you use for your industry or your landing page. If you'd like us to review your ad copy and account with you, see our [[services|Meta ads management service]]. If you'd rather learn the policies on your own account with your real ads, we do that together in our [[training|live Meta ads training]].</p>
+<h2>Why do my Facebook ads keep getting rejected?</h2>
+<p>If your ads keep getting rejected, the problem is usually not one ad but something all of them share. Meta's review relies mainly on automation and looks at images, video, text and targeting, as well as the ad's destination, such as a landing page (<a href="https://www.facebook.com/business/ads/review-policy-guidelines" target="_blank" rel="noopener">Meta for Business: ad review policy</a>). If every ad uses the same landing page, the same stock phrase or the same visual style, each new ad will trip over the same thing. When rejections repeat, this is the order we work in:</p>
+<ol>
+<li><strong>Put the rejection reasons side by side.</strong> List which policy each recent rejected ad hit. If it's the same policy every time, look for the part those ads have in common.</li>
+<li><strong>Check the shared landing page.</strong> If all your ads point to one page, the issue may be on that page: a restricted product, a claim you can't back up or a section that doesn't work.</li>
+<li><strong>Replace recurring phrases.</strong> A question like “Are you struggling with this too?” or a word like “guaranteed” that appears in every ad can get every ad rejected for the same reason.</li>
+<li><strong>Check industry and audience settings.</strong> If your industry needs a minimum age or a special ad category, a missing setting is copied into every new ad set you duplicate.</li>
+<li><strong>Look at Account Quality.</strong> Meta says you can request a review in Account Quality if you think an ad was mistakenly rejected or your account was mistakenly restricted (<a href="https://transparency.meta.com/policies/ad-standards/understanding-our-advertising-standards" target="_blank" rel="noopener">Meta Advertising Standards</a>). If the restriction is on the account rather than individual ads, solve that first.</li>
+<li><strong>Don't re-upload without a fix.</strong> Sending the same ad again and again with small tweaks, before you've found the problem, only adds to your rejection count.</li>
+</ol>
+<p>This matters because Meta lists severe or repeated policy violations, and attempts to evade its review process, among the reasons it may restrict a business from advertising (<a href="https://www.facebook.com/business/ads/review-policy-guidelines" target="_blank" rel="noopener">Meta for Business</a>). Over time, repeated rejections can affect your ad account, not just a single ad.</p>
+<h2>Want us to review your ads with you?</h2>
+<p>A shared problem is often easier to spot with a second pair of eyes. If you'd like us to review your ad copy and account with you, see our [[services|Meta ads management service]]. If you'd rather learn the policies on your own account with your real ads, we do that together in our [[training|live Meta ads training]].</p>
 """,
     "faq": [
       ("Why was my Meta ad rejected?", "The most common reasons are copy that implies a personal attribute, before-and-after images for health or appearance, ignoring industry age restrictions, a broken or unrelated landing page and exaggerated claims. The exact reason is shown next to the ad and in Account Quality."),
       ("How do I appeal a rejected Facebook ad?", "Find the rejected ad in Account Quality and request another review. Do this when you're confident the ad complies and the decision was wrong; if the reason is fair, editing the ad is faster."),
       ("If I edit a rejected ad, is it reviewed again?", "Yes. Saving a change to the image, copy, targeting or link sends the ad back into review. Avoid editing it repeatedly while it's in review."),
       ("Why was my Facebook ad rejected for no reason?", "Usually the reason is in a part that's easy to miss: text on the image, the headline or description fields, the landing page or the targeting. Check each against the policy named in the rejection; if everything complies, request another review without changing the ad."),
+      ("Why do my Facebook ads keep getting rejected?", "When rejections repeat, the cause is usually something all your ads share: the same landing page, the same phrase, the same visual style or an industry targeting rule. Put the rejection reasons side by side, find the common part and fix it."),
+      ("How long does Meta ad review take?", "According to Meta, ad review is typically completed within 24 hours. Ads can also be reviewed again while they're live, and changes to targeting, images, text or links can trigger a new review."),
       ("Can an ad rejection affect my account?", "A single rejection usually affects only that ad. But Meta can restrict an account when policy violations repeat, so fix the problem instead of re-uploading the same ad."),
     ],
   },
@@ -2644,8 +2670,8 @@ POSTS = [
   },
   "en": {
     "slug": "ad-gets-impressions-but-no-messages",
-    "title": "Facebook ad gets impressions but no messages? 8 fixes",
-    "desc": "Facebook ad gets impressions but no messages or clicks? Check 8 causes in order: objective, audience, placements, offer, creative, message button, reply speed.",
+    "title": "Facebook ads: impressions but no clicks or messages? 8 fixes",
+    "desc": "Lots of impressions but no clicks or messages on your Facebook ad? See where people drop off and check 8 causes: objective, audience, placements, offer, more.",
     "answer": "If your Meta ad gets lots of impressions but no messages, the problem is usually the setup, not the budget. Check the campaign objective first (Messages or Leads, not Awareness), then the audience and placements, then whether the offer is clear and the visual and copy match. Finally make sure the message button actually reaches you and that you reply quickly.",
     "body": """
 <p>You see thousands of impressions in Ads Manager, yet the phone stays quiet and your DMs are empty. We see this in almost every new account. The good news: the problem is usually not the budget, but one link in your [[services|Meta ads]] setup. Below are the 8 places we check, in the order we check them.</p>

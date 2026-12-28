@@ -140,14 +140,14 @@ const POSTS = [
   "tr": {
    "url": "/blog/meta-reklam-reddedildi/",
    "title": "Meta reklamınız reddedildi mi? Sebepler ve ne yapmalı",
-   "excerpt": "Facebook ve İnstagram reklamınız neden reddedildi? Ret gerekçesini nerede görürsünüz, reklamı nasıl düzeltirsiniz, ne zaman yeniden inceleme istemelisiniz?",
+   "excerpt": "Facebook ve İnstagram reklamınız neden reddedildi, neden sürekli reddediliyor? Ret gerekçesini bulun, reklamı düzeltin, gerekirse yeniden inceleme isteyin.",
    "tag": "Meta Reklamları",
    "date": "7 Aralık 2026"
   },
   "en": {
    "url": "/en/blog/facebook-ad-rejected/",
    "title": "Facebook ad rejected for no reason? Causes and fixes",
-   "excerpt": "Facebook ad rejected for no reason? Find the real cause in Ads Manager, troubleshoot copy, image, targeting and landing page, and know when to request a review.",
+   "excerpt": "Facebook ad rejected for no reason, or ads keep getting rejected? Find the cause, fix copy, image, targeting or landing page, and know when to ask for review.",
    "tag": "Meta Ads",
    "date": "December 7, 2026"
   },
@@ -299,8 +299,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/ad-gets-impressions-but-no-messages/",
-   "title": "Facebook ad gets impressions but no messages? 8 fixes",
-   "excerpt": "Facebook ad gets impressions but no messages or clicks? Check 8 causes in order: objective, audience, placements, offer, creative, message button, reply speed.",
+   "title": "Facebook ads: impressions but no clicks or messages? 8 fixes",
+   "excerpt": "Lots of impressions but no clicks or messages on your Facebook ad? See where people drop off and check 8 causes: objective, audience, placements, offer, more.",
    "tag": "Meta Ads",
    "date": "October 28, 2026"
   },
