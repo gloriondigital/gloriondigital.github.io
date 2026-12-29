@@ -2366,19 +2366,37 @@ POSTS = [
 {
   "key": "gosterilmiyor",
   "date": "2026-11-28",
-  "updated": "2026-12-11",
-  "minutes": 6,
+  "updated": "2026-12-29",
+  "minutes": 8,
   "cat": ("Meta Reklamları", "Meta Ads"),
   "related": ["mesaj-gelmiyor", "reddedildi", "one-cikar"],
   "tr": {
     "slug": "reklam-aktif-ama-gosterilmiyor",
-    "title": "Reklamınız canlı ama gösterilmiyor mu? 7 sebep ve çözüm",
-    "desc": "Meta reklamınız aktif görünüyor ama gösterim almıyor mu? İnceleme, ret, ödeme, düşük bütçe, dar kitle, teklif sınırı ve takvim için adım adım kontrol listesi.",
+    "title": "Reklamınız aktif ama gösterilmiyor mu? 7 sebep ve çözüm",
+    "desc": "Reklamınız aktif ama gösterilmiyor mu? Teslim edilmiyor, Hazırlanıyor ve İncelemede ne demek; ödeme, bütçe, kitle, teklif ve takvim için 7 adımlı kontrol.",
     "answer": "Reklam Yöneticisi'nde reklamınız aktif görünüyor ama gösterim almıyorsa önce Teslimat sütununa bakın: reklam incelemede, reddedilmiş ya da kısıtlanmış olabilir. Sorun yoksa sırasıyla ödeme yöntemini, bütçenin yeterliliğini, kitlenin çok dar olup olmadığını, teklif sınırını ve kampanya, reklam seti, reklam düzeylerinin takvimini kontrol edin.",
     "body": """
 <p>“Reklamı açtım, durumu aktif yazıyor ama bir gündür tek gösterim yok.” Bu mesajı haftada birkaç kez alıyoruz. Gösterim alıp mesaj getirmeyen reklam ayrı bir sorundur; onu [[post:mesaj-gelmiyor|reklam gösterim alıyor ama mesaj gelmiyorsa bakılacak 5 sebep]] yazımızda anlattık. Bu yazı bir adım öncesiyle, yani reklamın hiç ya da neredeyse hiç gösterilmemesiyle ilgili.</p>
 <h2>Reklamın gerçekten yayında olup olmadığını nasıl anlarsınız?</h2>
 <p>Reklam Yöneticisi'nde kampanya, reklam seti ve reklam ayrı ayrı açılıp kapatılabilir. Bir reklamın yayına girmesi için üç düzeyin de açık olması gerekir. Ardından her düzeyde <strong>Teslimat</strong> sütununa bakın: “İncelemede”, “Reddedildi”, “Öğrenme sınırlı” ya da “Bütçe çok düşük” gibi ifadeler sorunun nerede olduğunu çoğu zaman doğrudan söyler. Meta, yavaşlayan ya da duran kampanyalar için ayrı bir sorun giderme rehberi yayımlıyor (<a href="https://www.facebook.com/business/help/388669258876309" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>).</p>
+<h2>Teslimat durumları ne anlama gelir?</h2>
+<p>Bir şeyi değiştirmeden önce Teslimat sütununda tam olarak ne yazdığını okuyun. Her durum farklı bir çözüme işaret eder:</p>
+<table>
+<thead><tr><th>Durum</th><th>Anlamı</th><th>Ne yapmalı?</th></tr></thead>
+<tbody>
+<tr><td>Aktif</td><td>Reklam onaylı ve açık</td><td>Gösterim yoksa aşağıdaki 7 sebebe bakın</td></tr>
+<tr><td>İncelemede</td><td>Meta reklamı politikalara göre kontrol ediyor</td><td>Bekleyin, reklamı düzenlemeyin</td></tr>
+<tr><td>Hazırlanıyor (Preparing)</td><td>İnceleme geçti, sistem reklamı uygun teklif ve kitleyle eşleştiriyor</td><td>Yayının ilk saatlerinde normaldir; uzun sürerse bütçe, kitle ve teklif sınırına bakın</td></tr>
+<tr><td>Planlandı</td><td>Reklam onaylı ama başlangıç tarihi ileride</td><td>Tarihleri kontrol edin</td></tr>
+<tr><td>İşleniyor</td><td>Meta yaptığınız değişikliği uyguluyor</td><td>Birkaç dakika ile birkaç saat bekleyin</td></tr>
+<tr><td>Teslim edilmiyor (Not delivering)</td><td>Bir şey reklamın gösterilmesini engelliyor</td><td>Durumun üzerine gelip gerekçeyi okuyun</td></tr>
+<tr><td>Reddedildi</td><td>Reklam, reklam standartlarına uymuyor</td><td>Gerekçeyi düzeltin ya da inceleme isteyin</td></tr>
+<tr><td>Öğrenme sınırlı</td><td>Reklam yayında ama yeterli sonuç yok</td><td>Setleri birleştirin, kitleyi genişletin</td></tr>
+</tbody>
+</table>
+<p>Durum açıklamalarını Meta'nın yardım içeriklerini aktaran <a href="https://bir.ch/blog/meta-ad-status" target="_blank" rel="noopener">Birch</a> rehberinden ve “Hazırlanıyor” için <a href="https://www.jonloomer.com/qvt/what-the-preparing-status-means/" target="_blank" rel="noopener">Jon Loomer</a> yazısından derledik. Meta İşletme Yardım Merkezi'nin tanımına göre “Hazırlanıyor” durumundaki bir reklam incelemeyi geçmiştir ve teslimat sistemi onu doğru teklif ve kitleyle eşleştirmektedir; reklam ilk gösterimini aldığında öğrenme aşamasına girer ya da aktif olur (<a href="https://www.jonloomer.com/qvt/what-the-preparing-status-means/" target="_blank" rel="noopener">Jon Loomer</a>). Bu durumun ne kadar süreceğine dair Meta'nın verdiği sabit bir süre yok; bazı reklamverenlerin birkaç saat bu durumda kaldığı belirtiliyor.</p>
+<h3>“Teslim edilmiyor” yazıyor ama altında aktif reklam seti yoksa?</h3>
+<p>Kampanya düzeyinde “Teslim edilmiyor” görüyor ve gerekçe olarak aktif reklam seti ya da reklam olmadığını okuyorsanız sorun kampanyada değil, altındaki düzeylerdedir: reklam setleri ya da reklamlar kapalı, silinmiş, reddedilmiş, incelemede ya da bitiş tarihi geçmiş olabilir. Kampanyayı açıp kapatmak yerine reklam seti ve reklam sekmelerine geçip her birinin durumunu tek tek kontrol edin.</p>
 <h2>Reklam neden gösterilmiyor? En sık 7 sebep</h2>
 <table>
 <thead><tr><th>Sebep</th><th>Nerede görürsünüz?</th><th>Ne yapmalı?</th></tr></thead>
@@ -2417,7 +2435,7 @@ POSTS = [
 <li>Teklif stratejisini ve tarihleri kontrol edin.</li>
 </ol>
 <h2>Reklam yayında ama çok az gösterim alıyorsa ne olur?</h2>
-<p>Reklam setinde “Öğrenme sınırlı” yazıyorsa Meta, reklam setinin teslimatı istikrarlı hâle getirmeye yetecek kadar sonuç alamadığını söylüyor demektir (<a href="https://www.facebook.com/business/help/269269737396981" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Bu durumda çözüm genellikle reklam setlerini birleştirmek, kitleyi genişletmek ya da daha sık gerçekleşen bir sonuç için optimize etmektir. Sık sık küçük düzenleme yapmak da öğrenmeyi baştan başlatabilir.</p>
+<p>Reklam setinde “Öğrenme sınırlı” yazıyorsa Meta, reklam setinin teslimatı istikrarlı hâle getirmeye yetecek kadar sonuç alamadığını söylüyor demektir (<a href="https://www.facebook.com/business/help/269269737396981" target="_blank" rel="noopener">Meta İşletme Yardım Merkezi</a>). Bu durumda çözüm genellikle reklam setlerini birleştirmek, kitleyi genişletmek ya da daha sık gerçekleşen bir sonuç için optimize etmektir. Sık sık küçük düzenleme yapmak da öğrenmeyi baştan başlatabilir. Yeniden hedefleme reklam setleri burada sık görülen bir örnektir: son bir haftanın site ziyaretçilerinden oluşan bir liste, düzenli gösterim için fazla küçük kalabilir. Kitle büyüklüğünü ve süre ayarlarını [[post:yeniden-hedefleme|Meta yeniden hedefleme rehberimizde]] anlattık.</p>
 <h2>Öne Çıkar ile verdiğim reklam neden gösterilmiyor?</h2>
 <p>Öne Çıkar ile verilen reklamlar da aynı inceleme, ödeme ve bütçe kurallarına tabidir; ancak teslimatı ayrıntılı izleyecek araçlar sınırlıdır. Sorun tekrar ediyorsa [[post:one-cikar|Öne Çıkar ile Reklam Yöneticisi arasındaki farka]] bakmanızı öneririz.</p>
 <h2>Ne zaman destek almalısınız?</h2>
@@ -2428,12 +2446,14 @@ POSTS = [
       ("Meta reklam incelemesi ne kadar sürer?", "Süre reklama ve yoğunluğa göre değişir. Reklam incelemedeyken düzenleme yapmak onu yeniden incelemeye gönderebileceği için beklemek daha doğrudur."),
       ("Reddedilen Meta reklamı için ne yapabilirim?", "Ret gerekçesini reklamın yanında ve Hesap Kalitesi ekranında okuyun. Reklamı politikaya uygun hâle getirin ya da kararın hatalı olduğunu düşünüyorsanız yeniden inceleme isteyin."),
       ("“Öğrenme sınırlı” reklamın gösterilmediği anlamına mı gelir?", "Hayır. Reklam yayındadır ama reklam seti teslimatı istikrarlı hâle getirmeye yetecek kadar sonuç alamıyordur. Setleri birleştirmek veya kitleyi genişletmek genellikle yardımcı olur."),
+      ("Reklamda “Teslim edilmiyor” ne demek?", "Bir şeyin reklamın gösterilmesini engellediği anlamına gelir. Reklam Yöneticisi'nde durumun üzerine gelince gerekçe görünür: kapalı bir kampanya ya da reklam seti, altında aktif reklam olmaması, ret, ödeme sorunu veya geçmiş bir bitiş tarihi olabilir."),
+      ("Reklam neden “Hazırlanıyor” durumunda kalıyor?", "Hazırlanıyor, reklamın incelemeyi geçtiği ve Meta'nın onu doğru teklif ve kitleyle eşleştirdiği anlamına gelir; yayının ilk saatlerinde normaldir. Uzun sürerse bütçenin, kitle büyüklüğünün ve teklif sınırının yeterli olup olmadığını kontrol edin."),
     ],
   },
   "en": {
     "slug": "facebook-ad-active-but-not-delivering",
-    "title": "Facebook ad active but not delivering? Meaning + 7 fixes",
-    "desc": "Facebook ad active but not delivering? What Not delivering, In review and Learning limited mean, plus 7 fixes: payment, budget, audience, bid cap and more.",
+    "title": "Why is my Facebook ad active but not delivering? 7 fixes",
+    "desc": "Facebook ad active but no impressions? What Not delivering, Preparing and In review mean, plus a 7-step fix for payment, budget, audience, bids and schedule.",
     "answer": "If your Meta ad shows as active but gets no impressions, start with the Delivery column: the ad may be in review, rejected or restricted. If not, check in order your payment method, whether the budget is enough, whether the audience is too narrow, your bid cap, and the schedule and on/off status at campaign, ad set and ad level.",
     "body": """
 <p>“The ad is live, it says active, but it hasn't had a single impression all day.” We get this message several times a week. An ad that gets impressions but no messages is a different problem, covered in our guide on [[post:mesaj-gelmiyor|why ads get impressions but no messages]]. This one is about the step before that: an ad that isn't delivering at all, or barely.</p>
@@ -2444,11 +2464,15 @@ POSTS = [
 <ul>
 <li><strong>Active:</strong> the ad is approved and switched on. If it still gets no impressions, work through the 7 causes below.</li>
 <li><strong>In review:</strong> Meta is still checking the ad. Wait, and avoid editing it.</li>
-<li><strong>Preparing:</strong> the ad has passed review and Meta's delivery system is matching it to the right bid and audience. This is normal right after launch; it usually moves on once the ad gets its first impressions. If Ads Manager says it's still working on your ad's delivery for many hours, check the budget, audience and bid cap below.</li>
+<li><strong>Preparing:</strong> the ad has passed review and Meta's delivery system is matching it to the right bid and audience. This is normal right after launch; it usually moves on once the ad gets its first impressions. Meta gives no fixed duration, and some advertisers report ads sitting in Preparing for several hours (<a href="https://www.jonloomer.com/qvt/what-the-preparing-status-means/" target="_blank" rel="noopener">Jon Loomer</a>). If it lasts that long, check the budget, audience and bid cap below.</li>
+<li><strong>Scheduled:</strong> the ad is approved but its start date is in the future.</li>
+<li><strong>Processing:</strong> Meta is applying a change you made. This usually takes minutes but can take up to a few hours (<a href="https://bir.ch/blog/meta-ad-status" target="_blank" rel="noopener">Birch</a>).</li>
 <li><strong>Not delivering:</strong> something is stopping the ad. Hover over the status to see the reason. If it says there are no active ads or ad sets underneath, every ad below that level is switched off, deleted, rejected or still in review.</li>
 <li><strong>Rejected:</strong> the ad doesn't meet Meta's advertising standards. See cause 2 below.</li>
 <li><strong>Learning limited:</strong> the ad is running, but the ad set isn't getting enough results to stabilize. More on this further down.</li>
 </ul>
+<h3>What if it says “Not delivering” and there are no active ad sets?</h3>
+<p>If the campaign shows Not delivering and the reason is that it has no active ad sets or ads, the problem isn't the campaign itself but the levels below it. The ad sets or ads may be switched off, deleted, rejected, still in review, or past their end date. Rather than toggling the campaign, open the Ad sets and Ads tabs and check each status one by one.</p>
 <h2>Why is my ad not delivering? The 7 most common causes</h2>
 <table>
 <thead><tr><th>Cause</th><th>Where you see it</th><th>What to do</th></tr></thead>
@@ -2500,6 +2524,7 @@ POSTS = [
       ("Does “Learning limited” mean my ad isn't delivering?", "No. The ad is running, but the ad set isn't getting enough results to stabilize delivery. Merging ad sets or broadening the audience usually helps."),
       ("What does “Not delivering” mean on Facebook ads?", "It means something is stopping the ad from being shown. Hover over the status in Ads Manager to see the reason: a switched-off campaign or ad set, no active ads underneath, a rejection, a payment problem or an ended schedule."),
       ("Why does my ad say Preparing?", "Preparing means the ad passed review and Meta is matching it to the right bid and audience. It's normal right after launch. If it stays that way for many hours, check the budget, the audience size and any bid cap."),
+      ("Why does my campaign say Not delivering with no active ad sets?", "The campaign has nothing underneath it that can run. Every ad set or ad below it is switched off, deleted, rejected, still in review or past its end date. Check the Ad sets and Ads tabs, fix or switch on at least one approved ad, and the campaign can start delivering."),
     ],
   },
 },

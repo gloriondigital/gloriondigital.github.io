@@ -258,19 +258,19 @@ const POSTS = [
  {
   "tr": {
    "url": "/blog/reklam-aktif-ama-gosterilmiyor/",
-   "title": "Reklamınız canlı ama gösterilmiyor mu? 7 sebep ve çözüm",
-   "excerpt": "Meta reklamınız aktif görünüyor ama gösterim almıyor mu? İnceleme, ret, ödeme, düşük bütçe, dar kitle, teklif sınırı ve takvim için adım adım kontrol listesi.",
+   "title": "Reklamınız aktif ama gösterilmiyor mu? 7 sebep ve çözüm",
+   "excerpt": "Reklamınız aktif ama gösterilmiyor mu? Teslim edilmiyor, Hazırlanıyor ve İncelemede ne demek; ödeme, bütçe, kitle, teklif ve takvim için 7 adımlı kontrol.",
    "tag": "Meta Reklamları",
    "date": "28 Kasım 2026"
   },
   "en": {
    "url": "/en/blog/facebook-ad-active-but-not-delivering/",
-   "title": "Facebook ad active but not delivering? Meaning + 7 fixes",
-   "excerpt": "Facebook ad active but not delivering? What Not delivering, In review and Learning limited mean, plus 7 fixes: payment, budget, audience, bid cap and more.",
+   "title": "Why is my Facebook ad active but not delivering? 7 fixes",
+   "excerpt": "Facebook ad active but no impressions? What Not delivering, Preparing and In review mean, plus a 7-step fix for payment, budget, audience, bids and schedule.",
    "tag": "Meta Ads",
    "date": "November 28, 2026"
   },
-  "minutes": 6
+  "minutes": 8
  },
  {
   "tr": {
