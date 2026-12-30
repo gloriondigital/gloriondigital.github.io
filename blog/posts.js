@@ -299,8 +299,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/ad-gets-impressions-but-no-messages/",
-   "title": "Facebook ads: impressions but no clicks or messages? 8 fixes",
-   "excerpt": "Lots of impressions but no clicks or messages on your Facebook ad? See where people drop off and check 8 causes: objective, audience, placements, offer, more.",
+   "title": "Facebook ad impressions but no clicks or messages? 8 fixes",
+   "excerpt": "Your Facebook ad gets impressions but no clicks or messages? Find where people drop off and fix it: objective, audience, placements, offer and message setup.",
    "tag": "Meta Ads",
    "date": "October 28, 2026"
   },
@@ -310,14 +310,14 @@ const POSTS = [
   "tr": {
    "url": "/blog/one-cikar-mi-reklam-yoneticisi-mi/",
    "title": "Öne Çıkar mı, Reklam Yöneticisi mi? Farklar ve doğru seçim",
-   "excerpt": "Öne Çıkar ile Meta Reklam Yöneticisi arasındaki farklar: hedef, kitle, test, ölçüm ve bütçe. Hangisi ne zaman seçilmeli, gönderiden kampanyaya nasıl geçilir?",
+   "excerpt": "Öne Çıkar ile Meta Reklam Yöneticisi farkları: hedef, kitle, test ve ölçüm. Öne çıkarılan gönderinin performansı nasıl artırılır, ne zaman kampanyaya geçilir?",
    "tag": "Başlangıç",
    "date": "21 Ekim 2026"
   },
   "en": {
    "url": "/en/blog/boost-or-ads-manager/",
-   "title": "Facebook Boost vs Ads Manager: differences and which gets better results",
-   "excerpt": "Boost post or Meta Ads Manager? See the key differences in objectives, targeting, testing and tracking, when boosting is enough, and how to move a boost over.",
+   "title": "Facebook Boost vs Ads Manager: which gets better results?",
+   "excerpt": "Boost post or Ads Manager? Compare objectives, targeting, testing and tracking, learn how to improve boosted ad performance and when to switch to a campaign.",
    "tag": "Basics",
    "date": "October 21, 2026"
   },

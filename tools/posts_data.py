@@ -2695,8 +2695,8 @@ POSTS = [
   },
   "en": {
     "slug": "ad-gets-impressions-but-no-messages",
-    "title": "Facebook ads: impressions but no clicks or messages? 8 fixes",
-    "desc": "Lots of impressions but no clicks or messages on your Facebook ad? See where people drop off and check 8 causes: objective, audience, placements, offer, more.",
+    "title": "Facebook ad impressions but no clicks or messages? 8 fixes",
+    "desc": "Your Facebook ad gets impressions but no clicks or messages? Find where people drop off and fix it: objective, audience, placements, offer and message setup.",
     "answer": "If your Meta ad gets lots of impressions but no messages, the problem is usually the setup, not the budget. Check the campaign objective first (Messages or Leads, not Awareness), then the audience and placements, then whether the offer is clear and the visual and copy match. Finally make sure the message button actually reaches you and that you reply quickly.",
     "body": """
 <p>You see thousands of impressions in Ads Manager, yet the phone stays quiet and your DMs are empty. We see this in almost every new account. The good news: the problem is usually not the budget, but one link in your [[services|Meta ads]] setup. Below are the 8 places we check, in the order we check them.</p>
@@ -2738,14 +2738,14 @@ POSTS = [
 {
   "key": "one-cikar",
   "date": "2026-10-21",
-  "updated": "2026-12-11",
+  "updated": "2026-12-30",
   "minutes": 6,
   "cat": ("Başlangıç", "Basics"),
-  "related": ["mesaj-gelmiyor", "gosterilmiyor", "donusum-api"],
+  "related": ["mesaj-gelmiyor", "gosterilmiyor", "benzer-kitle"],
   "tr": {
     "slug": "one-cikar-mi-reklam-yoneticisi-mi",
     "title": "Öne Çıkar mı, Reklam Yöneticisi mi? Farklar ve doğru seçim",
-    "desc": "Öne Çıkar ile Meta Reklam Yöneticisi arasındaki farklar: hedef, kitle, test, ölçüm ve bütçe. Hangisi ne zaman seçilmeli, gönderiden kampanyaya nasıl geçilir?",
+    "desc": "Öne Çıkar ile Meta Reklam Yöneticisi farkları: hedef, kitle, test ve ölçüm. Öne çıkarılan gönderinin performansı nasıl artırılır, ne zaman kampanyaya geçilir?",
     "answer": "Öne Çıkar, mevcut bir gönderiyi birkaç dokunuşla reklama çeviren hızlı ama sınırlı bir araçtır. Meta Reklam Yöneticisi ise kampanya hedefi, kitle, yerleşim, test ve dönüşüm ölçümü üzerinde tam kontrol verir. Tek bir gönderiyi hızlıca yaymak için Öne Çıkar yeterli olabilir; düzenli mesaj, kayıt veya satış hedefliyorsanız doğru kurulmuş bir Reklam Yöneticisi kampanyası genellikle daha verimlidir.",
     "body": """
 <p>“Öne Çıkar yaptığımda mesaj geliyordu, şimdi reklam veriyoruz ama kimse yazmıyor.” Bu cümleyi işletme sahiplerinden çok sık duyuyoruz. Asıl mesele butonun kendisi değil, arkasındaki [[services|reklam kurgusu]]. Bu yazıda iki aracın farkını, hangisini ne zaman seçmeniz gerektiğini ve Öne Çıkar'dan Reklam Yöneticisi'ne nasıl geçeceğinizi anlatıyoruz.</p>
@@ -2767,7 +2767,7 @@ POSTS = [
 <h2>Reklam Yöneticisi neyi farklı yapar?</h2>
 <ul>
 <li><strong>Doğru hedef:</strong> Mesaj, form veya satış gibi net bir sonuç için optimize edersiniz.</li>
-<li><strong>Kitle kontrolü:</strong> Lokasyon, ilgi alanı, benzer kitle ve yeniden hedefleme kullanırsınız.</li>
+<li><strong>Kitle kontrolü:</strong> Lokasyon ve ilgi alanının yanında [[post:benzer-kitle|benzer hedef kitle]] ve [[post:yeniden-hedefleme|yeniden hedefleme]] kullanırsınız.</li>
 <li><strong>Test:</strong> Farklı görsel ve metinleri aynı anda deneyip kazananı bulursunuz.</li>
 <li><strong>Ölçüm:</strong> Piksel ve dönüşüm takibiyle reklamın gerçekten ne getirdiğini görürsünüz; e-ticarette bunun için [[post:donusum-api|Meta Dönüşüm API ile pikseli birlikte kurmanızı]] öneriyoruz.</li>
 </ul>
@@ -2779,6 +2779,17 @@ POSTS = [
 <li>Reklam hesabınız yeni ve küçük bir bütçeyle platformu tanımak istiyorsanız.</li>
 </ul>
 <p>Ama düzenli mesaj, kayıt ya da satış bekliyorsanız, sonucu ölçmeden ve test etmeden bütçe artırmak çoğu zaman parayı tahmine harcamak demektir. Test bütçesini nasıl hesapladığımızı [[post:reklam-butcesi|Meta reklam bütçesi rehberimizde]] anlattık.</p>
+<h2>Öne çıkarılan gönderinin performansı nasıl artırılır?</h2>
+<p>Şimdilik Öne Çıkar ile devam edecekseniz, sonucu en çok etkileyen seçimler bütçeden önce gelir. Öne çıkardığımız gönderilerde şu sırayı izliyoruz:</p>
+<ol>
+<li><strong>Doğru gönderiyi seçin:</strong> En yeni gönderiyi değil, organik olarak zaten yorum, kaydetme ve paylaşım alan gönderiyi öne çıkarın.</li>
+<li><strong>İstediğiniz sonuca uygun hedefi seçin:</strong> Mesaj istiyorsanız daha fazla etkileşim yerine mesaj hedefini, site ziyareti istiyorsanız web sitesi hedefini seçin.</li>
+<li><strong>Kitleyi kendiniz belirleyin:</strong> Önerilen kitleyi olduğu gibi kabul etmek yerine konumu gerçekten hizmet verdiğiniz bölgeyle, yaşı da müşteri profilinizle sınırlayın.</li>
+<li><strong>Net bir buton ekleyin:</strong> “Mesaj Gönder” ya da “Daha Fazla Bilgi Al” gibi bir buton, kullanıcıya bir sonraki adımı söyler.</li>
+<li><strong>Yeterli süre tanıyın:</strong> Tek günlük yüksek bütçe yerine birkaç gün süren dengeli bir bütçe, gönderinin gerçekten işe yarayıp yaramadığını daha iyi gösterir.</li>
+</ol>
+<h3>Öne Çıkar'ın işe yarayıp yaramadığını hangi sonuçlar gösterir?</h3>
+<p>Yalnızca erişime ve beğeniye bakmayın. Mesaj hedefliyorsanız başlatılan mesajlaşma sayısına ve mesaj başına maliyete, site ziyareti hedefliyorsanız bağlantı tıklamalarına ve tıklama oranına bakın. Gösterim çok, tıklama ya da mesaj yoksa sorun genellikle kitlede, teklifte ya da görseldedir. Aynı kişiler reklamı tekrar tekrar görüyor ama sonuç artmıyorsa kitle size dar geliyor olabilir. Bu adımlardan sonra sonuç hâlâ yerinde sayıyorsa aynı gönderiyi Reklam Yöneticisi'nde bir kampanya olarak yeniden kurma zamanı gelmiştir.</p>
 <h2>Reklam Yöneticisi'ne geçince sonuçlar neden düşer?</h2>
 <p>Reklam Yöneticisi güçlüdür ama yanlış kurulursa Öne Çıkar'dan bile kötü sonuç verebilir. Yanlış hedef, gereksiz geniş kitle ya da çok küçük parçalara bölünmüş bütçe en yaygın sebeplerdir. Ayrıntıları [[post:mesaj-gelmiyor|mesaj gelmeyen reklamların 5 sebebi]] yazısında anlattık.</p>
 <h2>Öne Çıkar'dan Reklam Yöneticisi'ne nasıl geçilir?</h2>
@@ -2801,12 +2812,14 @@ POSTS = [
       ("Küçük bir işletme Reklam Yöneticisi kullanmalı mı?", "Düzenli müşteri hedefliyorsa evet. Küçük bütçede bile doğru hedef ve odaklı bir kitleyle Reklam Yöneticisi genellikle daha verimli sonuç verir."),
       ("Öne çıkardığım gönderiyi Reklam Yöneticisi'nde kullanabilir miyim?", "Evet. Reklam Yöneticisi'nde reklam oluştururken mevcut gönderiyi seçebilirsiniz; böylece gönderinin beğeni ve yorumları reklamda görünmeye devam eder."),
       ("Öne Çıkar butonu neden görünmüyor?", "Bazı gönderi türlerinde, reklam politikalarına takılan içeriklerde ya da hesap kısıtlamalarında Öne Çıkar kullanılamayabilir. Meta'nın yardım sayfasında olası sebepler listeleniyor."),
+      ("Öne çıkarılan gönderinin performansı nasıl artırılır?", "Organik olarak zaten iyi çalışan bir gönderiyi seçin, istediğiniz sonuca uygun hedefi (örneğin mesaj) işaretleyin, konum ve yaşı kendiniz belirleyin, net bir buton ekleyin ve karar vermeden önce gönderiye birkaç gün tanıyın."),
+      ("Öne çıkarılan gönderide hangi sonuçlara bakmalıyım?", "Beğeni ve erişim yerine hedefinize uygun sonuca bakın: mesaj hedefinde başlatılan mesajlaşma ve mesaj başına maliyet, site ziyaretinde bağlantı tıklaması ve tıklama oranı."),
     ],
   },
   "en": {
     "slug": "boost-or-ads-manager",
-    "title": "Facebook Boost vs Ads Manager: differences and which gets better results",
-    "desc": "Boost post or Meta Ads Manager? See the key differences in objectives, targeting, testing and tracking, when boosting is enough, and how to move a boost over.",
+    "title": "Facebook Boost vs Ads Manager: which gets better results?",
+    "desc": "Boost post or Ads Manager? Compare objectives, targeting, testing and tracking, learn how to improve boosted ad performance and when to switch to a campaign.",
     "answer": "Boost turns an existing post into an ad in a few taps — fast but limited. Meta Ads Manager gives full control over the campaign objective, audience, placements, testing and conversion tracking. Boost can be enough to quickly spread one post; if you want steady messages, sign-ups or sales, a well-built Ads Manager campaign is usually more efficient.",
     "body": """
 <p>“We got messages when we boosted posts, but now that we run ads nobody writes.” We hear this from business owners all the time. The issue isn't the button itself, it's the [[services|ad setup]] behind it. Below we compare the two tools, explain when each one makes sense and show how to move a boosted post into Ads Manager.</p>
@@ -2828,7 +2841,7 @@ POSTS = [
 <h2>What does Ads Manager do differently?</h2>
 <ul>
 <li><strong>The right objective:</strong> optimize for a clear result like messages, leads or sales.</li>
-<li><strong>Audience control:</strong> use location, interests, lookalikes and [[post:yeniden-hedefleme|retargeting]].</li>
+<li><strong>Audience control:</strong> use location, interests, [[post:benzer-kitle|lookalike audiences]] and [[post:yeniden-hedefleme|retargeting]].</li>
 <li><strong>Testing:</strong> try different images and copy at once and find the winner.</li>
 <li><strong>Measurement:</strong> with the pixel and conversion tracking you see what the ad really brings in; for online stores we recommend pairing it with the [[post:donusum-api|Meta Conversions API]].</li>
 </ul>
@@ -2840,7 +2853,7 @@ POSTS = [
 <li>your ad account is new and you want to get familiar with paid reach on a small budget.</li>
 </ul>
 <p>If you expect steady messages, sign-ups or sales, though, raising the budget without measuring or testing usually means spending on guesswork. We show how we size a test budget in our [[post:reklam-butcesi|Meta ads budget guide]].</p>
-<h2>How can you improve boosted post performance?</h2>
+<h2>How can you improve boosted ad performance?</h2>
 <p>If you stay with Boost for now, a few choices make a real difference:</p>
 <ul>
 <li><strong>Boost the right post:</strong> pick one that already gets comments and saves organically, not the newest one by default.</li>
@@ -2849,7 +2862,8 @@ POSTS = [
 <li><strong>Add a clear button:</strong> “Send message” or “Learn more” tells people what to do next.</li>
 <li><strong>Give it enough time:</strong> a few days with a steady budget tells you more than one day with a large one.</li>
 </ul>
-<p>If results are still flat after that, it's usually time to rebuild the same post as an Ads Manager campaign.</p>
+<h3>Which numbers show whether a boost is working?</h3>
+<p>Don't judge a boost by reach and likes alone. If you boosted for messages, look at messaging conversations started and cost per conversation; if you boosted for website visits, look at link clicks and click-through rate. Lots of impressions with no clicks or messages usually points to the audience, the offer or the creative. If the same people keep seeing the ad while results stay flat, the audience may be too small. If results are still flat after these fixes, it's usually time to rebuild the same post as an Ads Manager campaign.</p>
 <h2>Why do results drop after switching to Ads Manager?</h2>
 <p>Ads Manager is powerful, but set up wrong it can perform worse than Boost. A wrong objective, an oversized audience or budgets split too thin are the usual causes. We cover them in [[post:mesaj-gelmiyor|8 reasons your ad gets impressions but no messages]].</p>
 <h2>How do you move from Boost to Ads Manager?</h2>
@@ -2873,6 +2887,7 @@ POSTS = [
       ("Can I use a boosted post in Ads Manager?", "Yes. When creating an ad in Ads Manager you can select an existing post, so its likes and comments stay visible on the ad."),
       ("Why can't I boost my post?", "Boost may be unavailable for certain post types, content that conflicts with ad policies, or restricted accounts. Meta's help page lists the possible reasons."),
       ("How do I make a boosted post perform better?", "Boost a post that already does well organically, pick the goal that matches what you want (for example messages), set the location and age yourself, add a clear button and give it a few days before judging."),
+      ("Which results should I check on a boosted post?", "Check the result that matches your goal rather than likes or reach: messaging conversations and cost per conversation for message boosts, link clicks and click-through rate for website boosts."),
     ],
   },
 },
