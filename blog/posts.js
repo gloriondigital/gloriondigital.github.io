@@ -38,14 +38,14 @@ const POSTS = [
   "tr": {
    "url": "/blog/meta-reklam-hesabi-kisitlandi/",
    "title": "Meta reklam hesabı kısıtlandı mı? Sebepler ve itiraz",
-   "excerpt": "Meta reklam hesabınız kısıtlandı ya da devre dışı mı kaldı? Kısıtlamanın sebebini nerede görürsünüz, nasıl itiraz edersiniz, beklerken neleri yapmamalısınız?",
+   "excerpt": "Meta reklam hesabınız kısıtlandı mı, devre dışı mı kaldı? İkisinin farkı, “reklam erişiminiz kısıtlandı” uyarısı, kısıtlamanın süresi ve itiraz adımları.",
    "tag": "Meta Reklamları",
    "date": "18 Aralık 2026"
   },
   "en": {
    "url": "/en/blog/facebook-ad-account-restricted/",
    "title": "Facebook ad account restricted or disabled? What to do",
-   "excerpt": "Facebook ad account restricted or disabled? Where to find the reason, how to request a review in Account Quality, and what not to do while you wait for Meta.",
+   "excerpt": "Facebook ad account restricted or disabled? Restricted vs disabled, what “your advertising access is restricted” means, how long it lasts and how to appeal.",
    "tag": "Meta Ads",
    "date": "December 18, 2026"
   },

@@ -274,13 +274,14 @@ POSTS = [
 {
   "key": "hesap-kisitlandi",
   "date": "2026-12-18",
+  "updated": "2026-12-31",
   "minutes": 7,
   "cat": ("Meta Reklamları", "Meta Ads"),
   "related": ["reddedildi", "gosterilmiyor", "ajans-secimi"],
   "tr": {
     "slug": "meta-reklam-hesabi-kisitlandi",
     "title": "Meta reklam hesabı kısıtlandı mı? Sebepler ve itiraz",
-    "desc": "Meta reklam hesabınız kısıtlandı ya da devre dışı mı kaldı? Kısıtlamanın sebebini nerede görürsünüz, nasıl itiraz edersiniz, beklerken neleri yapmamalısınız?",
+    "desc": "Meta reklam hesabınız kısıtlandı mı, devre dışı mı kaldı? İkisinin farkı, “reklam erişiminiz kısıtlandı” uyarısı, kısıtlamanın süresi ve itiraz adımları.",
     "answer": "Meta reklam hesabınız kısıtlandıysa önce Hesap Kalitesi ekranında hangi varlığın (reklam hesabı, kullanıcı hesabı, sayfa ya da işletme portföyü) ve hangi gerekçeyle kısıtlandığına bakın. Karar hatalıysa aynı ekrandan yeniden inceleme isteyin; kimlik doğrulaması istenirse tamamlayın. Bu sırada yeni hesap açmayın: Meta, kısıtlamadan sonra yeni işletme varlığı oluşturmayı kuralları atlatma girişimi sayar.",
     "body": """
 <p>Sabah Reklam Yöneticisi'ni açıyorsunuz ve kırmızı bir uyarı: “Reklam hesabınız kısıtlandı.” Kampanyalar durmuş, yeni reklam açamıyorsunuz. Bu, tek bir reklamın reddedilmesinden farklı ve daha ciddi bir durumdur. Tek reklam reddedildiyse [[post:reddedildi|Meta reklamı reddedildiğinde ne yapmalı]] yazımız daha doğru adrestir. Bu yazı, kısıtlamanın reklam düzeyinden hesap düzeyine çıktığı durumla ilgili.</p>
@@ -296,6 +297,24 @@ POSTS = [
 <tr><td>İşletme portföyü</td><td>Portföydeki varlıklarla reklam verilemez</td><td>Portföy düzeyindeki gerekçeyi inceleyin</td></tr>
 </tbody>
 </table>
+<h2>Reklam hesabı kısıtlandı mı, devre dışı mı bırakıldı? Fark nedir?</h2>
+<p>Reklam Yöneticisi'nde ve Meta'nın sayfalarında iki farklı ifade görürsünüz: “kısıtlandı” ve “devre dışı bırakıldı”. Meta'nın hesap kısıtlamalarını anlatan sayfasında “kısıtlama”, belirli özelliklerin belirli bir süre kullanılamaması için; “devre dışı bırakma” ise ihlaller tekrarlandığında hesabın kapatılması için kullanılıyor (<a href="https://transparency.meta.com/en-us/enforcement/taking-action/restricting-accounts" target="_blank" rel="noopener">Meta Şeffaflık Merkezi: hesapları kısıtlama</a>). Reklam standartlarında da kurallara uyulmamasının sonuçları arasında verilen reklamların iptali ve hesabın sonlandırılması sayılıyor (<a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Pratikte şöyle düşünebilirsiniz:</p>
+<table>
+<thead><tr><th></th><th>Kısıtlanan hesap</th><th>Devre dışı bırakılan hesap</th></tr></thead>
+<tbody>
+<tr><td>Ne anlama gelir?</td><td>Hesap ya da kişi, reklam verme gibi belirli bir özelliği kullanamaz</td><td>Hesap kapatılmıştır; o hesapla reklam verilemez</td></tr>
+<tr><td>Genellikle neden olur?</td><td>Bir politika ihlali, doğrulama ihtiyacı ya da şüpheli etkinlik</td><td>Tekrarlanan ya da ağır ihlaller</td></tr>
+<tr><td>Ne yapmalı?</td><td>Hesap Kalitesi'nde gerekçeyi okuyup yeniden inceleme istemek</td><td>Karar hatalıysa yine Hesap Kalitesi'nden inceleme istemek</td></tr>
+</tbody>
+</table>
+<p>Ekranda hangi ifadeyi görürseniz görün, izlenecek yol aynıdır: neyin, hangi gerekçeyle etkilendiğini bulmak ve itirazı doğru varlık için göndermek.</p>
+<h2>“Reklam erişiminiz kısıtlandı” uyarısı ne demek?</h2>
+<p>Bu uyarı genellikle reklam hesabının değil, sizin kişisel Facebook hesabınızın reklam vermekten kısıtlandığını gösterir. Meta'ya göre bir kullanıcı hesabı bir işletme hesabında ya da reklam hesabında reklam vermekten kısıtlanırsa, bu hesapların diğer üyeleri reklam vermeye devam edebilir (<a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Yani reklam hesabınız sağlam olabilir; sorun, hesabı yöneten kişinin profilindedir. Bu durumda yapılacaklar:</p>
+<ol>
+<li>Kişisel hesabınızın Hesap Durumu ve Hesap Kalitesi ekranlarında kısıtlamanın gerekçesine bakın.</li>
+<li>Karar hatalıysa kişisel hesap için yeniden inceleme isteyin; kimlik doğrulaması istenirse tamamlayın.</li>
+<li>Bu arada reklamların durmaması için işletme portföyünde yönetici yetkisi olan, kısıtlaması olmayan ikinci bir ekip üyesi bulunsun. Bunu kısıtlamadan önce ayarlamak en güvenli yoldur.</li>
+</ol>
 <h2>Meta reklam hesabını neden kısıtlar?</h2>
 <p>Meta, politikaları ihlal eden bir reklam hesabı, sayfa, kullanıcı hesabı ya da işletme hesabı bulduğunda ihlalin türüne ve ciddiyetine göre reklam verme kısıtlaması uygulayabileceğini; ağır ya da tekrarlayan ihlallerde reklamı reddetmenin ötesine geçebileceğini yazıyor (<a href="https://transparency.meta.com/policies/ad-standards/business-assets/violating-content" target="_blank" rel="noopener">Meta Reklam Standartları: ihlal içeren içerik</a>). Pratikte gördüğümüz başlıca sebepler şunlar:</p>
 <ul>
@@ -314,6 +333,9 @@ POSTS = [
 <li><strong>Doğrulama istenirse tamamlayın.</strong> İşletme ya da kimlik doğrulaması istenirse bilgileri işletmenizin resmî kayıtlarıyla tutarlı girin.</li>
 <li><strong>Bekleyin ve kayıt tutun.</strong> Talebin tarihini ve ekran görüntülerini saklayın; aynı talebi üst üste göndermeyin.</li>
 </ol>
+<h2>Meta reklam kısıtlaması ne kadar sürer?</h2>
+<p>Meta, reklam verme kısıtlamaları için herkese uygulanan sabit bir süre yayımlamıyor. Topluluk Standartları ihlallerinde Facebook'ta bir “ihlal puanı” sistemi var: ilk ihlal çoğunlukla yalnızca uyarıdır; ihlaller biriktikçe içerik oluşturma kısıtlamaları 1, 3, 7 ve 30 güne kadar uzar. Aynı sayfaya göre ağır politikalarda ilk ihlalden itibaren belirli süreler boyunca reklam oluşturma kısıtlaması gelebilir, ihlaller tekrarlandığında ise hesap devre dışı bırakılır (<a href="https://transparency.meta.com/en-us/enforcement/taking-action/restricting-accounts" target="_blank" rel="noopener">Meta Şeffaflık Merkezi</a>). Meta, Hesap Durumu ekranında kısıtlamaların ne kadar süreceğini görebileceğinizi belirtiyor; bu yüzden tahmin yürütmek yerine önce oraya bakın.</p>
+<p>Reklam hesabı düzeyindeki kısıtlamalarda ise süre çoğu zaman itirazın sonucuna bağlıdır: inceleme sonunda karar kaldırılırsa reklamlar yeniden açılabilir; kaldırılmazsa kısıtlama sürer. Meta, itiraz incelemeleri için bir süre taahhüt etmiyor. Bu belirsizlik yüzünden kampanya takviminizi, özellikle kayıt dönemi ya da kampanya haftası gibi kritik dönemlerde, olası bir kısıtlamayı hesaba katarak planlamanızı öneriyoruz.</p>
 <h2>Beklerken neleri yapmamalısınız?</h2>
 <p>En sık yapılan hata, kısıtlama gelir gelmez yeni bir reklam hesabı ya da yeni bir işletme portföyü açmaktır. Meta, daha önce politika ihlali nedeniyle kısıtlanan varlıkların yerine yeni işletme varlıkları oluşturmayı açıkça yasaklıyor ve bunu yapan reklamverenlerin reklam verme kısıtlamasıyla karşılaşabileceğini yazıyor (<a href="https://transparency.meta.com/policies/ad-standards/business-assets/evading-enforcement" target="_blank" rel="noopener">Meta Reklam Standartları</a>). Başkasının hesabını ödünç almak da aynı riski taşır. Kısıtlama devam ederken bir ajansla çalışmayı düşünüyorsanız, ajansın kendi hesabından reklam açması yerine sizin varlıklarınıza iş ortağı olarak erişmesi gerekir; erişimin nasıl verildiğini [[post:ajans-secimi|Meta reklam ajansı nasıl seçilir]] yazımızda anlattık.</p>
 <h2>Meta kısıtlama sürecinde neyi değiştirmeli?</h2>
@@ -327,19 +349,21 @@ POSTS = [
 </ul>
 <p>Hesap açık olduğu hâlde reklamlar gösterilmiyorsa sorun kısıtlama olmayabilir; [[post:gosterilmiyor|reklam aktif ama gösterilmiyorsa bakılacak 7 sebebi]] kontrol edin.</p>
 <h2>Ne zaman destek almalısınız?</h2>
-<p>Gerekçe anlaşılır değilse ya da itirazınız reddedildiyse hesabınızı birlikte inceleyebiliriz; kısıtlamayı kimse garantiyle kaldıramaz, ama gerekçeyi doğru okumak ve tekrarlamamak elinizdedir. [[services|Meta reklam yönetimi hizmetimizi]] inceleyebilir, politikaları kendi hesabınızda öğrenmek isterseniz [[training|canlı Meta reklam eğitimimize]] katılabilirsiniz.</p>
+<p>Gerekçe anlaşılır değilse ya da itirazınız reddedildiyse [[contact|bize yazın, hesabınızı birlikte inceleyelim]]; kısıtlamayı kimse garantiyle kaldıramaz, ama gerekçeyi doğru okumak ve tekrarlamamak elinizdedir. [[services|Meta reklam yönetimi hizmetimizi]] inceleyebilir, politikaları kendi hesabınızda öğrenmek isterseniz [[training|canlı Meta reklam eğitimimize]] katılabilirsiniz.</p>
 """,
     "faq": [
       ("Meta reklam hesabım neden kısıtlandı?", "Meta, politikaları ağır ya da tekrar eden biçimde ihlal eden hesaplara reklam verme kısıtlaması uygulayabilir. Tekrarlanan reklam retleri, doğrulama gerektiren şüpheli etkinlik ve kısıtlanan bir hesabın yerine yenisini açmak en sık sebepler arasındadır. Kesin gerekçe Hesap Kalitesi ekranında yazar."),
       ("Kısıtlanan Facebook reklam hesabı için nasıl itiraz edilir?", "Hesap Kalitesi ekranında kısıtlanan varlığı bulup yeniden inceleme isteyin. Gerçek bir ihlal varsa önce reklamı ya da açılış sayfasını düzeltin; doğrulama istenirse işletme bilgilerinizi resmî kayıtlarla tutarlı girin."),
       ("Hesabım kısıtlandıysa yeni reklam hesabı açabilir miyim?", "Önerilmez. Meta, politika ihlali nedeniyle kısıtlanan varlıkların yerine yeni işletme varlığı oluşturmayı denetimden kaçınma sayar ve bu da yeni kısıtlamalara yol açabilir."),
       ("Kişisel hesabım kısıtlandı, ekibim reklam verebilir mi?", "Meta'nın reklam standartlarına göre kısıtlama yalnızca bir kullanıcı hesabına uygulandıysa, aynı işletme portföyündeki ya da reklam hesabındaki diğer kişiler reklam vermeye devam edebilir."),
+      ("Kısıtlanan hesap ile devre dışı bırakılan hesap arasındaki fark nedir?", "Kısıtlamada hesap ya da kişi, reklam verme gibi belirli bir özelliği kullanamaz. Devre dışı bırakmada ise hesap, genellikle tekrarlanan ihlaller sonrasında kapatılır. İki durumda da karar hatalıysa Hesap Kalitesi ekranından yeniden inceleme istenir."),
+      ("Meta reklam kısıtlaması ne kadar sürer?", "Meta, reklam kısıtlamaları için sabit bir süre yayımlamıyor. Kısıtlamanın ne kadar süreceği Hesap Durumu ekranında görünür; reklam hesabı kısıtlamalarında süre çoğunlukla yeniden incelemenin sonucuna bağlıdır."),
     ],
   },
   "en": {
     "slug": "facebook-ad-account-restricted",
     "title": "Facebook ad account restricted or disabled? What to do",
-    "desc": "Facebook ad account restricted or disabled? Where to find the reason, how to request a review in Account Quality, and what not to do while you wait for Meta.",
+    "desc": "Facebook ad account restricted or disabled? Restricted vs disabled, what “your advertising access is restricted” means, how long it lasts and how to appeal.",
     "answer": "If your Meta ad account is restricted, open Account Quality first and check which asset (ad account, user account, Page or business portfolio) was restricted and why. If the decision is wrong, request a review from the same screen and complete any verification Meta asks for. Don't open a new account in the meantime: Meta treats creating new business assets after a restriction as evading enforcement.",
     "body": """
 <p>You open Ads Manager and see a red banner: your ad account is restricted. Campaigns have stopped and you can't launch new ads. That's a different, more serious situation than a single rejected ad. If only one ad was rejected, our guide on [[post:reddedildi|what to do when a Facebook ad is rejected]] is the better place to start. This one is about restrictions that move from the ad to the account.</p>
@@ -355,6 +379,24 @@ POSTS = [
 <tr><td>Business portfolio</td><td>Its assets can't be used for ads</td><td>Review the portfolio-level reason</td></tr>
 </tbody>
 </table>
+<h2>Restricted vs disabled ad account: what's the difference?</h2>
+<p>You'll see two words in Ads Manager and in Meta's notices: “restricted” and “disabled”. On Meta's page about restricting accounts, a restriction means losing access to specific features for a period of time, while disabling is what happens to an account after repeated violations (<a href="https://transparency.meta.com/en-us/enforcement/taking-action/restricting-accounts" target="_blank" rel="noopener">Meta Transparency Center: restricting accounts</a>). Meta's Advertising Standards also list cancellation of your ads and termination of your account among the possible consequences of not complying (<a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Meta Advertising Standards</a>). In practice:</p>
+<table>
+<thead><tr><th></th><th>Restricted account</th><th>Disabled account</th></tr></thead>
+<tbody>
+<tr><td>What it means</td><td>The account or person can't use a specific feature, such as advertising</td><td>The account has been shut down and can't run ads</td></tr>
+<tr><td>Typical cause</td><td>A policy violation, a verification request or suspicious activity</td><td>Repeated or severe violations</td></tr>
+<tr><td>What to do</td><td>Read the reason in Account Quality and request a review</td><td>If you think it's a mistake, request a review in Account Quality too</td></tr>
+</tbody>
+</table>
+<p>Whichever word you see, the route is the same: find out what was affected and why, and send the review request for the right asset.</p>
+<h2>“Your advertising access is restricted”: what does it mean?</h2>
+<p>This message usually means your personal Facebook account has been restricted from advertising, not the ad account itself. Meta says that if a user account is restricted from advertising on a Business Account or ad account, other members of those accounts may still be able to advertise (<a href="https://transparency.meta.com/policies/ad-standards/" target="_blank" rel="noopener">Meta Advertising Standards</a>). Your ad account may be perfectly healthy; the problem sits with the profile that manages it. What to do:</p>
+<ol>
+<li>Open Account Status and Account Quality for your personal account and read the reason.</li>
+<li>If the decision is wrong, request a review for your user account and complete identity verification if asked.</li>
+<li>Make sure a second team member with admin access and no restriction is in your business portfolio, so ads can keep running. Setting this up before anything goes wrong is the safest option.</li>
+</ol>
 <h2>Why does Meta restrict ad accounts?</h2>
 <p>Meta says that when an ad account, Page, user account or Business Account violates its policies, the advertiser may face advertising restrictions depending on the type and severity of the violation, and that for severe or repeated violations it can go beyond rejecting ads (<a href="https://transparency.meta.com/policies/ad-standards/business-assets/violating-content" target="_blank" rel="noopener">Meta Advertising Standards: violating content</a>). The causes we run into most:</p>
 <ul>
@@ -373,6 +415,9 @@ POSTS = [
 <li><strong>Complete verification if asked.</strong> Enter business or identity details that match your official records.</li>
 <li><strong>Wait and keep records.</strong> Save the date and screenshots, and don't send the same request over and over.</li>
 </ol>
+<h2>How long does a Facebook advertising restriction last?</h2>
+<p>Meta doesn't publish one fixed duration for advertising restrictions. For Community Standards violations, Facebook uses a strike system: the first strike is usually just a warning, and as strikes add up, content-creation restrictions grow to 1, 3, 7 and 30 days. The same page says that for more severe policies you may be restricted from creating ads for set periods starting on your first strike, and that repeated violations lead to the account being disabled (<a href="https://transparency.meta.com/en-us/enforcement/taking-action/restricting-accounts" target="_blank" rel="noopener">Meta Transparency Center</a>). Meta also says Account Status shows your restrictions and how long they'll last, so check there before guessing.</p>
+<p>For ad account restrictions, the length usually depends on your review: if the decision is reversed, ads can run again; if not, the restriction stays. Meta doesn't commit to a timeframe for these reviews, so if you have a critical period coming up, such as an enrollment window or a big sale, plan your campaign calendar with that risk in mind.</p>
 <h2>What should you avoid while you wait?</h2>
 <p>The most common mistake is opening a new ad account or business portfolio as soon as the restriction lands. Meta explicitly lists “attempt to create new business assets after we've restricted business assets previously for policy violations” as something advertisers can't do, and says it can lead to advertising restrictions (<a href="https://transparency.meta.com/policies/ad-standards/business-assets/evading-enforcement" target="_blank" rel="noopener">Meta Advertising Standards</a>). Borrowing someone else's account carries the same risk. If you're bringing in an agency, it should get partner access to your assets rather than run ads from its own account; we explain how in [[post:ajans-secimi|how to choose a Facebook ads agency]].</p>
 <h2>Is Meta changing how restrictions work?</h2>
@@ -386,13 +431,15 @@ POSTS = [
 </ul>
 <p>If the account is fine but ads still aren't running, it may not be a restriction at all; work through [[post:gosterilmiyor|why a Facebook ad is active but not delivering]].</p>
 <h2>When should you get help?</h2>
-<p>If the reason is unclear or your appeal was turned down, we can go through the account with you. Nobody can guarantee a restriction will be lifted, but reading the reason correctly and not repeating it is in your hands. See our [[services|Meta ads management service]], or learn the policies on your own account in our [[training|live Meta ads training]].</p>
+<p>If the reason is unclear or your appeal was turned down, [[contact|get in touch and we'll go through the account with you]]. Nobody can guarantee a restriction will be lifted, but reading the reason correctly and not repeating it is in your hands. See our [[services|Meta ads management service]], or learn the policies on your own account in our [[training|live Meta ads training]].</p>
 """,
     "faq": [
       ("Why was my Meta ad account restricted?", "Meta can restrict accounts that violate its policies severely or repeatedly. Repeated ad rejections, suspicious activity that triggers verification and replacing a restricted account with a new one are among the most common causes. The exact reason is shown in Account Quality."),
       ("How do I appeal a restricted Facebook ad account?", "Find the restricted asset in Account Quality and request a review. If there's a real violation, fix the ad or landing page first; if verification is requested, enter business details that match your official records."),
       ("Can I open a new ad account if mine is restricted?", "It's not a good idea. Meta treats creating new business assets after a policy restriction as evading enforcement, which can lead to further restrictions."),
       ("My personal account is restricted. Can my team still run ads?", "According to Meta's Advertising Standards, if only a user account is restricted from advertising, other members of the Business Account or ad account may still be able to advertise."),
+      ("What's the difference between a restricted and a disabled ad account?", "A restricted account or person can't use a specific feature, such as advertising. A disabled account has been shut down, usually after repeated violations. In both cases, if you think the decision is wrong, request a review in Account Quality."),
+      ("How long does a Facebook advertising restriction last?", "Meta doesn't publish a fixed duration for advertising restrictions. Account Status shows how long a restriction will last, and for ad account restrictions the outcome usually depends on your review request."),
     ],
   },
 },
