@@ -276,14 +276,14 @@ const POSTS = [
   "tr": {
    "url": "/blog/anaokulu-reklami-nasil-yapilir/",
    "title": "Anaokulu reklamı nasıl yapılır? Adım adım Meta rehberi",
-   "excerpt": "Anaokulu reklamı nasıl yapılır? Meta Reklam Yöneticisi'nde hedef seçimi, okul çevresi lokasyonu, veli kitlesi, kreatif, mesaj akışı ve ölçüm adım adım.",
+   "excerpt": "Anaokulu reklamı nasıl yapılır? Meta'da hedef seçimi, okul çevresi lokasyonu, veli kitlesi, veliye yazılmış örnek reklam metinleri ve mesaj akışı adım adım.",
    "tag": "Anaokulları",
    "date": "27 Kasım 2026"
   },
   "en": {
    "url": "/en/blog/how-to-advertise-to-parents/",
-   "title": "Ads for parents: how to advertise to parents on Facebook",
-   "excerpt": "Ads for parents that bring messages, not just likes: the right Meta objective, school-area targeting, a parent audience, creatives and a step-by-step setup.",
+   "title": "Ads for parents: how to advertise to parents, with examples",
+   "excerpt": "How to advertise to parents on Facebook and Instagram: the right objective, school-area targeting, ad copy examples for parents and a step-by-step setup.",
    "tag": "Preschools",
    "date": "November 27, 2026"
   },

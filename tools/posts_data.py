@@ -2578,14 +2578,14 @@ POSTS = [
 {
   "key": "anaokulu-rehber",
   "date": "2026-11-27",
-  "updated": "2026-12-12",
+  "updated": "2027-01-01",
   "minutes": 6,
   "cat": ("Anaokulları", "Preschools"),
-  "related": ["anaokulu", "mesaj-gelmiyor", "one-cikar"],
+  "related": ["anaokulu", "mesaj-gelmiyor", "yeniden-hedefleme"],
   "tr": {
     "slug": "anaokulu-reklami-nasil-yapilir",
     "title": "Anaokulu reklamı nasıl yapılır? Adım adım Meta rehberi",
-    "desc": "Anaokulu reklamı nasıl yapılır? Meta Reklam Yöneticisi'nde hedef seçimi, okul çevresi lokasyonu, veli kitlesi, kreatif, mesaj akışı ve ölçüm adım adım.",
+    "desc": "Anaokulu reklamı nasıl yapılır? Meta'da hedef seçimi, okul çevresi lokasyonu, veli kitlesi, veliye yazılmış örnek reklam metinleri ve mesaj akışı adım adım.",
     "answer": "Anaokulu reklamı yapmak için Meta Reklam Yöneticisi'nde önce sonucu seçin (mesaj veya form), lokasyonu okulun çevresiyle sınırlayın, yaşa ve bölgeye dayalı yetişkin bir veli kitlesi kurun ve gerçek okul görselleriyle iki üç kreatif hazırlayın. Yayından önce gelen mesajlara hızlı dönecek bir akış kurun, ilk haftalarda sonuçları ölçüp bütçeyi işe yarayan reklama kaydırın.",
     "body": """
 <p>“Anaokulumuz için reklam vermek istiyoruz ama nereden başlayacağımızı bilmiyoruz.” Bu cümleyi her kayıt döneminde duyuyoruz. Bu yazıda bir anaokulu reklamını Meta Reklam Yöneticisi'nde sıfırdan nasıl kurduğumuzu adım adım anlatıyoruz. Stratejinin genel çerçevesini merak ediyorsanız önce [[post:anaokulu|anaokulu reklamlarında doğru veliye ulaşmanın 4 kuralı]] yazımıza göz atabilirsiniz; burada işin uygulama tarafına odaklanıyoruz.</p>
@@ -2615,6 +2615,17 @@ POSTS = [
 <li><strong>Mesaj akışını hazırlayın.</strong> Otomatik karşılama mesajı, sık sorulan sorulara hazır cevaplar ve “Fiyatınız nedir?” sorusuna ziyaret davetiyle dönen bir şablon hazırlayın. Akış kurulmadan açılan reklamlar sık sık [[post:mesaj-gelmiyor|gösterim alıp mesaj getirmeyen reklamlar]] listesine girer.</li>
 <li><strong>Yayına alın ve ilk haftayı izleyin.</strong> İlk günlerde sonuçlar dalgalı olabilir. Bir haftanın sonunda mesaj ya da form başına maliyeti, gelen mesajların kalitesini ve kaç ziyarete dönüştüğünü birlikte değerlendirin.</li>
 </ol>
+<h2>Veliye yönelik anaokulu reklam metni nasıl yazılır? Örnekler</h2>
+<p>Veliler akışı hızlı kaydırır; reklam metninin ilk satırı, okulun nerede olduğunu ve velinin bugün atabileceği adımı söylemelidir. Meta'nın en iyi uygulama önerisine göre ana metin en fazla 1–3 satır olmalı; çoğu reklam alanı için önerilen ana metin uzunluğu 125 karakterdir ve bunu aşan metin kısaltılarak gösterilebilir (<a href="https://www.jonloomer.com/qvt/recommended-ad-copy-length/" target="_blank" rel="noopener">Jon Loomer, Meta'nın önerisini aktarıyor</a>). Bu yüzden en önemli bilgiyi ilk cümleye koyuyoruz. Aşağıdaki örnekleri kendi okulunuzun bilgileriyle uyarlayabilirsiniz:</p>
+<table>
+<thead><tr><th>Reklamın amacı</th><th>Örnek ana metin</th><th>Buton</th></tr></thead>
+<tbody>
+<tr><td>Mesaj (kayıt dönemi)</td><td>“[Semt]'e 5 dakika uzaklıkta, bahçeli anaokulumuzda 2027 kayıtları başladı. Bu hafta okulu gezmek için bize yazın.”</td><td>Mesaj gönder</td></tr>
+<tr><td>Form (açık kapı günü)</td><td>“Cumartesi açık kapı günümüzde öğretmenlerimizle tanışın, sınıfları görün. Numaranızı bırakın, size yer ayıralım.”</td><td>Kaydol</td></tr>
+<tr><td>Hatırlatma (daha önce yazan veliler)</td><td>“Karar vermeden önce bir sabahı bizimle geçirin: deneme gününde çocuğunuz gerçek bir sınıf gününü yaşasın.”</td><td>Şimdi rezervasyon yap</td></tr>
+</tbody>
+</table>
+<p>Bu örneklerde ortak olan üç şey var: yer bilgisi, somut bir teklif ve tek bir çağrı. Metinde gösteremeyeceğiniz iddialardan (“şehrin en iyi okulu” gibi) ve kesin sonuç vaadinden kaçının; veli, okulu ziyaret ettiğinde reklamda okuduğunu görmelidir. Üçüncü satırdaki hatırlatma reklamı, size yazmış ya da sitenizi gezmiş ama ziyarete gelmemiş velilere gösterilir; bu kitleyi nasıl kurduğumuzu [[post:yeniden-hedefleme|Meta'da yeniden hedefleme rehberimizde]] anlattık.</p>
 <h2>Mesaj reklamı mı, form reklamı mı?</h2>
 <p>İkisi de işe yarar; seçim, okulunuzun veliyle nasıl konuşmak istediğine bağlıdır:</p>
 <table>
@@ -2641,13 +2652,15 @@ POSTS = [
       ("Anaokulu reklamında lokasyon yarıçapı ne kadar olmalı?", "Meta 1 ile 80 kilometre arasında yarıçap tanımlamaya izin verir. Çoğu anaokulu için velinin her gün ulaşabileceği birkaç kilometre yeterlidir; servis güzergâhı varsa ona göre genişletilebilir."),
       ("Anaokulu reklamında çocuk fotoğrafı kullanılabilir mi?", "Çocukların yüzünün göründüğü her içerik için velilerden yazılı izin alınmalıdır. İzin yoksa sınıf ortamı, öğretmen tanıtımı ve etkinlik detayları gibi yüz göstermeyen içerikler tercih edilmelidir."),
       ("Anaokulu reklamı nasıl yapılır, kısaca?", "Meta Reklam Yöneticisi'nde mesaj veya form hedefini seçin, lokasyonu okulun çevresiyle sınırlayın, veli yaş aralığına göre bir kitle kurun, gerçek okul görselleriyle iki üç reklam hazırlayın ve gelen mesajlara hızlı dönecek bir akış kurduktan sonra yayına alın."),
+      ("Anaokulu reklam metninde ne yazmalı?", "İlk satırda okulun yeri ve farkı, ardından tanışma ziyareti ya da açık kapı günü gibi somut bir teklif ve tek bir çağrı olmalı. Meta'nın önerisine göre ana metni 1–3 satırda tutmak, metnin kısaltılmadan okunmasını kolaylaştırır."),
+      ("Anaokulu reklamı kimlere gösterilmeli?", "Okulun çevresinde, okul öncesi çağda çocuğu olabilecek yaş aralığındaki yetişkinlere. Asıl sınırı lokasyonla çizin; size daha önce yazmış ya da sitenizi gezmiş velilere ayrıca hatırlatma reklamı gösterebilirsiniz."),
       ("Anaokulu reklamına ne zaman başlamalı?", "Kayıt döneminden birkaç hafta önce tanıtım içerikleriyle başlayıp kayıt döneminde mesaj ve form kampanyalarına ağırlık vermek, bütçeyi son haftaya sıkıştırmaktan daha verimlidir."),
     ],
   },
   "en": {
     "slug": "how-to-advertise-to-parents",
-    "title": "Ads for parents: how to advertise to parents on Facebook",
-    "desc": "Ads for parents that bring messages, not just likes: the right Meta objective, school-area targeting, a parent audience, creatives and a step-by-step setup.",
+    "title": "Ads for parents: how to advertise to parents, with examples",
+    "desc": "How to advertise to parents on Facebook and Instagram: the right objective, school-area targeting, ad copy examples for parents and a step-by-step setup.",
     "answer": "To advertise to parents, set up a Meta Ads Manager campaign optimized for messages or leads, limit the location to a radius around your school, build an adult audience by age and area rather than relying on “parent” interests, and run two or three ads with real school photos and video. Make sure someone answers messages quickly, then shift budget to the ad that brings visits.",
     "body": """
 <p>“We want to run ads for our preschool, but we don't know where to start.” We hear this every enrollment season. This guide walks through how we set up school advertising to parents in Meta Ads Manager, step by step. If you want the bigger picture first, read our [[post:anaokulu|4 rules for reaching the right parents with preschool ads]]; here we focus on the hands-on setup.</p>
@@ -2677,6 +2690,17 @@ POSTS = [
 <li><strong>Set up your message flow.</strong> Prepare a greeting, saved replies for common questions and a reply to “What's your price?” that invites parents to visit. Without this, campaigns often end up among [[post:mesaj-gelmiyor|ads that get impressions but no messages]].</li>
 <li><strong>Launch and watch the first week.</strong> Early results can swing. After a week, look at cost per message or lead, the quality of conversations and how many turn into visits.</li>
 </ol>
+<h2>What do good ads for parents look like? Examples</h2>
+<p>Parents scroll fast, so the first line of your ad should say where the school is and what parents can do today. Meta's best-practice advice is to keep primary text to one to three lines; the recommended primary text length for most placements is 125 characters, and longer text may be truncated (<a href="https://www.jonloomer.com/qvt/recommended-ad-copy-length/" target="_blank" rel="noopener">Jon Loomer, quoting Meta</a>). That is why we put the key detail in the opening sentence. Adapt these examples of advertising to parents with your own school's details:</p>
+<table>
+<thead><tr><th>Ad goal</th><th>Example primary text</th><th>Button</th></tr></thead>
+<tbody>
+<tr><td>Messages (enrollment season)</td><td>“A preschool with a garden, 5 minutes from [neighborhood]. Fall enrollment is open: message us to book a tour this week.”</td><td>Send message</td></tr>
+<tr><td>Leads (open house)</td><td>“Meet our teachers and see the classrooms at Saturday's open house. Leave your number and we'll save you a spot.”</td><td>Sign up</td></tr>
+<tr><td>Reminder (parents who already engaged)</td><td>“Still deciding? Spend a morning with us: on a trial day your child joins a real class.”</td><td>Book now</td></tr>
+</tbody>
+</table>
+<p>All three share a location, a concrete offer and a single call to action. Avoid claims you can't back up, such as “the best school in town”, and never promise outcomes; when parents visit, they should find what the ad described. The reminder ad in the last row goes to parents who messaged you or visited your site but didn't book a visit; we show how to build that audience in [[post:yeniden-hedefleme|our guide to Facebook retargeting ads]].</p>
 <h2>Messaging ads or lead ads?</h2>
 <p>Both work; the choice depends on how your school prefers to talk to parents:</p>
 <table>
@@ -2704,6 +2728,8 @@ POSTS = [
       ("Can I use photos of children in preschool ads?", "Only with written consent from parents for any content showing children's faces. Without it, use classroom spaces, teacher introductions and activity details that don't show faces."),
       ("What are ads for parents?", "Ads for parents are campaigns aimed at mothers and fathers who decide for their children, such as preschool, daycare or after-school ads. On Facebook and Instagram they work best when limited to the area around your location, built on real photos and tied to one easy action like sending a message."),
       ("Can you still target parents on Facebook?", "You can reach parents, but don't rely on “parent” detailed targeting options alone: Meta has removed some detailed targeting options over time, and with Advantage+ audience it may go beyond your suggestions. Location and age range, set from your own enrollment data, do most of the real limiting."),
+      ("What should ad copy for parents say?", "Open with where you are and what makes you different, then a concrete offer such as a tour or open house, then one call to action. Meta recommends keeping primary text to one to three lines, about 125 characters for most placements, so the message isn't cut off."),
+      ("What is the best way to advertise to parents?", "Run Meta ads limited to the area around your location, optimized for messages or leads, with real photos and one clear next step. Add reminder ads for parents who already messaged you or visited your site, and use Google search ads to catch parents who are actively searching."),
       ("When should a preschool start advertising to parents?", "Start a few weeks before enrollment season with introductory content, then shift to message and lead campaigns during enrollment rather than squeezing the budget into the final week."),
     ],
   },
