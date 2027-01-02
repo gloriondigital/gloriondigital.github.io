@@ -89,18 +89,18 @@ const POSTS = [
   "tr": {
    "url": "/blog/whatsapp-reklami-nasil-yapilir/",
    "title": "WhatsApp reklamı nasıl yapılır? Meta'da adım adım kurulum",
-   "excerpt": "WhatsApp reklamı nasıl yapılır? Facebook ve İnstagram'da tıklayınca WhatsApp sohbeti açan reklamın kurulumu, hedef seçimi, karşılama mesajı ve sık hatalar.",
+   "excerpt": "WhatsApp reklamı nasıl verilir? Reklam Yöneticisi ve WhatsApp Business uygulamasından kurulum, hedef seçimi, Durum yerleşimi, karşılama mesajı ve sık hatalar.",
    "tag": "Meta Reklamları",
    "date": "10 Aralık 2026"
   },
   "en": {
    "url": "/en/blog/click-to-whatsapp-ads/",
-   "title": "How to set up click-to-WhatsApp ads on Meta, step by step",
-   "excerpt": "How to run click-to-WhatsApp ads: set up Facebook and Instagram ads that open a WhatsApp chat, choose the objective, write the greeting and avoid mistakes.",
+   "title": "How to create click to WhatsApp ads: step-by-step guide",
+   "excerpt": "How to create click to WhatsApp ads in Ads Manager or the WhatsApp Business app: objective, setup steps, Status placement, greeting message and common mistakes.",
    "tag": "Meta Ads",
    "date": "December 10, 2026"
   },
-  "minutes": 7
+  "minutes": 9
  },
  {
   "tr": {
@@ -299,8 +299,8 @@ const POSTS = [
   },
   "en": {
    "url": "/en/blog/ad-gets-impressions-but-no-messages/",
-   "title": "Facebook ad impressions but no clicks or messages? 8 fixes",
-   "excerpt": "Your Facebook ad gets impressions but no clicks or messages? Find where people drop off and fix it: objective, audience, placements, offer and message setup.",
+   "title": "Facebook ad getting impressions but no clicks? 8 fixes",
+   "excerpt": "Facebook ad getting impressions but no clicks or messages? Check these 8 fixes in order: objective, audience, placements, offer, creative and message setup.",
    "tag": "Meta Ads",
    "date": "October 28, 2026"
   },
